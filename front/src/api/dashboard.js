@@ -6,6 +6,7 @@ import {
   updateDashboard,
   deleteDashboard,
   copyDashboard,
+  insertWorksheet,
 } from '@/data/store'
 
 function idOf(p) {
@@ -63,27 +64,61 @@ export function _exists(p) {
   return Promise.resolve({ data: { flag: flag } })
 }
 
-// 导入大屏（本地导入由页面读文件后调用）
+// 导入大屏（页面读文件解析后调用）：optSet=update 时覆盖同名大屏
 export function _impDashboard(p) {
   p = p || {}
-  let row = insertDashboard(p)
+  let exist = listDashboards().find((d) => d.title === p.title)
+  if (exist && p.optSet === 'update') {
+    deleteDashboard(exist.id)
+  }
+  let row = insertDashboard({
+    title: p.title,
+    themeId: p.themeId,
+    jsfragment: p.jsfragment,
+    waterconfig: p.waterconfig,
+    content: '[]',
+  })
+  let sheets = p.sheets
+  if (!sheets) {
+    // 兼容 content 里带组件配置的旧格式（字符串或数组两种形态）
+    let cells = p.content
+    if (typeof cells === 'string') {
+      try {
+        cells = JSON.parse(cells || '[]')
+      } catch (e) {
+        cells = []
+      }
+    }
+    if (!Array.isArray(cells)) {
+      cells = []
+    }
+    sheets = cells.map((c) => ({ gridPos: c.gridPos, content: c.content }))
+  }
+  ;(sheets || []).forEach((s) => {
+    insertWorksheet({ dashboardId: row.id, content: s.content, gridPos: s.gridPos })
+  })
   return Promise.resolve({ data: { code: 200, item: { id: row.id } } })
 }
 
-// 导出 / 上传地址：纯前端用文件对话框，无服务端地址
-export function _exportDashboardUrl() {
-  return ''
-}
-export function _uploadurl() {
-  return ''
-}
-
-// 导出 PDF / 图片：纯前端在页面里用截图实现，这里占位
-export function _exportPdf() {
-  return Promise.resolve({ data: {} })
-}
-export function _exportImage() {
-  return Promise.resolve({ data: {} })
+// 导出大屏数据（JSON 文件内容）：大屏行 + 各组件配置
+export function _exportDashboardData(p) {
+  let dash = getDashboard(idOf(p))
+  if (!dash) {
+    return null
+  }
+  let cells = []
+  try {
+    cells = JSON.parse(dash.content || '[]')
+  } catch (e) {
+    cells = []
+  }
+  return {
+    title: dash.title,
+    themeId: dash.themeId,
+    jsfragment: dash.jsfragment,
+    waterconfig: dash.waterconfig,
+    sheets: cells.map((c) => ({ gridPos: c.gridPos, content: c.content })),
+  }
 }
 
 // 项目分组：纯前端无项目，恒空

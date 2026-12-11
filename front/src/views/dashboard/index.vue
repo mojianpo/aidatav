@@ -75,11 +75,10 @@
               <el-upload
                 class="upload-file"
                 ref="upload"
-                :action="uploadurl"
+                :http-request="handleImportFile"
                 :accept="fileType"
                 :on-change="handleChange"
                 clearFiles
-                :on-success="handleFileSuccess"
                 :before-upload="handleFileBeforeUp"
                 :limit="1"
                 :file-list="fileList"
@@ -372,9 +371,7 @@
                 :themeId="currentThemeId"
                 :compId="compId"
                 :compType="1"
-                @exportAction="exportAction"
                 @exportJsonAction="exportJsonAction"
-                @exportImageAction="exportImageAction"
               ></sharemore>
             </span>
             <template
@@ -456,23 +453,6 @@
     </el-container>
     <bes-pick-dsdata />
 
-    <form
-      ref="exportform"
-      style="display: none"
-      method="post"
-      target="_exportiframe"
-      :action="exportUrl"
-    >
-      <input type="hidden" name="pjid" :value="pjid" />
-      <input type="hidden" name="token" :value="token" />
-      <input type="hidden" name="ssoToken" :value="ssoToken" />
-      <input type="hidden" name="ssoSid" :value="ssoSid" />
-    </form>
-    <iframe
-      id="_exportiframe"
-      name="_exportiframe"
-      style="display: none"
-    ></iframe>
   </div>
 </template>
 
@@ -486,12 +466,9 @@ import {
   _copyDashboard,
   _dashboardInfo,
   _updateDashboard,
-  _exportDashboardUrl,
-  _uploadurl,
+  _exportDashboardData,
   _exists,
   _impDashboard,
-  _exportPdf,
-  _exportImage,
   _getGroups,
   _moveto,
   _copyto,
@@ -514,7 +491,7 @@ import {
   formatBg,
   autoplayAnimate,
 } from '@/utils/index'
-import { Message, MessageBox, Loading } from 'element-ui'
+import { Message, MessageBox } from 'element-ui'
 import BesPickDsdata from '@/views/editchart/data/PickDsdata.vue'
 import storage from '@/utils/storage'
 import $ from 'jquery'
@@ -557,12 +534,6 @@ export default {
       presetLines: [],
       dashboarduikey: '' + new Date().getTime(),
       keyword: '',
-      pjid: '',
-      token: '',
-      ssoToken: '',
-      ssoSid: '',
-      uploadurl: '',
-      exportUrl: '',
       impAble: false,
       fileList: [],
       fileType: '.json',
@@ -740,18 +711,8 @@ export default {
     storage.removeItem(storage.VGFS)
     storage.removeItem(storage.GFS)
     storage.setItem(storage.MODE, 'manage')
-    this.uploadurl = _uploadurl()
   },
   mounted() {
-    this.token = storage.getItem(storage.CUR_TOKEN) || ''
-    let user = storage.getItemObj(storage.CUR_PO)
-    if (user && user.ssoToken) {
-      this.ssoToken = user.ssoToken
-    }
-    if (user && user.ssoSid) {
-      this.ssoSid = user.ssoSid
-    }
-    this.pjid = getUrlParam('pjid') || ''
     if (
       sessionStorage.getItem('activeDashboardIndex') === null ||
       sessionStorage.getItem('activeDashboardIndex') === undefined
@@ -905,14 +866,9 @@ export default {
     hasPermission(ar) {
       return hasPermission(ar)
     },
-    exportAction(dashboardId) {
-      _exportPdf(dashboardId)
-    },
+    // PDF/图片导出已在 sharemore 内本地完成，导出成功后的事件只留 JSON 导出
     exportJsonAction(dashboardId) {
       this.expDashboard(this.activeDashboardIndex, { id: dashboardId })
-    },
-    exportImageAction(dashboardId) {
-      _exportImage(dashboardId)
     },
     handleFileBeforeUp(file) {
       this.dashboardForm.content = null
@@ -920,21 +876,33 @@ export default {
         this.$refs.dashboardForm.clearValidate()
       }
     },
-    handleFileSuccess(res, file, fileList) {
-      if (res.success) {
+    // 本地读取上传的 JSON 文件（不再经过服务端）
+    handleImportFile(options) {
+      let file = options.file
+      let reader = new FileReader()
+      reader.onload = (e) => {
         try {
-          let dd = JSON.parse(res.content)
-          if (dd) {
+          let dd = JSON.parse(e.target.result)
+          if (dd && typeof dd === 'object') {
             this.dashboardForm.addDashboardName = dd.title || ''
             this.dashboardForm.content = dd
+            options.onSuccess({})
+          } else {
+            this.$message({
+              type: 'error',
+              message: this.$t('action.wrongfiletype'),
+            })
+            options.onError(new Error('wrong file type'))
           }
-        } catch (e) {}
-      } else {
-        this.$message({
-          type: 'error',
-          message: this.$t('action.wrongfiletype'),
-        })
+        } catch (e2) {
+          this.$message({
+            type: 'error',
+            message: this.$t('action.wrongfiletype'),
+          })
+          options.onError(e2)
+        }
       }
+      reader.readAsText(file)
     },
     beforeRemove() {
       this.dashboardForm.content = null
@@ -1587,29 +1555,22 @@ export default {
       })
     },
     expDashboard(index, item) {
-      this.exportUrl = _exportDashboardUrl(item.id)
-
-      const options = {
-        text: '',
-        lock: true,
-        fullscreen: true,
-        background: 'rgba(0,0,0,0.1)',
+      let data = _exportDashboardData(item.id)
+      if (!data) {
+        return
       }
-
-      let loadingInstance = null
-      function showLoading() {
-        loadingInstance = Loading.service(options)
-      }
-      function closeLoading() {
-        loadingInstance.close()
-        loadingInstance = null
-      }
-      showLoading()
+      let blob = new Blob([JSON.stringify(data, null, 2)], {
+        type: 'application/json',
+      })
+      let link = document.createElement('a')
+      link.href = URL.createObjectURL(blob)
+      link.download = (data.title || 'dashboard') + '.json'
+      document.body.appendChild(link)
+      link.click()
       setTimeout(() => {
-        this.$refs.exportform.submit()
-      }, 100)
-
-      setTimeout(closeLoading, 1000)
+        URL.revokeObjectURL(link.href)
+        document.body.removeChild(link)
+      }, 1000)
     },
     copyDashboard(index, item) {
       // copy
