@@ -1,9 +1,6 @@
 <template>
   <div class="app-layout">
     <el-container class="app-layout_container">
-      <el-header class="app-layout_header" style="height: 50px; z-index: 2">
-        <app-header />
-      </el-header>
       <el-main class="app-layout_content">
         <router-view :key="$route.fullPath" />
       </el-main>
@@ -12,13 +9,9 @@
 </template>
 
 <script>
-import AppHeader from './AppHeader.vue'
 import { getUrlParam } from '@/utils/index.js'
 export default {
   name: 'AppLayout',
-  components: {
-    AppHeader
-  },
   data () {
     return {
       redirect: ''
@@ -45,13 +38,9 @@ export default {
     height: 100%;
     display: flex;
     flex-direction: column;
-    .app-layout_header {
-      padding: 0;
-      background-color: #fff;
-    }
     .app-layout_content {
       flex: 1 0 auto;
-      height: calc(100% - 50px);
+      height: 100%;
       padding: 0;
     }
   }

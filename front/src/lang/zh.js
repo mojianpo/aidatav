@@ -12,9 +12,6 @@ export default {
     '/yibiaoban': '仪表板',
     '/baogaoban': '报告板',
   },
-  layout: {
-    dashboard: '仪表板',
-  },
   themes: {
     title: '选择主题',
     white: '经典版',
