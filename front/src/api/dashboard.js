@@ -4,6 +4,7 @@ import {
   getDashboard,
   insertDashboard,
   updateDashboard,
+  replaceDashboardSheets,
 } from '@/data/store'
 
 function idOf(p) {
@@ -71,6 +72,26 @@ export function _exportDashboardData(p) {
     waterconfig: dash.waterconfig,
     sheets: cells.map((c) => ({ gridPos: c.gridPos, content: c.content })),
   }
+}
+
+// 导入大屏数据（JSON 文件内容）并整份覆盖指定大屏：大屏行 + 各组件配置
+export function _importDashboardData(p) {
+  p = p || {}
+  let dash = getDashboard(idOf(p))
+  if (!dash) {
+    return Promise.resolve({ data: { code: 500 } })
+  }
+  let data = p.data || {}
+  let cells = replaceDashboardSheets(dash.id, data.sheets || [])
+  updateDashboard(dash.id, {
+    themeId: data.themeId || 'white',
+    jsfragment: data.jsfragment || '',
+    waterconfig:
+      typeof data.waterconfig === 'string'
+        ? data.waterconfig
+        : JSON.stringify(data.waterconfig || ''),
+  })
+  return Promise.resolve({ data: { code: 200, cells: cells } })
 }
 
 // 嵌入来源检查：纯前端无白名单，恒放行

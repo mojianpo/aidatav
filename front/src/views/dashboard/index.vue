@@ -79,6 +79,22 @@
             <template v-if="hasPermission(['sys:project:visualdesign'])">
               <span style="display: inline-block; margin-right: 12px">
                 <el-button
+                  class="btn iconfont bes-shangchuan"
+                  @click="importJsonClick"
+                  >{{ $t('common.importJson') }}</el-button
+                >
+                <input
+                  ref="importJsonFile"
+                  type="file"
+                  accept=".json,application/json"
+                  style="display: none"
+                  @change="importJsonFile"
+                />
+              </span>
+            </template>
+            <template v-if="hasPermission(['sys:project:visualdesign'])">
+              <span style="display: inline-block; margin-right: 12px">
+                <el-button
                   class="btn iconfont bes-baocun1"
                   @click="saveDashboard"
                   >{{ $t('common.save') }}</el-button
@@ -124,6 +140,7 @@ import {
   _dashboardInfo,
   _updateDashboard,
   _exportDashboardData,
+  _importDashboardData,
 } from '@/api/dashboard'
 
 import charts from '@/components/ChartList/charts'
@@ -575,6 +592,90 @@ export default {
         URL.revokeObjectURL(link.href)
         document.body.removeChild(link)
       }, 1000)
+    },
+    importJsonClick() {
+      this.$refs.importJsonFile.value = ''
+      this.$refs.importJsonFile.click()
+    },
+    importJsonFile(e) {
+      let file = e.target.files && e.target.files[0]
+      if (!file) {
+        return
+      }
+      let reader = new FileReader()
+      reader.onload = () => {
+        this.applyImportedJson(reader.result)
+      }
+      reader.readAsText(file)
+    },
+    // 导入导出的仪表板 JSON，整份覆盖当前仪表板（含保存），标题不动
+    applyImportedJson(text) {
+      let data = null
+      try {
+        data = JSON.parse(text)
+      } catch (e) {
+        data = null
+      }
+      if (!data || !Array.isArray(data.sheets)) {
+        this.$message({
+          type: 'error',
+          message: this.$t('action.importJsonFail'),
+        })
+        return
+      }
+      if (this.activeDashboardIndex < 0) {
+        return
+      }
+      try {
+        let dash = this.dashboardList[this.activeDashboardIndex]
+        _importDashboardData({ id: dash.id, data: data }).then((res) => {
+          if (res.data.code !== 200) {
+            this.$message({
+              type: 'error',
+              message: this.$t('action.importJsonFail'),
+            })
+            return
+          }
+          dash.themeId = data.themeId || 'white'
+          dash.jsfragment = data.jsfragment || ''
+          dash.waterconfig =
+            typeof data.waterconfig === 'string'
+              ? data.waterconfig
+              : JSON.stringify(data.waterconfig || '')
+          this.watermarkerSetting = {}
+          try {
+            if (dash.waterconfig) {
+              this.watermarkerSetting = JSON.parse(dash.waterconfig)
+            }
+          } catch (e) {
+            this.watermarkerSetting = {}
+          }
+          // 画布按导入的格子重排，和 selectDashboard 载入的形状一致
+          this.chartLayout = (res.data.cells || []).map((item, index) => {
+            return {
+              workSheetId: item.workSheetId,
+              content: item.content,
+              h: item.gridPos.h,
+              w: item.gridPos.w,
+              x: item.gridPos.x,
+              y: item.gridPos.y,
+              i: index,
+              jsfragment: dash.jsfragment,
+            }
+          })
+          this.$store.commit('SET_DATACHANGED', false)
+          this.refreshJsfragment()
+          this.$message({
+            type: 'success',
+            message: this.$t('action.importJsonSuccess'),
+          })
+        })
+      } catch (e) {
+        this.$message({
+          type: 'error',
+          message: this.$t('action.importJsonFail'),
+        })
+      }
     },
     // 选择仪表板
     async selectDashboard(index, item, fr, flag) {

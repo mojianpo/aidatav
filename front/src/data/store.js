@@ -175,6 +175,44 @@ export function deleteWorksheet(param) {
   return true
 }
 
+// 导入覆盖：整份替换看板的组件，组件独立存储同步更新，双份保持一致
+export function replaceDashboardSheets(dashboardId, cells) {
+  let sheets = read(KEY_SHEET, {})
+  // 旧组件记录整批清掉，别留孤儿
+  Object.keys(sheets).forEach((id) => {
+    if (sheets[id].dashboardId === dashboardId) {
+      delete sheets[id]
+    }
+  })
+  let out = []
+  ;(cells || []).forEach((c) => {
+    let obj =
+      typeof c.content === 'string'
+        ? JSON.parse(c.content || '{}')
+        : clone(c.content || {})
+    // 文件里带 id 就沿用，联动引用不断；缺失或和别的看板撞 id 才新建
+    let id = obj.id
+    if (!id || sheets[id]) {
+      id = uid('sheet')
+    }
+    obj.id = id
+    out.push({
+      workSheetId: id,
+      gridPos: c.gridPos || { x: 0, y: 0, w: 24, h: 12 },
+      content: obj,
+    })
+    sheets[id] = {
+      id: id,
+      dashboardId: dashboardId,
+      content: JSON.stringify(obj),
+      jsfragment: '',
+    }
+  })
+  write(KEY_SHEET, sheets)
+  saveSheetCells(dashboardId, out)
+  return out
+}
+
 // ---------- 示例灌入 ----------
 
 export function seed() {
