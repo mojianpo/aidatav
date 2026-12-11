@@ -635,6 +635,16 @@ export default {
   watch: {
     chartLayout: {
       handler(newVal, oldVal) {
+        // 脏数据兜底：格子缺 i 会让 vue-grid-layout 直接报错，content 是假值会在内部崩，
+        // 进网格前统一补齐 i、把假值 content 兜成空配置，别让一格坏数据废掉整块画布
+        newVal.forEach((item, index) => {
+          if (item.i === null || item.i === undefined) {
+            this.$set(item, 'i', index)
+          }
+          if (!item.content) {
+            this.$set(item, 'content', {})
+          }
+        })
         // this.layoutList = JSON.parse(JSON.stringify(newVal))
         this.$store.commit('SET_NEWLAYOUTLIST', newVal)
         // this.suodingmap = {}
