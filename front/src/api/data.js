@@ -292,7 +292,10 @@ export default {
     param = param || {}
     let dash = getDashboard(param.id)
     if (!dash) {
-      return Promise.resolve({ data: null })
+      // 找不到看板也按正常结构返回，别让分享页在 res.data.item 上抛错
+      return Promise.resolve({
+        data: { item: null, compType: 1, data: { content: '[]' }, water: '' },
+      })
     }
     return Promise.resolve({
       data: {
@@ -302,7 +305,8 @@ export default {
           jsfragment: dash.jsfragment,
           content: dash.content,
         },
-        compType: 0,
+        // 1 = 整屏看板（网格渲染）；0 是单组件模式，写死 0 会让整屏分支永远走不到
+        compType: 1,
         data: { content: dash.content },
         water: dash.waterconfig || '',
       },
