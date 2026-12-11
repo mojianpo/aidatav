@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## 项目概述
 
-DataCool（aidatav）前端，一个 Vue 2 的大屏 / BI 数据可视化产品：可拖拽的仪表盘、报表、故事板，内置大量图表与控件。中文界面，代码注释多为中文。后端为 `datacool-dvc`，前端只负责展示与编辑，数据经 HTTP/WebSocket 接口获取。
+datav（aidatav）前端，一个 Vue 2 的大屏 / BI 数据可视化产品：可拖拽的仪表盘、报表、故事板，内置大量图表与控件。中文界面，代码注释多为中文。后端为 `datacool-dvc`，前端只负责展示与编辑，数据经 HTTP/WebSocket 接口获取。
 
 技术栈：Vue 2.6 + Element UI + Vuex + Vue Router 3，构建用 Vue CLI 3（webpack）。核心可视化：ECharts 5（含 echarts-gl / liquidfill）、D3、@antv/G6、@antv/S2。布局用 vue-grid-layout。
 

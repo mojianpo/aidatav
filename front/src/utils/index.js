@@ -495,7 +495,6 @@ function storageFormat(type, value, lang){
 }
 
 export function numberGolbalFormat(flag, value, type, lang) {
-  debugger
   if (value === null || value === undefined) {
     return ''
   }
