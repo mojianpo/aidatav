@@ -25,35 +25,17 @@
     </div>
     <div>
       <div v-if="forbiddata" class="dsname">{{ dsname }}</div>
-      <el-select
-        v-else
-        v-model="dsdata"
-        :disabled="isDisabled"
-        :placeholder="placeholder"
-        value-key="id"
-        filterable
-        class="data-select"
-        ref="mySelect"
-        @change="handleSelectChange"
-      >
-        <el-option-group
-          v-for="group in dsdataList"
-          :key="group.id"
-          :label="group.name"
-        >
-          <el-option
-            v-for="item in group.dataLst"
-            :key="item.id"
-            :label="item.name"
-            :value="item"
-          >
-          </el-option>
-        </el-option-group>
-      </el-select>
-      <!-- <el-tooltip placement="bottom">
-        <div slot="content">{{dsname}}</div>
-        <span style="display: inline-block;width: 100%;overflow: hidden;white-space: nowrap;text-overflow: ellipsis;line-height: 16px;">{{dsname}}</span>
-      </el-tooltip> -->
+      <template v-else>
+        <el-input
+          type="textarea"
+          :rows="6"
+          v-model="srcdataText"
+          class="data-textarea"
+          :placeholder="placeholder"
+          @change="applySrcdata"
+        ></el-input>
+        <div v-if="jsonError" class="data-error">{{ jsonError }}</div>
+      </template>
     </div>
   </div>
 </template>
@@ -61,9 +43,7 @@
 <script>
 import chartSrv from '@/components/ChartList/charts.js'
 import bus from '@/utils/bus.js'
-import { getDm, showDsData } from '@/views/controller/pickdata.js'
 import { generateDM } from '@/utils/index'
-import storage from '@/utils/storage.js'
 
 export default {
   name: 'Data',
@@ -95,57 +75,18 @@ export default {
     dataJson: Object,
   },
   computed: {
-    unidataid: function () {
-      if (this.dataid === '') {
-        return this.editdataid
-      } else {
-        return this.dataid
-      }
-    },
     dsname: function () {
-      if (!this.dsdataname) {
-        this.getDm('', this.dataJson.ds.srcdata)
-        return this.editdsdataname
-      } else {
-        return this.dsdataname
-      }
-    },
-    dsdataItem: function () {
-      let tem = {}
-      this.dsdataList.forEach((item) => {
-        if (item.dataLst) {
-          item.dataLst.forEach((dataLstItem) => {
-            if (dataLstItem.name === this.dsname) {
-              tem = dataLstItem
-            }
-          })
-        }
-      })
-      return tem
+      return this.editdsdataname || this.dsdataname || '自定义数据'
     },
   },
   data() {
     return {
-      dataid: '',
       dsdataname: '',
-      generateData: [],
-      dsdata: '',
-      dsdataList: [],
-      isDisabled: true,
-      placeholder: '加载中',
+      srcdataText: '',
+      jsonError: '',
+      placeholder:
+        '每行一个对象的 JSON 数组，如 [{"月份": "1月", "销售额": 100}]',
     }
-  },
-  watch: {
-    editdataid: {
-      handler(val, oldVal) {
-        if (val) {
-          this.dsdata = { id: this.editdataid }
-          this.getDm(this.editdataid)
-        }
-      },
-      deep: true,
-      immediate: true,
-    },
   },
   methods: {
     isNeedData() {
@@ -164,16 +105,10 @@ export default {
         }
       }
     },
-    searchDsData() {
-      if (this.isNeedData()) {
-        let param = { dataid: this.unidataid }
-        bus.$emit('dsDataClick', param)
-      }
-    },
     showDsDatas() {
       if (this.isNeedData()) {
         let param = {
-          dataid: this.unidataid,
+          dataid: '',
           addFields: this.dataJson.ds.addFields,
           srcdata: this.dataJson.ds.srcdata || [],
         }
@@ -181,137 +116,63 @@ export default {
       }
     },
     refreshData() {
-      showDsData()
-        .then((res) => {
-          this.dsdataList = res
-          this.$message.success('业务数据刷新成功')
-        })
-        .catch((error) => {
-          console.error('业务数据刷新失败:', error)
-          this.$message.error('业务数据刷新失败，请重试')
-        })
+      this.applySrcdata()
     },
-    pickDsdata(data) {
-      bus.$emit('dataJson', data)
-    },
-    buildUrlParams() {
-      let items = []
-
+    // 应用文本框里的数据：校验 JSON 后写回配置并刷新字段
+    applySrcdata() {
+      let rows
       try {
-        let url = window.location.search.substring(1)
-        let vars = url.split('&')
-        for (let i = 0; i < vars.length; i++) {
-          let pars = vars[i].split('=')
-          if (pars.length === 2) {
-            let item = { name: pars[0], value: pars[1] }
-            items.push(item)
-          }
-        }
-      } catch (e) {}
-
-      try {
-        let ps = this.$route.query || {}
-        for (let k in ps) {
-          let item = { name: k, value: this.$route.query[k] }
-          items.push(item)
-        }
-      } catch (e) {}
-
-      try {
-        if (this.dataJson && this.dataJson.srcparam) {
-          for (let k in this.dataJson.srcparam) {
-            let item = { name: k, value: this.dataJson.srcparam[k] }
-            items.push(item)
-          }
-        }
-      } catch (e) {}
-
-      try {
-        if (this.dataJson.ds && this.dataJson.ds.requestParam) {
-          let requestParam = JSON.parse(this.dataJson.ds.requestParam) || {}
-          for (let key in requestParam) {
-            let item = { name: key, value: requestParam[key] }
-            items.push(item)
-          }
-        }
-      } catch (e) {}
-
-      let po = storage.getItemObj(Storage.CUR_PO)
-      if (po && po.ssoToken) {
-        let item = { name: 'dcSsoToken', value: po.ssoToken }
-        items.push(item)
+        rows = this.srcdataText.trim() ? JSON.parse(this.srcdataText) : []
+      } catch (e) {
+        this.jsonError = 'JSON 格式有误：' + e.message
+        return
       }
-
-      let params = { varname: '_', items: items }
-      return params
-    },
-    getDm(dsid, srcdata) {
-      if (dsid && dsid !== '' && dsid !== '-') {
-        let param = this.buildUrlParams()
-        getDm(dsid, param).then((res) => {
-          const data = res
-          bus.$emit('paddingDM', data)
-        })
-      } else {
-        if (srcdata) {
-          let dm = generateDM(srcdata)
-          let data = [dm.dimensions, dm.measures, dsid, srcdata]
-          bus.$emit('paddingDM', data)
-        }
+      if (!Array.isArray(rows)) {
+        this.jsonError = '数据要是行数组，如 [{"字段": "值"}]'
+        return
       }
+      this.jsonError = ''
+      this.dataJson.ds.srcdata = rows
+      this.initFromSrcdata()
     },
-    handleSelectChange(data) {
-      bus.$emit('dsEditchartData', data)
-      this.$nextTick(() => {
-        this.$refs.mySelect.blur()
-      })
+    // 按图表字段容量（dMax/mMax）从数据推导维度度量
+    initFromSrcdata() {
+      let rows = this.dataJson.ds.srcdata || []
+      let dm = generateDM(rows)
+      let panel = chartSrv.paneByType(this.dataJson.type) || {}
+      let dMax = panel.dMax >= 0 ? panel.dMax : (dm.dimensions || []).length
+      let mMax = panel.mMax >= 0 ? panel.mMax : (dm.measures || []).length
+      this.dataJson.ds.d = (dm.dimensions || [])
+        .slice(0, dMax)
+        .map((e) => Object.assign({ sortTime: 0, sort: 0 }, e))
+      this.dataJson.ds.m = (dm.measures || [])
+        .slice(0, mMax)
+        .map((e) =>
+          Object.assign({ sortTime: 0, sort: 0, polyModel: '总和' }, e)
+        )
+      bus.$emit('paddingDM', [dm.dimensions, dm.measures, '', rows])
     },
   },
   created() {
     bus.$on('pickDsdata', (data) => {
-      if (this.dataid === data.id) {
-        return
+      if (data && data.srcdata) {
+        this.srcdataText = JSON.stringify(data.srcdata, null, 2)
+        this.dataJson.ds.srcdata = data.srcdata
+        this.initFromSrcdata()
       }
-      this.dataid = data.id
-      this.dsdataname = data.name || ''
-      // this.getDm(this.dataid, data.srcdata || [])
-      this.pickDsdata({
-        dataid: this.dataid,
-        keepScales: data.keepScales,
-        srcdata: data.srcdata || [],
-      })
     })
-
-    showDsData()
-      .then((res) => {
-        this.dsdataList = res
-        if (
-          !this.editdataid &&
-          this.dataJson &&
-          this.dataJson.type &&
-          this.dataJson.type === 'bar'
-        ) {
-          if (
-            this.dsdataList.length > 0 &&
-            this.dsdataList[0].dataLst &&
-            this.dsdataList[0].dataLst.length > 0
-          ) {
-            this.dsdata = this.dsdataList[0].dataLst[0]
-            this.handleSelectChange(this.dsdata)
-          }
-        }
-      })
-      .finally(() => {
-        this.isDisabled = false
-        this.placeholder = '请选择'
-      })
+    this.srcdataText = JSON.stringify(
+      (this.dataJson.ds && this.dataJson.ds.srcdata) || [],
+      null,
+      2
+    )
   },
   beforeDestroy() {
     bus.$off('pickDsdata')
   },
   mounted() {
     if (this.newChart && this.isNeedData()) {
-      this.$nextTick(() => this.searchDsData())
+      this.$nextTick(() => this.initFromSrcdata())
     }
   },
 }
@@ -319,7 +180,7 @@ export default {
 <style lang="scss" scoped>
 .editchart-data {
   padding: 0 15px 0 14px;
-  height: 80px;
+  min-height: 80px;
   border-bottom: 1px solid #ebebeb;
   > span {
     display: flex;
@@ -368,15 +229,19 @@ export default {
       }
     }
   }
-  .data-select {
-    ::v-deep .el-input__inner {
-      height: 32px;
-      line-height: 32px;
-    }
-    ::v-deep .is-disabled .el-input__inner {
-      cursor: default;
+  .data-textarea {
+    ::v-deep textarea {
+      font-family: Consolas, Monaco, monospace;
+      font-size: 12px;
     }
   }
+}
+
+.data-error {
+  color: #f56c6c;
+  font-size: 12px;
+  line-height: 18px;
+  white-space: normal;
 }
 
 .dsname {
