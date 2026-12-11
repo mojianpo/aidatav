@@ -643,6 +643,17 @@ export default {
           }
           if (!item.content) {
             this.$set(item, 'content', {})
+          } else if (typeof item.content === 'string') {
+            // 旧数据 content 是 JSON 字符串，统一转成对象再往下走
+            try {
+              this.$set(item, 'content', JSON.parse(item.content) || {})
+            } catch (e) {
+              this.$set(item, 'content', {})
+            }
+          }
+          // 组件配置的 id 与 worksheet id 一致，编辑、复制、联动都按它找记录
+          if (item.workSheetId && item.content.id !== item.workSheetId) {
+            this.$set(item.content, 'id', item.workSheetId)
           }
         })
         // this.layoutList = JSON.parse(JSON.stringify(newVal))
@@ -975,7 +986,9 @@ export default {
     },
     resizeGrid(e) {
       this.$nextTick(() => {
-        let ceilHeight = window.g.ceilHeight
+        // 单元格高度默认 30（与仪表板配置里的默认一致）；没配 window.g.ceilHeight 时
+        // 别让它掉进 vue-grid-layout 的 150 默认值，不然组件会被拉得又窄又高
+        let ceilHeight = window.g.ceilHeight || 30
         if (this.chartLayout && this.chartLayout.length > 0) {
           let jsf = this.chartLayout[0].jsfragment
           if (jsf) {

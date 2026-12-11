@@ -175,6 +175,15 @@ export default {
         })
       } else {
         _uodatesheetInfo(temUpdate).then((res) => {
+          if (res.data.code !== 200) {
+            // 找不到要保存的组件：别假装保存成功，留在编辑页让用户重试
+            this.dataChanged = true
+            this.$message({
+              type: 'error',
+              message: this.$t('action.saveFail'),
+            })
+            return
+          }
           saveSnapshot(compId, compType, dom, this.dataJson.themeId).then(
             (res) => {
               const mode = storage.getItem('mode') || 'manage'

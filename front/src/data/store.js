@@ -104,8 +104,13 @@ export function getWorksheet(id) {
 
 export function insertWorksheet(param) {
   let id = uid('sheet')
-  let content =
-    typeof param.content === 'string' ? param.content : JSON.stringify(param.content || {})
+  let obj =
+    typeof param.content === 'string'
+      ? JSON.parse(param.content || '{}')
+      : clone(param.content || {})
+  // 组件配置的 id 与 worksheet id 保持一致，编辑、复制、联动都按它找记录
+  obj.id = id
+  let content = JSON.stringify(obj)
   let sheets = read(KEY_SHEET, {})
   sheets[id] = {
     id: id,
@@ -114,11 +119,12 @@ export function insertWorksheet(param) {
     jsfragment: param.jsfragment || '',
   }
   write(KEY_SHEET, sheets)
-  // 同步挂进看板内嵌副本，默认摆右下角 8x6
+  // 同步挂进看板内嵌副本
   let cells = sheetCells(param.dashboardId)
   cells.push({
     workSheetId: id,
-    gridPos: param.gridPos || { x: 0, y: 0, w: 8, h: 6 },
+    // 新组件默认给近似正方形的格子，别一上来又窄又高
+    gridPos: param.gridPos || { x: 0, y: 0, w: 24, h: 12 },
     content: JSON.parse(content),
   })
   saveSheetCells(param.dashboardId, cells)
@@ -131,8 +137,13 @@ export function updateWorksheet(param) {
   if (!old) {
     return false
   }
-  let content =
-    typeof param.content === 'string' ? param.content : JSON.stringify(param.content || {})
+  let obj =
+    typeof param.content === 'string'
+      ? JSON.parse(param.content || '{}')
+      : clone(param.content || {})
+  // 组件配置的 id 与 worksheet id 保持一致，编辑、复制、联动都按它找记录
+  obj.id = param.id
+  let content = JSON.stringify(obj)
   sheets[param.id] = Object.assign({}, old, {
     content: content,
     jsfragment: param.jsfragment !== undefined ? param.jsfragment : old.jsfragment,

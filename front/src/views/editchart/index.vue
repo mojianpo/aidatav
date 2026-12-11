@@ -433,6 +433,8 @@ export default {
             tmpdataJson.titleFontSize = null
           }
           this.dataJson = tmpdataJson
+          // 组件配置的 id 就是 worksheet id，旧配置里可能没存；丢了保存会找错记录、静默落空
+          this.dataJson.id = sheetId
           const panelJson = chartSrv.paneByType(this.dataJson.type)
           if (panelJson) {
             this.dataJson.algorithms = panelJson.algorithms || []

@@ -25,8 +25,9 @@ export function _insertsheetInfo(p) {
 }
 
 export function _uodatesheetInfo(p) {
-  updateWorksheet(p || {})
-  return Promise.resolve({ data: { code: 200 } })
+  let ok = updateWorksheet(p || {})
+  // 找不到要更新的组件就报失败，别让界面显示保存成功而实际没存上
+  return Promise.resolve({ data: { code: ok ? 200 : 500 } })
 }
 
 // 分析结果检查：本地无分析任务，恒可删
