@@ -624,13 +624,9 @@ export default {
     kvwaterfall,
     zhibiaoshuiweiqiutu,
     fivekv,
-    unifyKVChart,
-    panjiSelect,
-    mapfilter0,
-    mapfilter2,
-    mapfilter
+    unifyKVChart
   ],
-  // 已从「添加图表」中移除的 AIOPS/WG/DGP 系列组件，保留注册信息供已有看板渲染与编辑
+  // 已从「添加图表」中移除的组件（AIOPS/WG/DGP 系列、磐基过滤选择器、地图过滤器），保留注册信息供已有看板渲染与编辑
   removedPanels: [
     wgbaifenbizhutu,
     wgLargeInstanceChart,
@@ -653,7 +649,11 @@ export default {
     shujudituother,
     dgpbloodtopo,
     dgpshujuku,
-    dgprenkouxinxi
+    dgprenkouxinxi,
+    panjiSelect,
+    mapfilter0,
+    mapfilter2,
+    mapfilter
   ],
   otherPanels: [
     layout2,
