@@ -1,6 +1,6 @@
 <template>
   <div class="app-layout">
-    <el-container class="app-layout_container" v-if="pjid && pjid != ''">
+    <el-container class="app-layout_container">
       <el-header class="app-layout_header" style="height: 50px; z-index: 2">
         <app-header />
       </el-header>
@@ -21,12 +21,10 @@ export default {
   },
   data () {
     return {
-      pjid: '',
       redirect: ''
     }
   },
   created () {
-    this.pjid = this.$route.query.pjid || getUrlParam('pjid')
     if (location.href.indexOf('#') === -1 || location.href.endsWith('#/')) {
       this.redirect = getUrlParam('redirect') || ''
     }
