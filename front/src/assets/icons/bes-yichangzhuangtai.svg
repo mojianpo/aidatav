@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="30px" height="26px" viewBox="0 0 30 26" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>异常状态图</title>
+    <defs>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-1">
+            <stop stop-color="#74CDFF" stop-opacity="0.984297532" offset="0%"></stop>
+            <stop stop-color="#409FFF" stop-opacity="0.683983009" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-2">
+            <stop stop-color="#74CDFF" stop-opacity="0.984297532" offset="0%"></stop>
+            <stop stop-color="#409FFF" stop-opacity="0.68198208" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-3">
+            <stop stop-color="#74CDFF" stop-opacity="0.984297532" offset="0%"></stop>
+            <stop stop-color="#409FFF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="100%" y1="100%" x2="0%" y2="9.86838568%" id="linearGradient-4">
+            <stop stop-color="#4B6EEF" offset="0%"></stop>
+            <stop stop-color="#82A7F8" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="87.5555556%" y1="100%" x2="12.4444444%" y2="9.86838568%" id="linearGradient-5">
+            <stop stop-color="#82A7F8" offset="0%"></stop>
+            <stop stop-color="#4B6EEF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-6">
+            <stop stop-color="#FAD677" offset="0%"></stop>
+            <stop stop-color="#F4AD42" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-7">
+            <stop stop-color="#74CDFF" stop-opacity="0.984297532" offset="0%"></stop>
+            <stop stop-color="#409FFF" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="编组-5备份-180" transform="translate(-35.000000, -11.500000)">
+            <g id="编组-4" transform="translate(24.000000, 8.000000)">
+                <g id="异常状态图" transform="translate(11.000000, 4.000000)">
+                    <polygon id="矩形---备份-1" fill="#000000" opacity="0" points="0 0 30 0 30 24 0 24"></polygon>
+                    <polygon id="矩形" fill="url(#linearGradient-1)" points="8.0253814 14.5654297 12 15 12 20.6078606 8 18.5869236"></polygon>
+                    <polygon id="矩形备份-136" fill="url(#linearGradient-2)" transform="translate(18.523244, 17.954964) scale(-1, 1) translate(-18.523244, -17.954964) " points="16.58181 15 20.4646772 15.4429245 20.4646772 20.9099274 16.58181 18.9652634"></polygon>
+                    <polygon id="矩形备份-135" fill="url(#linearGradient-3)" points="12 16.5 16.8693085 16.5 16.8693085 21.7286377 14.4346542 22.9652634 12 21.7286377"></polygon>
+                    <path d="M9.79035098,9.40996409 L19.840825,8.26502513 C20.3895607,8.20251377 20.8850742,8.59667641 20.9475856,9.14541202 C20.9644177,9.29316707 20.9480837,9.44281617 20.8997733,9.583461 L18.0374259,17.9165266 C17.9372551,18.2081508 17.7081508,18.4372551 17.4165266,18.5374259 L9.083461,21.3997733 C8.56113141,21.5791897 7.99225388,21.3012036 7.81283747,20.778874 C7.764527,20.6382292 7.74819304,20.4885801 7.76502513,20.340825 L8.90996409,10.290351 C8.96266763,9.82771009 9.32771009,9.46266763 9.79035098,9.40996409 Z" id="矩形" fill="url(#linearGradient-4)" transform="translate(14.500000, 15.000000) rotate(45.000000) translate(-14.500000, -15.000000) "></path>
+                    <rect id="矩形" fill="url(#linearGradient-5)" x="8" y="1.5" width="13" height="15" rx="1"></rect>
+                    <path d="M17.2484767,4.88639202 C18.0400848,4.88639202 18.68181,5.52811721 18.68181,6.31972535 L18.68181,11.6530587 C18.68181,12.4446668 18.0400848,13.086392 17.2484767,13.086392 L11.9151433,13.086392 C11.1235352,13.086392 10.48181,12.4446668 10.48181,11.6530587 L10.48181,6.31972535 C10.48181,5.52811721 11.1235352,4.88639202 11.9151433,4.88639202 L17.2484767,4.88639202 Z M17.2484767,5.08639202 L11.9151433,5.08639202 C11.2339921,5.08639202 10.68181,5.63857416 10.68181,6.31972535 L10.68181,11.6530587 C10.68181,12.3342099 11.2339921,12.886392 11.9151433,12.886392 L17.2484767,12.886392 C17.9296279,12.886392 18.48181,12.3342099 18.48181,11.6530587 L18.48181,6.31972535 C18.48181,5.63857416 17.9296279,5.08639202 17.2484767,5.08639202 Z" id="路径" fill="url(#linearGradient-6)" fill-rule="nonzero" opacity="0.236685617"></path>
+                    <path d="M16.58181,5.98639202 C17.1340947,5.98639202 17.58181,6.43410727 17.58181,6.98639202 L17.58181,10.986392 C17.58181,11.5386768 17.1340947,11.986392 16.58181,11.986392 L12.58181,11.986392 C12.0295252,11.986392 11.58181,11.5386768 11.58181,10.986392 L11.58181,6.98639202 C11.58181,6.43410727 12.0295252,5.98639202 12.58181,5.98639202 L16.58181,5.98639202 Z M16.58181,6.18639202 L12.58181,6.18639202 C12.1399822,6.18639202 11.78181,6.54456422 11.78181,6.98639202 L11.78181,10.986392 C11.78181,11.4282198 12.1399822,11.786392 12.58181,11.786392 L16.58181,11.786392 C17.0236378,11.786392 17.38181,11.4282198 17.38181,10.986392 L17.38181,6.98639202 C17.38181,6.54456422 17.0236378,6.18639202 16.58181,6.18639202 Z" id="矩形" fill="url(#linearGradient-6)" fill-rule="nonzero" opacity="0.595166888"></path>
+                    <rect id="矩形" fill="url(#linearGradient-6)" x="12.58181" y="6.98639202" width="4" height="4" rx="1"></rect>
+                    <path d="M20,1.5 C20.5522847,1.5 21,1.94771525 21,2.5 L21,15.5 C21,16.0522847 20.5522847,16.5 20,16.5 L9,16.5 C8.44771525,16.5 8,16.0522847 8,15.5 L8,2.5 C8,1.94771525 8.44771525,1.5 9,1.5 L20,1.5 Z M19.7,2.8 L9.3,2.8 L9.3,15.2 L19.7,15.2 L19.7,2.8 Z" id="矩形" fill="url(#linearGradient-7)" fill-rule="nonzero"></path>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

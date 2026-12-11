@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="31px" height="24px" viewBox="0 0 31 24" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>AI趋势检测图</title>
+    <defs>
+        <linearGradient x1="125.325309%" y1="11.062229%" x2="22.0985564%" y2="11.062229%" id="linearGradient-1">
+            <stop stop-color="#7AC2EE" offset="0%"></stop>
+            <stop stop-color="#2592FE" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-2">
+            <stop stop-color="#74CDFF" offset="0%"></stop>
+            <stop stop-color="#409FFF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-3">
+            <stop stop-color="#82A7F8" offset="0%"></stop>
+            <stop stop-color="#4B6EEF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-4">
+            <stop stop-color="#FAD677" offset="0%"></stop>
+            <stop stop-color="#F4AD42" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-5">
+            <stop stop-color="#74CDFF" offset="0%"></stop>
+            <stop stop-color="#409FFF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="46.248229%" x2="43.0061067%" y2="51.6098858%" id="linearGradient-6">
+            <stop stop-color="#74CDFF" offset="0%"></stop>
+            <stop stop-color="#409FFF" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="编组-67" transform="translate(-34.500000, -12.000000)">
+            <g id="AI趋势检测图" transform="translate(35.000000, 12.000000)">
+                <rect id="Rectangle-51" x="0" y="0" width="30" height="24"></rect>
+                <g id="编组-69" transform="translate(4.059290, 1.900000)">
+                    <path d="M6.96706651,0 L0,0 L0,6.97480788 L1.548237,6.97480788 L1.548237,1.548237 L6.96706651,1.548237 L6.96706651,0 Z" id="Vector" fill="url(#linearGradient-1)" fill-rule="nonzero"></path>
+                    <path d="M21.8814201,0 L14.9143536,0 L14.9143536,6.97480788 L16.4625906,6.97480788 L16.4625906,1.548237 L21.8814201,1.548237 L21.8814201,0 Z" id="Vector备份-4" fill="url(#linearGradient-1)" fill-rule="nonzero" transform="translate(18.397887, 3.487404) scale(-1, 1) translate(-18.397887, -3.487404) "></path>
+                    <path d="M6.96706651,13.2251921 L0,13.2251921 L0,20.2 L1.548237,20.2 L1.548237,14.7734291 L6.96706651,14.7734291 L6.96706651,13.2251921 Z" id="Vector备份-3" fill="url(#linearGradient-1)" fill-rule="nonzero" transform="translate(3.483533, 16.712596) scale(1, -1) translate(-3.483533, -16.712596) "></path>
+                    <path d="M21.8814201,13.2251921 L14.9143536,13.2251921 L14.9143536,20.2 L16.4625906,20.2 L16.4625906,14.7734291 L21.8814201,14.7734291 L21.8814201,13.2251921 Z" id="Vector备份-5" fill="url(#linearGradient-1)" fill-rule="nonzero" transform="translate(18.397887, 16.712596) scale(-1, -1) translate(-18.397887, -16.712596) "></path>
+                    <g id="柱线结合图" transform="translate(2.529028, 2.864913)">
+                        <rect id="Rectangle-51" x="0" y="0" width="17.3096044" height="13.8476835"></rect>
+                        <g id="编组-10" transform="translate(1.730960, 5.192881)">
+                            <polygon id="Rectangle-15" fill="url(#linearGradient-2)" points="3.72866633 7.86116734e-14 5.85907918 7.86116734e-14 5.85907918 8.65480221 3.72866633 8.65480221"></polygon>
+                            <rect id="Rectangle-15-Copy" fill="url(#linearGradient-3)" x="0" y="3.46192089" width="2.13041285" height="5.19288133"></rect>
+                            <rect id="Rectangle-15-Copy-2" fill="url(#linearGradient-4)" x="7.45733266" y="1.73096044" width="2.13041285" height="6.92384177"></rect>
+                            <rect id="Rectangle-15-Copy-3" fill="url(#linearGradient-5)" x="11.185999" y="4.0389077" width="2.13041285" height="4.61589451"></rect>
+                        </g>
+                        <path d="M6.22068969,1.81735548 C6.38609557,1.71496136 6.59033957,1.70358424 6.76437615,1.78322411 L6.82808903,1.81735548 L10.2969067,3.9644764 L14.0467755,2.30448511 C14.3173285,2.18466195 14.6305117,2.28956594 14.7771887,2.53844652 L14.8079863,2.59839955 C14.9278094,2.86895256 14.8229054,3.18213574 14.5740249,3.32881273 L14.5140718,3.35961034 L10.48626,5.14345713 C10.3338072,5.21097579 10.1607879,5.20882261 10.0113731,5.14003667 L9.94891218,5.10648629 L6.52398991,2.98648375 L3.09986654,5.10648629 C2.8482735,5.26223437 2.52367414,5.20121137 2.34429346,4.97476434 L2.30557509,4.91959419 C2.14982701,4.66800114 2.21085002,4.34340179 2.43729704,4.1640211 L2.4924672,4.12530274 L6.22068969,1.81735548 Z" id="路径-3" fill="url(#linearGradient-6)" fill-rule="nonzero"></path>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

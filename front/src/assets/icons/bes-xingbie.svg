@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="30px" height="25px" viewBox="0 0 30 25" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>环形对比图</title>
+    <defs>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-1">
+            <stop stop-color="#FFDDB4" stop-opacity="0.85" offset="0%"></stop>
+            <stop stop-color="#FF660B" stop-opacity="0.85" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-2">
+            <stop stop-color="#99B9FF" offset="0%"></stop>
+            <stop stop-color="#4B6EEF" offset="100%"></stop>
+        </linearGradient>
+        <path d="M11.3022764,3.73384265 C10.8741863,3.64487415 10.4378196,3.59995006 10.0000064,3.59995006 L10.0000064,0 C10.8551102,0 11.7066827,0.109677947 12.5338799,0.326349259 C14.8405605,0.930548036 16.8554195,2.33910587 18.2150536,4.297973 L15.2576368,6.35065291 C14.387471,5.09697789 13.0979612,4.19550083 11.6216855,3.8088136 Z" id="path-3"></path>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-4">
+            <stop stop-color="#FAD677" offset="0%"></stop>
+            <stop stop-color="#F4AD42" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-5">
+            <stop stop-color="#74CDFF" offset="0%"></stop>
+            <stop stop-color="#409FFF" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="编组-103" transform="translate(-35.000000, -11.500000)">
+            <g id="环形对比图" transform="translate(35.000000, 12.000000)">
+                <rect id="Rectangle-46" x="0" y="0" width="30" height="24"></rect>
+                <g id="编组-2" transform="translate(5.000000, 2.000000)" fill-rule="nonzero">
+                    <g id="编组">
+                        <g id="形状结合">
+                            <use fill="url(#linearGradient-1)" xlink:href="#path-3"></use>
+                            <use fill="url(#linearGradient-2)" xlink:href="#path-3"></use>
+                        </g>
+                        <path d="M15.2576368,6.35065291 C16.9123546,8.73465636 16.7558721,11.9336512 14.8763783,14.144778 L17.6193372,16.4762929 C20.5560461,13.0214075 20.80055,8.02297822 18.2150536,4.297973 L15.2576368,6.35065291 Z" id="路径" fill="url(#linearGradient-4)"></path>
+                        <path d="M11.3342559,19.9103369 C7.71819077,20.3976492 4.11209133,18.8748229 1.94168857,15.9211799 C-0.290725702,12.8831471 -0.624746985,8.84779893 1.07776829,5.48406315 C2.78028356,2.12032737 6.22992757,0 10,0 L10,3.59995006 C7.58715583,3.59995006 5.37938356,4.95695964 4.28977374,7.10975064 C3.20016391,9.26254164 3.41393754,11.8451646 4.84268274,13.7895057 C6.27142794,15.7338468 8.67227461,16.7093906 11.0522874,16.3126745 L11.3301365,16.2600308 C12.7108262,15.9667058 13.9587916,15.2242711 14.8763783,14.144778 L17.6193372,16.4762929 C16.0900261,18.2754479 13.9733751,19.4753881 11.6441955,19.863631 Z" id="形状结合" fill="url(#linearGradient-5)"></path>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

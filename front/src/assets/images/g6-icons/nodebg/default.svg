@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="60px" height="60px" viewBox="0 0 60 60" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>模型图标/未知</title>
+    <defs>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-1">
+            <stop stop-color="#C3CADC" offset="0.0437062937%"></stop>
+            <stop stop-color="#EDF0F7" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-2">
+            <stop stop-color="#D9E0EF" offset="0.0437062937%"></stop>
+            <stop stop-color="#FFFFFF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-3">
+            <stop stop-color="#8D98B5" offset="0%"></stop>
+            <stop stop-color="#C4CBDD" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="35.9104794%" x2="50%" y2="100%" id="linearGradient-4">
+            <stop stop-color="#1E395F" offset="0%"></stop>
+            <stop stop-color="#345480" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="21.702939%" y1="44.0728227%" x2="89.9972098%" y2="59.958936%" id="linearGradient-5">
+            <stop stop-color="#284368" offset="0%"></stop>
+            <stop stop-color="#3C5980" offset="99.9207823%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="7.5216642%" x2="50%" y2="100%" id="linearGradient-6">
+            <stop stop-color="#122743" offset="0.0655594406%"></stop>
+            <stop stop-color="#294469" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="18.735387%" x2="50%" y2="100%" id="linearGradient-7">
+            <stop stop-color="#BBC2D6" offset="0%"></stop>
+            <stop stop-color="#DAE0EF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="30.565988%" y1="40.041064%" x2="82.1833155%" y2="59.958936%" id="linearGradient-8">
+            <stop stop-color="#D9E0EF" offset="0.0437062937%"></stop>
+            <stop stop-color="#EFF1F8" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="3.64787672%" x2="50%" y2="100%" id="linearGradient-9">
+            <stop stop-color="#8D98B5" offset="0.0956075175%"></stop>
+            <stop stop-color="#C1C7D9" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="18.8473807%" x2="50%" y2="90.9987013%" id="linearGradient-10">
+            <stop stop-color="#4B6EEF" offset="0%"></stop>
+            <stop stop-color="#5A8DFF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="12.380554%" y1="43.2968137%" x2="83.1040819%" y2="59.958936%" id="linearGradient-11">
+            <stop stop-color="#4B6EEF" offset="0%"></stop>
+            <stop stop-color="#78A2FF" offset="99.9207823%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="6.9329809%" x2="50%" y2="100%" id="linearGradient-12">
+            <stop stop-color="#385DE3" offset="0%"></stop>
+            <stop stop-color="#4278F0" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="67.9111881%" y1="24.8262952%" x2="12.093724%" y2="70.7002269%" id="linearGradient-13">
+            <stop stop-color="#B6BFD6" offset="0%"></stop>
+            <stop stop-color="#C6CDE0" offset="99.9562937%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-14">
+            <stop stop-color="#B6BFD5" offset="0%"></stop>
+            <stop stop-color="#D1D6E5" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="模型图标/未知" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="编组-22" transform="translate(4.000000, 2.000000)">
+            <polygon id="矩形备份-66" fill="#BBC2D6" opacity="0.283407522" points="0 17 26 5 26 16 0 28"></polygon>
+            <polygon id="矩形备份-68" fill="#D2D8EB" opacity="0.298737282" transform="translate(39.000000, 16.500000) scale(-1, 1) translate(-39.000000, -16.500000) " points="26 17 52 5 52 16 26 28"></polygon>
+            <polygon id="矩形备份-13" fill="#8D98B5" points="26 32 52 44 26 56 0 44"></polygon>
+            <polygon id="矩形备份-7" fill="#BBC2D6" points="0 28 26 16 26 32 0 44"></polygon>
+            <polygon id="矩形备份-18" fill="#C8CFE2" points="0 17 26 5 26 6.00395748 0 18.0039575"></polygon>
+            <polygon id="矩形备份-54" fill="url(#linearGradient-1)" points="0 28 26 40 26 56 0 44"></polygon>
+            <polygon id="矩形备份-57" fill="url(#linearGradient-2)" points="0 27 26 39 26 40 0 28"></polygon>
+            <polygon id="矩形备份-17" fill="url(#linearGradient-3)" points="0 17 1 17.5282882 1 28.4556004 0 28"></polygon>
+            <polygon id="矩形备份-9" fill="#D2D8EB" transform="translate(39.000000, 30.000000) scale(-1, 1) translate(-39.000000, -30.000000) " points="26 28 52 16 52 32 26 44"></polygon>
+            <polygon id="矩形备份-56" fill="#D2D8EB" transform="translate(39.000000, 11.501979) scale(-1, 1) translate(-39.000000, -11.501979) " points="26 17 52 5 52 6.00395748 26 18.0039575"></polygon>
+            <g id="编组-21备份-3" transform="translate(23.000000, 0.000000)" fill-rule="nonzero">
+                <polygon id="路径" fill="url(#linearGradient-4)" points="18 10 18 32 0 23.7625353 0 1.8875353"></polygon>
+                <polygon id="路径" fill="url(#linearGradient-5)" points="18 10 21 8.74028161 3 0.627816912 -4.54747351e-13 1.8875353"></polygon>
+                <polygon id="路径" fill="url(#linearGradient-6)" points="18 10 18 32 21 30.6152816 21 8.74028161"></polygon>
+            </g>
+            <g id="编组-21备份-4" transform="translate(16.000000, 3.000000)" fill-rule="nonzero">
+                <polygon id="路径" fill="url(#linearGradient-7)" points="18 10 18 32 0 23.7625353 0 1.8875353"></polygon>
+                <polygon id="路径" fill="url(#linearGradient-8)" points="18 10 21 8.74028161 3 0.627816912 -4.54747351e-13 1.8875353"></polygon>
+                <polygon id="路径" fill="url(#linearGradient-9)" points="18 10 18 32 21 30.6152816 21 8.74028161"></polygon>
+            </g>
+            <g id="编组-21" transform="translate(10.000000, 6.000000)" fill-rule="nonzero">
+                <polygon id="路径" fill="url(#linearGradient-10)" points="18 10 18 32 0 23.7625353 0 1.8875353"></polygon>
+                <polygon id="路径" fill="url(#linearGradient-11)" points="18 10 21 8.74028161 3 0.627816912 -4.54747351e-13 1.8875353"></polygon>
+                <polygon id="路径" fill="url(#linearGradient-12)" points="18 10 18 32 21 30.6152816 21 8.74028161"></polygon>
+            </g>
+            <polygon id="矩形备份-55" fill="url(#linearGradient-13)" transform="translate(39.000000, 42.000000) scale(-1, 1) translate(-39.000000, -42.000000) " points="26 28 52 40 52 56 26 44"></polygon>
+            <polygon id="矩形备份-58" fill="url(#linearGradient-2)" transform="translate(39.000000, 33.500000) scale(-1, 1) translate(-39.000000, -33.500000) " points="26 27 52 39 52 40 26 28"></polygon>
+            <polygon id="矩形备份-14" fill="url(#linearGradient-14)" points="51 17.5066035 52 17 52 28 51 28.4496534"></polygon>
+        </g>
+    </g>
+</svg>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="31px" height="24px" viewBox="0 0 31 24" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>堆积折线图 2</title>
+    <defs>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-1">
+            <stop stop-color="#74CDFF" offset="0%"></stop>
+            <stop stop-color="#409FFF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-2">
+            <stop stop-color="#FAD677" offset="0%"></stop>
+            <stop stop-color="#F4AD42" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="堆积折线图" transform="translate(0.500000, -0.000000)">
+            <rect id="Rectangle-46" x="0" y="0" width="30" height="24"></rect>
+            <g id="编组-5" transform="translate(3.000000, 3.000000)">
+                <rect id="Rectangle-18-Copy" fill="#C9D0DA" x="0" y="9.91273299" width="24" height="1"></rect>
+                <polygon id="Path-4-Copy-2" fill="url(#linearGradient-1)" fill-rule="nonzero" points="12.2372308 16.9585791 18.8473307 11.984706 24.1172565 13.7773969 23.5821576 15.3504129 19.1436923 13.8404253 12.5520392 18.802197 5.85046154 16.668733 2.14045326 18.3363587 1.45954674 16.8207479 5.74932759 14.8935119"></polygon>
+                <polygon id="Path-4-Copy-3" fill="url(#linearGradient-2)" fill-rule="nonzero" points="12.1929231 6.23427145 18.7049874 0 23.9488777 0.630482226 23.7505364 2.28014001 19.2858462 1.74350222 12.5966476 8.14863978 5.85876923 5.69704068 2.18407078 7.61452917 1.41592922 6.14121025 5.74030649 3.88661769"></polygon>
+            </g>
+        </g>
+    </g>
+</svg>

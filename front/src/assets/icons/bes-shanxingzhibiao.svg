@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="31px" height="25px" viewBox="0 0 31 25" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>环指标图</title>
+    <defs>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-1">
+            <stop stop-color="#7AC2EE" offset="0%"></stop>
+            <stop stop-color="#2592FE" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-2">
+            <stop stop-color="#82A7F8" offset="0%"></stop>
+            <stop stop-color="#4B6EEF" offset="100%"></stop>
+        </linearGradient>
+        <path d="M15,17.7727893 C18.1882235,17.7727893 20.7727893,15.1882235 20.7727893,12 C20.7727893,8.8117765 18.1882235,6.22721069 15,6.22721069 C11.8117765,6.22721069 9.22721069,8.8117765 9.22721069,12 C9.22721069,15.1882235 11.8117765,17.7727893 15,17.7727893 Z" id="path-3"></path>
+        <mask id="mask-4" maskContentUnits="userSpaceOnUse" maskUnits="objectBoundingBox" x="0" y="0" width="11.5455786" height="11.5455786" fill="white">
+            <use xlink:href="#path-3"></use>
+        </mask>
+    </defs>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="环指标图" transform="translate(0.062962, 0.499020)">
+            <polygon id="矩形---备份-1" fill="#000000" opacity="0" points="0 0 30 0 30 24 0 24"></polygon>
+            <circle id="椭圆形" stroke="url(#linearGradient-1)" stroke-width="2" opacity="0.775971912" cx="15" cy="12" r="7.8011496"></circle>
+            <circle id="椭圆形" stroke="url(#linearGradient-2)" opacity="0.43859282" cx="15" cy="12" r="10.5"></circle>
+            <use id="椭圆形备份-12" stroke="url(#linearGradient-2)" mask="url(#mask-4)" stroke-width="4" stroke-dasharray="1" xlink:href="#path-3"></use>
+        </g>
+    </g>
+</svg>

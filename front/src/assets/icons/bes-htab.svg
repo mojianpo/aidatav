@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="31px" height="25px" viewBox="0 0 31 25" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>横向滑动TABS图</title>
+    <defs>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-1">
+            <stop stop-color="#74CDFF" offset="0%"></stop>
+            <stop stop-color="#409FFF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-2">
+            <stop stop-color="#74CDFF" offset="0%"></stop>
+            <stop stop-color="#409FFF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="9.86838564%" x2="50%" y2="84.3145669%" id="linearGradient-3">
+            <stop stop-color="#82A7F8" offset="0%"></stop>
+            <stop stop-color="#4B6EEF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="9.86838564%" x2="50%" y2="84.3145669%" id="linearGradient-4">
+            <stop stop-color="#82A7F8" offset="0%"></stop>
+            <stop stop-color="#4B6EEF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="9.86838564%" x2="50%" y2="84.3145669%" id="linearGradient-5">
+            <stop stop-color="#82A7F8" offset="0%"></stop>
+            <stop stop-color="#4B6EEF" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="横向滑动TABS图" transform="translate(0.062962, 0.650479)">
+            <g id="编组" opacity="0" fill="#000000">
+                <polygon id="矩形" opacity="0.860000014" points="0 0 30 0 30 24 0 24"></polygon>
+            </g>
+            <g id="编组-11" transform="translate(1.000000, 10.000000)">
+                <polygon id="路径" fill="url(#linearGradient-1)" points="9.73205948 0.264705896 8.17880925 3 3.0908609e-13 3 1.55317655 0.264705896"></polygon>
+                <polygon id="路径" fill="url(#linearGradient-2)" points="8.47947025 2.47058821 8.17880799 3 0 3 0.30058822 2.47058821"></polygon>
+                <polygon id="路径" fill="#3B8BFF" opacity="0.300000012" points="9.87601125 0 9.82594071 0.0882352963 1.64705884 0.0882352963 1.69720326 0"></polygon>
+                <polygon id="路径" fill="#3B8BFF" points="9.88235319 0 9.8322826 0.0882352963 9.42051792 0.0882352963 9.47058851 0"></polygon>
+                <polygon id="路径备份" fill="#3B8BFF" points="2.10889411 0 2.05882352 0.0882352963 1.64705884 0.0882352963 1.69712943 0"></polygon>
+            </g>
+            <g id="编组-11" transform="translate(19.117676, 10.000000)">
+                <polygon id="路径" fill="url(#linearGradient-1)" points="9.73205948 0.264705896 8.17880925 3 3.0908609e-13 3 1.55317655 0.264705896"></polygon>
+                <polygon id="路径" fill="url(#linearGradient-2)" points="8.47947025 2.47058821 8.17880799 3 0 3 0.30058822 2.47058821"></polygon>
+                <polygon id="路径" fill="#3B8BFF" opacity="0.300000012" points="9.87601125 0 9.82594071 0.0882352963 1.64705884 0.0882352963 1.69720326 0"></polygon>
+                <polygon id="路径" fill="#3B8BFF" points="9.88235319 0 9.8322826 0.0882352963 9.42051792 0.0882352963 9.47058851 0"></polygon>
+                <polygon id="路径备份" fill="#3B8BFF" points="2.10889411 0 2.05882352 0.0882352963 1.64705884 0.0882352963 1.69712943 0"></polygon>
+            </g>
+            <g id="编组-11" transform="translate(10.058838, 10.000000)">
+                <polygon id="路径" fill="url(#linearGradient-3)" points="9.73205948 0.264705896 8.17880925 3 3.0908609e-13 3 1.55317655 0.264705896"></polygon>
+                <polygon id="路径" fill="url(#linearGradient-4)" points="8.47947025 2.47058821 8.17880799 3 0 3 0.30058822 2.47058821"></polygon>
+                <polygon id="路径" fill="#00E1E4" opacity="0.300000012" points="9.87601125 0 9.82594071 0.0882352963 1.64705884 0.0882352963 1.69720326 0"></polygon>
+                <polygon id="路径" fill="url(#linearGradient-5)" points="9.88235319 0 9.8322826 0.0882352963 9.42051792 0.0882352963 9.47058851 0"></polygon>
+                <polygon id="路径备份" fill="url(#linearGradient-5)" points="2.10889411 0 2.05882352 0.0882352963 1.64705884 0.0882352963 1.69712943 0"></polygon>
+            </g>
+        </g>
+    </g>
+</svg>

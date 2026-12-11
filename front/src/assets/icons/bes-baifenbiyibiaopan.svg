@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="31px" height="25px" viewBox="0 0 31 25" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>百分比仪表盘图</title>
+    <defs>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="59.9849112%" id="linearGradient-1">
+            <stop stop-color="#409FFF" offset="0%"></stop>
+            <stop stop-color="#74CDFF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="11.6229361%" y1="60.7202787%" x2="67.1664142%" y2="41.9370364%" id="linearGradient-2">
+            <stop stop-color="#74CDFF" offset="0%"></stop>
+            <stop stop-color="#409FFF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-3">
+            <stop stop-color="#FAD677" offset="0%"></stop>
+            <stop stop-color="#F4AD42" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="97.8658344%" y1="100%" x2="2.13416558%" y2="9.86838568%" id="linearGradient-4">
+            <stop stop-color="#82A7F8" offset="0%"></stop>
+            <stop stop-color="#4B6EEF" offset="100%"></stop>
+        </linearGradient>
+        <polygon id="path-5" points="25.1798763 -0.029706955 25.7242031 2.72420311 23.029707 2.05568568"></polygon>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-6">
+            <stop stop-color="#FAD677" offset="0%"></stop>
+            <stop stop-color="#F4AD42" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="百分比仪表盘图" transform="translate(0.062962, 0.500000)">
+            <rect id="Rectangle-45" x="0" y="0" width="30" height="24"></rect>
+            <g id="编组-48" transform="translate(2.000000, 4.000000)">
+                <path d="M13,1.38620694 C20.1797017,1.38620694 26,7.20650519 26,14.3862069 L22.1,14.3862069 C22.1,9.36041572 18.0257912,5.28620694 13,5.28620694 C7.97420878,5.28620694 3.9,9.36041572 3.9,14.3862069 L0,14.3862069 C0,7.20650519 5.82029825,1.38620694 13,1.38620694 Z" id="形状结合" fill="url(#linearGradient-1)" fill-rule="nonzero" opacity="0.40155102"></path>
+                <path d="M13,1.38620694 C16.2971474,1.38620694 19.307605,2.61367206 21.5993388,4.63656836 L19.0386355,7.57836533 C17.4320665,6.15227407 15.3171736,5.28620694 13,5.28620694 C7.97420878,5.28620694 3.9,9.36041572 3.9,14.3862069 L0,14.3862069 C0,7.20650519 5.82029825,1.38620694 13,1.38620694 Z" id="形状结合" fill="url(#linearGradient-2)" fill-rule="nonzero"></path>
+                <g id="Rectangle-19" transform="translate(24.376955, 1.347248) scale(-1, -1) rotate(-90.000000) translate(-24.376955, -1.347248) ">
+                    <use fill="url(#linearGradient-3)" xlink:href="#path-5"></use>
+                    <use fill="url(#linearGradient-4)" xlink:href="#path-5"></use>
+                </g>
+                <g id="%" transform="translate(9.853500, 9.962483)" fill="url(#linearGradient-6)" fill-rule="nonzero">
+                    <path d="M1.26,3.283 C2.002,3.283 2.527,2.674 2.527,1.631 C2.527,0.595 2.002,0 1.26,0 C0.518,0 0,0.595 0,1.631 C0,2.674 0.518,3.283 1.26,3.283 Z M1.26,2.702 C0.959,2.702 0.728,2.394 0.728,1.631 C0.728,0.868 0.959,0.581 1.26,0.581 C1.561,0.581 1.799,0.868 1.799,1.631 C1.799,2.394 1.561,2.702 1.26,2.702 Z M1.435,5.376 L2.037,5.376 L4.858,0 L4.249,0 L1.435,5.376 Z M5.026,5.376 C5.761,5.376 6.293,4.76 6.293,3.724 C6.293,2.681 5.761,2.086 5.026,2.086 C4.291,2.086 3.766,2.681 3.766,3.724 C3.766,4.76 4.291,5.376 5.026,5.376 Z M5.026,4.788 C4.725,4.788 4.487,4.487 4.487,3.724 C4.487,2.961 4.725,2.667 5.026,2.667 C5.327,2.667 5.565,2.961 5.565,3.724 C5.565,4.487 5.327,4.788 5.026,4.788 Z" id="形状"></path>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

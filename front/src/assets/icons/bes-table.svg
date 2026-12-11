@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="31px" height="24px" viewBox="0 0 31 24" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>自由报表</title>
+    <defs>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-1">
+            <stop stop-color="#678BF4" offset="0%"></stop>
+            <stop stop-color="#5679F1" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-2">
+            <stop stop-color="#6FC9FF" offset="0%"></stop>
+            <stop stop-color="#47A5FF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-3">
+            <stop stop-color="#FAD676" offset="0%"></stop>
+            <stop stop-color="#F4AD42" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-4">
+            <stop stop-color="#6FC9FF" offset="0%"></stop>
+            <stop stop-color="#47A5FF" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="编组-111" transform="translate(-34.500000, -12.000000)">
+            <g id="自由报表" transform="translate(35.000000, 12.000000)">
+                <rect id="Rectangle-59" x="0" y="0" width="30" height="24"></rect>
+                <g id="编组-3" transform="translate(4.221286, 1.221214)">
+                    <rect id="矩形备份-9" fill="url(#linearGradient-1)" x="0" y="0" width="21.5574286" height="4.79063551"></rect>
+                    <path d="M21.5574286,4.79063551 L21.5574286,21.5575723 L9.09494702e-13,21.5575723 L9.09494702e-13,4.79063551 L21.5574286,4.79063551 Z M20.5936056,5.77036966 L1.04374383,5.77036966 L1.04374383,20.4822591 L20.5936056,20.4822591 L20.5936056,5.77036966 Z" id="形状结合" fill="url(#linearGradient-2)"></path>
+                    <rect id="矩形备份-3" fill="url(#linearGradient-3)" x="2.39526027" y="11.9763013" width="4.79040556" height="2.39549021"></rect>
+                    <rect id="矩形备份-54" fill="url(#linearGradient-3)" x="2.39526027" y="16.7667644" width="4.79040556" height="2.39549021"></rect>
+                    <rect id="矩形备份-52" fill="url(#linearGradient-3)" x="8.40091111" y="11.9763013" width="4.79040556" height="2.39549021"></rect>
+                    <rect id="矩形备份-55" fill="url(#linearGradient-3)" x="14.3716478" y="16.7665344" width="4.79040556" height="2.39549021"></rect>
+                    <polygon id="矩形备份-46" fill="url(#linearGradient-4)" transform="translate(4.799220, 8.383382) rotate(90.000000) translate(-4.799220, -8.383382) " points="3.60156144 5.97942214 5.9968792 5.97942214 5.9968792 10.7873422 3.60156144 10.7873422"></polygon>
+                    <polygon id="矩形备份-50" fill="url(#linearGradient-4)" transform="translate(10.787357, 8.383382) rotate(90.000000) translate(-10.787357, -8.383382) " points="9.58969774 5.97942214 11.9850155 5.97942214 11.9850155 10.7873422 9.58969774 10.7873422"></polygon>
+                    <polygon id="矩形备份-51" fill="url(#linearGradient-4)" transform="translate(16.758093, 8.383382) rotate(90.000000) translate(-16.758093, -8.383382) " points="15.5604345 5.97942214 17.9557522 5.97942214 17.9557522 10.7873422 15.5604345 10.7873422"></polygon>
+                    <polygon id="矩形备份-53" fill="url(#linearGradient-4)" transform="translate(16.758093, 13.173788) rotate(90.000000) translate(-16.758093, -13.173788) " points="15.5604345 10.7698277 17.9557522 10.7698277 17.9557522 15.5777478 15.5604345 15.5777478"></polygon>
+                    <polygon id="矩形备份-56" fill="url(#linearGradient-4)" transform="translate(10.804871, 17.964711) rotate(90.000000) translate(-10.804871, -17.964711) " points="9.60721229 15.5607506 12.00253 15.5607506 12.00253 20.3686707 9.60721229 20.3686707"></polygon>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

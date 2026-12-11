@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="30px" height="25px" viewBox="0 0 30 25" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>节点状态图</title>
+    <defs>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-1">
+            <stop stop-color="#FAD677" offset="0%"></stop>
+            <stop stop-color="#F4AD42" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-2">
+            <stop stop-color="#74CDFF" offset="0%"></stop>
+            <stop stop-color="#409FFF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="100%" y1="100%" x2="0%" y2="9.86838568%" id="linearGradient-3">
+            <stop stop-color="#82A7F8" offset="0%"></stop>
+            <stop stop-color="#4B6EEF" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="编组-5备份-173" transform="translate(-35.000000, -11.800000)">
+            <g id="编组-4" transform="translate(24.000000, 8.000000)">
+                <g id="节点状态图" transform="translate(11.000000, 4.000000)">
+                    <polygon id="矩形---备份-1" fill="#000000" opacity="0" points="0 0 30 0 30 24 0 24"></polygon>
+                    <g id="关系图">
+                        <rect id="Rectangle-56" x="0" y="0" width="30" height="24"></rect>
+                        <g id="Group-2" transform="translate(3.951763, 4.559210)" fill="#4B6EEF" fill-rule="nonzero">
+                            <polygon id="Path-5" points="5.3068907 -0.217782974 8.84081229 7.087 16.2768123 11.615 18.0350727 6.0371686 18.106967 5.809042 18.3296984 5.72185678 22.2369631 4.19241037 22.6014692 5.12361136 18.9168123 6.566 17.0388485 12.5252032 16.8470145 13.1339086 16.3019137 12.8019635 8.19627402 7.86594668 8.07042908 7.78931205 8.0062517 7.65668068 4.40673388 0.217782974"></polygon>
+                            <polygon id="Path-7" points="12.6041603 0.0212239066 13.4484902 0.557047578 8.926 7.68213574 6.00099419 15.694862 5.78939348 16.274311 5.26630413 15.9473346 -0.265025979 12.4897724 0.265025979 11.6418072 5.273 14.7721357 8.0065818 7.28746225 8.05408093 7.19106033"></polygon>
+                        </g>
+                        <g id="Group-17" transform="translate(3.150000, 2.000000)">
+                            <circle id="Oval-6" fill="url(#linearGradient-1)" cx="9.25" cy="9.75" r="3.9"></circle>
+                            <circle id="Oval-6-Copy" fill="url(#linearGradient-2)" cx="5.675" cy="2.275" r="2.275"></circle>
+                            <circle id="Oval-6-Copy-3" fill="url(#linearGradient-2)" cx="17.375" cy="14.625" r="2.275"></circle>
+                            <circle id="Oval-6-Copy-4" fill="url(#linearGradient-2)" cx="6.325" cy="17.875" r="2.275"></circle>
+                            <circle id="Oval-6-Copy-2" fill="url(#linearGradient-3)" cx="13.8" cy="2.6" r="1.3"></circle>
+                            <path d="M19.2038055,10.3208862 C19.9217757,10.3208862 20.5038055,9.73885641 20.5038055,9.02088623 C20.5038055,8.30291606 19.9217757,7.72088623 19.2038055,7.72088623 C18.4858354,7.72088623 17.9038055,8.30291606 17.9038055,9.02088623 C17.9038055,9.73885641 18.4858354,10.3208862 19.2038055,10.3208862 Z" id="Oval-6-Copy-5" fill="url(#linearGradient-3)"></path>
+                            <circle id="Oval-6-Copy-5备份" fill="url(#linearGradient-3)" cx="23.55" cy="7" r="1.3"></circle>
+                            <circle id="Oval-6-Copy-6备份" fill="url(#linearGradient-3)" cx="1.3" cy="15.15" r="1.3"></circle>
+                        </g>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

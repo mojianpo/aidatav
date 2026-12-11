@@ -1,0 +1,14 @@
+{
+    "port": "4000",
+    "adminAccount": "admin",
+    "db": {
+      "servername": "192.168.2.2",
+      "DATABASE": "admin",
+      "port": 27017,
+      "user": "",
+      "pass": "",
+      "authSource": ""
+    },
+    "baseURL": "http://localhost:8080/"
+  }
+  

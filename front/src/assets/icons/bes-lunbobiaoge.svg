@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="31px" height="24px" viewBox="0 0 31 24" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>列表对比图</title>
+    <defs>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-1">
+            <stop stop-color="#6FC9FF" offset="0%"></stop>
+            <stop stop-color="#47A5FF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-2">
+            <stop stop-color="#FAD677" offset="0%"></stop>
+            <stop stop-color="#F4AD42" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-3">
+            <stop stop-color="#82A7F8" offset="0%"></stop>
+            <stop stop-color="#4B6EEF" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="编组-113" transform="translate(-34.500000, -12.000000)">
+            <g id="列表对比图" transform="translate(35.000000, 12.000000)">
+                <rect id="Rectangle-59" x="0" y="0" width="30" height="24"></rect>
+                <rect id="矩形备份-72" fill="url(#linearGradient-1)" x="6.54439016" y="16.8079842" width="16.9112197" height="4.94398191"></rect>
+                <rect id="Rectangle-15-Copy-2备份-2" fill="url(#linearGradient-2)" x="6.54673443" y="9.53089962" width="16.9088754" height="4.93820077"></rect>
+                <rect id="Rectangle-15-Copy备份" fill="url(#linearGradient-3)" x="6.54439016" y="2.24803385" width="16.9112197" height="4.94398191"></rect>
+            </g>
+        </g>
+    </g>
+</svg>

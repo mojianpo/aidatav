@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="30px" height="24px" viewBox="0 0 30 24" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>报表头图</title>
+    <defs>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-1">
+            <stop stop-color="#74CDFF" offset="0%"></stop>
+            <stop stop-color="#409FFF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="10%" x2="50%" y2="84%" id="linearGradient-2">
+            <stop stop-color="#82A6F8" offset="0%"></stop>
+            <stop stop-color="#4B6EEF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-3">
+            <stop stop-color="#FAD677" offset="0%"></stop>
+            <stop stop-color="#F4AD42" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="编组-5备份-147" transform="translate(-35.000000, -12.000000)">
+            <g id="编组-4" transform="translate(24.000000, 8.000000)">
+                <g id="报表头图" transform="translate(11.000000, 4.000000)">
+                    <polygon id="矩形---备份-1" fill="#000000" opacity="0" points="0 0 30 0 30 24 0 24"></polygon>
+                    <path d="M26,4 L26,20 L4,20 L4,4 L26,4 Z M24.4,5.6 L5.6,5.6 L5.6,18.4 L24.4,18.4 L24.4,5.6 Z" id="矩形" fill="url(#linearGradient-1)" fill-rule="nonzero"></path>
+                    <polygon id="路径" fill="url(#linearGradient-2)" transform="translate(15.011286, 13.709025) scale(-1, 1) translate(-15.011286, -13.709025) " points="8.07738847 16.4013329 12.2528751 11.0167175 16.5605674 14.2474867 18.7144136 12.0936405 21.9451828 16.4013329"></polygon>
+                    <path d="M17.1214368,7.67508907 C17.4381423,7.40812375 17.911301,7.44844615 18.1782663,7.76515168 C18.4452317,8.08185721 18.4049093,8.55501592 18.0882037,8.82198124 L14.1606372,12.1327036 C13.8758834,12.3727354 13.4581288,12.3674557 13.1795321,12.1203041 L11.3103759,10.4605352 L8.48928793,13.9466911 C8.25234504,14.2393579 7.84050164,14.3070304 7.52570587,14.1210952 L7.43445052,14.0576778 C7.11251709,13.7970406 7.06282666,13.3247738 7.32346384,13.0028404 L10.6382641,8.90847053 C10.9072511,8.57622364 11.3991137,8.53565912 11.7188977,8.81934934 L13.6893759,10.5675352 L17.1214368,7.67508907 Z" id="路径-25" fill="url(#linearGradient-3)" fill-rule="nonzero"></path>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

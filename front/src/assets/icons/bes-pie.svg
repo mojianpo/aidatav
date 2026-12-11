@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="30px" height="24px" viewBox="0 0 30 24" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>饼图</title>
+    <defs>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-1">
+            <stop stop-color="#99B9FF" offset="0%"></stop>
+            <stop stop-color="#4B6EEF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-2">
+            <stop stop-color="#FAD677" offset="0%"></stop>
+            <stop stop-color="#F4AD42" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-3">
+            <stop stop-color="#74CDFF" offset="0%"></stop>
+            <stop stop-color="#409FFF" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="编组-14" transform="translate(-35.000000, -12.000000)">
+            <g id="编组-13" transform="translate(35.000000, 12.000000)">
+                <rect id="Rectangle-46" x="0" y="0" width="30" height="24"></rect>
+                <g id="编组-4" transform="translate(5.000000, 2.000000)" fill-rule="nonzero">
+                    <path d="M9.99999863,10 L18.3953026,4.56687398 C16.5524708,1.71931679 13.3918434,0 9.99999863,0 L9.99999863,10 Z" id="路径" fill="url(#linearGradient-1)"></path>
+                    <path d="M9.99999905,9.99999831 L14.3092162,19.02389 C16.9046431,17.7844846 18.8407527,15.4875669 19.6230202,12.7198197 C20.4052877,9.95207259 19.957963,6.98150834 18.3953026,4.56687398 L9.99999905,9.99999831 Z" id="路径" fill="url(#linearGradient-2)"></path>
+                    <path d="M9.99999863,0 L9.999,9.999 L14.3092162,19.02389 C11.4136119,20.4066403 8.03033665,20.3158566 5.21305269,18.7798118 C2.39576874,17.2437671 0.486728824,14.4490649 0.0804702896,11.2660669 L0.037726511,10.8678169 C-0.0433301562,9.93731668 0.00632170629,8.99937165 0.185775221,8.08140784 L0.243423715,7.80679759 C1.26502973,3.25561029 5.31065592,0 9.99999863,0 Z" id="形状结合" fill="url(#linearGradient-3)"></path>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

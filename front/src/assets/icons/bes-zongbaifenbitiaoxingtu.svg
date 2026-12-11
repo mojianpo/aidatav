@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="30px" height="25px" viewBox="0 0 30 25" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>占比条图</title>
+    <defs>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-1">
+            <stop stop-color="#74CDFF" offset="0%"></stop>
+            <stop stop-color="#409FFF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-2">
+            <stop stop-color="#FAD677" offset="0%"></stop>
+            <stop stop-color="#F4AD42" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="9.86838568%" x2="50%" y2="84.3145643%" id="linearGradient-3">
+            <stop stop-color="#82A7F8" offset="0%"></stop>
+            <stop stop-color="#4B6EEF" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="编组-101" transform="translate(-35.000000, -11.500000)">
+            <g id="占比条图" transform="translate(35.000000, 12.000000)">
+                <rect id="Rectangle-48" transform="translate(15.000000, 12.000000) rotate(-270.000000) translate(-15.000000, -12.000000) " x="3" y="-3" width="24" height="30"></rect>
+                <g id="编组-38" transform="translate(15.000000, 12.000000) rotate(-270.000000) translate(-15.000000, -12.000000) translate(12.752742, -1.178897)">
+                    <rect id="Rectangle-15-Copy-21" fill="url(#linearGradient-1)" x="2.27373675e-13" y="10.2203694" width="4.49451536" height="16.1374253"></rect>
+                    <rect id="Rectangle-15-Copy-19备份-3" fill="url(#linearGradient-2)" x="0" y="2.98736775e-13" width="4.49451536" height="4.84122759"></rect>
+                    <rect id="Rectangle-15-Copy-22备份-3" fill="url(#linearGradient-3)" x="4.54747351e-13" y="4.84122759" width="4.49451536" height="5.37914177"></rect>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

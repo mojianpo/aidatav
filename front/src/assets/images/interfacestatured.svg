@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="25px" height="91px" viewBox="0 0 25 91" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>接口-红</title>
+    <defs>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-1">
+            <stop stop-color="#FF3535" stop-opacity="0" offset="0%"></stop>
+            <stop stop-color="#FF3535" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-2">
+            <stop stop-color="#FF3535" stop-opacity="0" offset="0%"></stop>
+            <stop stop-color="#FF3535" offset="99.9972684%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="容器云监控1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="切图" transform="translate(-547.000000, -467.000000)">
+            <g id="接口-红" transform="translate(547.000000, 467.000000)">
+                <polygon id="矩形" fill="#FF3535" points="12.5 40 25 46 12.5 52 0 46"></polygon>
+                <polygon id="路径" fill="url(#linearGradient-1)" opacity="0.60337936" points="12.5 52 0 46 0 2.88657986e-15 12.5 2.88657986e-15"></polygon>
+                <polygon id="路径备份" fill="url(#linearGradient-2)" opacity="0.4" transform="translate(18.750000, 26.000000) scale(-1, 1) translate(-18.750000, -26.000000) " points="25 52 12.5 46 12.5 2.88657986e-15 25 2.88657986e-15"></polygon>
+                <polygon id="路径-10" fill="#FF3535" fill-rule="nonzero" points="13 51 13 91 12 91 12 51"></polygon>
+            </g>
+        </g>
+    </g>
+</svg>

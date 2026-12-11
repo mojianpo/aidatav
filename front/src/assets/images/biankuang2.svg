@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="172px" height="42px" viewBox="0 0 172 42" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 63 (92445) - https://sketch.com -->
+    <title>边框2</title>
+    <desc>Created with Sketch.</desc>
+    <defs>
+        <linearGradient x1="0%" y1="50%" x2="100%" y2="50%" id="linearGradient-1">
+            <stop stop-color="#0071B9" offset="0%"></stop>
+            <stop stop-color="#0075BB" offset="16%"></stop>
+            <stop stop-color="#0082C1" offset="33%"></stop>
+            <stop stop-color="#0096CB" offset="50%"></stop>
+            <stop stop-color="#00B3DA" offset="68%"></stop>
+            <stop stop-color="#00D8EC" offset="85%"></stop>
+            <stop stop-color="#00FFFF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="0%" y1="50%" x2="100%" y2="50%" id="linearGradient-2">
+            <stop stop-color="#0071B9" offset="0%"></stop>
+            <stop stop-color="#0075BB" offset="16%"></stop>
+            <stop stop-color="#0082C1" offset="33%"></stop>
+            <stop stop-color="#0096CB" offset="50%"></stop>
+            <stop stop-color="#00B3DA" offset="68%"></stop>
+            <stop stop-color="#00D8EC" offset="85%"></stop>
+            <stop stop-color="#00FFFF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="0%" y1="50%" x2="100%" y2="50%" id="linearGradient-3">
+            <stop stop-color="#0071B9" offset="0%"></stop>
+            <stop stop-color="#0075BB" offset="16%"></stop>
+            <stop stop-color="#0082C1" offset="33%"></stop>
+            <stop stop-color="#0096CB" offset="50%"></stop>
+            <stop stop-color="#00B3DA" offset="68%"></stop>
+            <stop stop-color="#00D8EC" offset="85%"></stop>
+            <stop stop-color="#00FFFF" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="切图" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g transform="translate(-51.000000, -365.000000)" fill-rule="nonzero" id="边框2">
+            <g transform="translate(51.000000, 365.000000)">
+                <g id="编组-17">
+                    <polygon id="路径" fill="url(#linearGradient-1)" points="170.69 27.99 170.67 28.02 170.67 31.9 170.67 32.85 170.67 36.33 85.22 36.33 83.75 36.34 82.61 36.34 80.25 32.85 79.61 31.9 78.44 31.9 1.58 31.9 1.58 19.68 0.61 19.68 0.61 32.85 79.08 32.85 82.02 37.18 82.1 37.3 83.26 37.3 170.67 37.28 171.63 37.28 171.63 36.33 171.63 32.85 171.65 32.85 171.65 19.68 170.69 19.68"></polygon>
+                    <polygon id="路径" fill="url(#linearGradient-2)" points="170.69 6.49 163.22 0.95 161.78 -1.77635684e-14 160.05 -1.77635684e-14 0.61 -1.77635684e-14 0.61 13.04 1.58 13.04 1.58 0.95 161.49 0.95 170.69 7.64 170.69 13.04 171.65 13.04 171.65 8.28 171.65 7.13"></polygon>
+                    <polygon id="路径" fill="#0071B9" opacity="0.6" points="34.71 40.98 36.93 39.26 34.71 35.28 -8.17124146e-14 35.36 -8.17124146e-14 41.05"></polygon>
+                    <polygon id="路径" fill="#0071B9" opacity="0.6" points="75.13 40.95 77.91 37.33 75.18 35.21 39.16 35.21 36.77 36.82 39.15 40.92"></polygon>
+                    <polygon id="路径" fill="url(#linearGradient-3)" points="72.02 3.02 72.02 3.44 156.02 3.44 156.02 2.34 156.76 2.34 156.76 4.78 156.02 4.78 156.02 3.85 72.02 3.85 72.02 4.46 3.4 4.46 3.4 3.02"></polygon>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

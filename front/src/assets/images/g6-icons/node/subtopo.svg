@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="60px" height="60px" viewBox="0 0 60 60" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>模型图标/子拓扑</title>
+    <defs>
+        <linearGradient x1="0%" y1="61.5354772%" x2="100%" y2="61.5354772%" id="linearGradient-1">
+            <stop stop-color="#D2D8E6" offset="0%"></stop>
+            <stop stop-color="#ECF0F6" offset="17.4698126%"></stop>
+            <stop stop-color="#AEB8CC" offset="78.5772825%"></stop>
+            <stop stop-color="#DFE4EE" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="77.0270681%" y1="46.5992341%" x2="23.1693472%" y2="53.1890981%" id="linearGradient-2">
+            <stop stop-color="#E7EBF5" offset="0.0901442308%"></stop>
+            <stop stop-color="#F3F6FB" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-3">
+            <stop stop-color="#F5F7FD" offset="0%"></stop>
+            <stop stop-color="#DFE3F0" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="9.18038217%" y1="-4.8454453%" x2="50%" y2="41.0618079%" id="linearGradient-4">
+            <stop stop-color="#FFFFFF" offset="0%"></stop>
+            <stop stop-color="#FFFFFF" stop-opacity="0" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="15.1965252%" y1="11.8882842%" x2="38.5415335%" y2="50%" id="linearGradient-5">
+            <stop stop-color="#FFFFFF" offset="0%"></stop>
+            <stop stop-color="#FFFFFF" stop-opacity="0" offset="100%"></stop>
+        </linearGradient>
+        <radialGradient cx="40.8019881%" cy="38.3354336%" fx="40.8019881%" fy="38.3354336%" r="45.4598317%" id="radialGradient-6">
+            <stop stop-color="#4F6B92" offset="0.0546328671%"></stop>
+            <stop stop-color="#122745" offset="100%"></stop>
+        </radialGradient>
+        <radialGradient cx="40.8019881%" cy="38.3354336%" fx="40.8019881%" fy="38.3354336%" r="45.4598317%" id="radialGradient-7">
+            <stop stop-color="#A2B7FF" offset="0.0546328671%"></stop>
+            <stop stop-color="#698FF1" offset="100%"></stop>
+        </radialGradient>
+        <radialGradient cx="40.8019881%" cy="38.3354336%" fx="40.8019881%" fy="38.3354336%" r="45.4598317%" id="radialGradient-8">
+            <stop stop-color="#FFFFFF" offset="0.0245847902%"></stop>
+            <stop stop-color="#D5D9E4" offset="100%"></stop>
+        </radialGradient>
+    </defs>
+    <g id="模型图标/子拓扑" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <path d="M0,44 L11.1399778,44.0005441 C16.2927367,42.7494174 22.854642,42 30,42 C37.145358,42 43.7072633,42.7494174 48.8600222,44.0005441 L60,44 L60,51 C60,55.9705627 46.5685425,60 30,60 C13.4314575,60 0,55.9705627 0,51 L0,51 L0,44 Z" id="形状结合" fill="url(#linearGradient-1)"></path>
+        <ellipse id="椭圆形备份" fill="url(#linearGradient-2)" cx="30" cy="44" rx="30" ry="9"></ellipse>
+        <g id="编组-10" transform="translate(9.000000, 12.000000)">
+            <path d="M12.1016949,31.137931 C5.41811337,31.137931 0,25.8713588 0,19.3747126 C0,14.2498477 3.37158812,9.89043415 8.0762937,8.27792796 C10.0669699,3.42775851 14.9437026,0 20.6440678,0 C26.2462067,0 31.0528536,3.31064494 33.1062942,8.02897647 C38.2327018,9.39546996 42,13.9574466 42,19.3747126 C42,25.7966847 36.7057251,31.0166979 30.1282655,31.1358497 L29.8983051,31.137931 L12.1016949,31.137931 Z" id="路径" fill="url(#linearGradient-3)"></path>
+            <ellipse id="椭圆形" fill="url(#linearGradient-4)" cx="20.637931" cy="13.0344828" rx="13.3965517" ry="13.0344828"></ellipse>
+            <circle id="椭圆形备份-21" fill="url(#linearGradient-5)" cx="30.0517241" cy="19.1896552" r="11.9482759"></circle>
+        </g>
+        <circle id="椭圆形备份-7" fill="url(#radialGradient-6)" cx="51" cy="14" r="3"></circle>
+        <circle id="椭圆形" fill="url(#radialGradient-7)" cx="24" cy="43" r="6"></circle>
+        <circle id="椭圆形备份-2" fill="url(#radialGradient-7)" cx="39.5" cy="6.5" r="4.5"></circle>
+        <circle id="椭圆形备份-14" fill="url(#radialGradient-8)" cx="10" cy="14" r="5"></circle>
+    </g>
+</svg>

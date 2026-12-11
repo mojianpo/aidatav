@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="31px" height="25px" viewBox="0 0 31 25" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>WG雷达图</title>
+    <defs>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-1">
+            <stop stop-color="#82A7F8" offset="0%"></stop>
+            <stop stop-color="#4B6EEF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-2">
+            <stop stop-color="#82A7F8" offset="0%"></stop>
+            <stop stop-color="#4B6EEF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-3">
+            <stop stop-color="#FAD675" offset="0%"></stop>
+            <stop stop-color="#F4AE44" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-4">
+            <stop stop-color="#7AC2EE" offset="0%"></stop>
+            <stop stop-color="#2592FE" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="WG雷达图" transform="translate(0.500000, 0.500000)">
+            <rect id="Rectangle-59" x="0" y="0" width="30" height="24"></rect>
+            <g id="编组-18" transform="translate(4.508023, 2.003478)" fill-rule="nonzero">
+                <path d="M10.4919768,0 L0,7.63582755 L4.02192443,19.9930446 L16.9620291,19.9930446 L20.9839535,7.63582755 L10.4919768,0 Z M16.3791415,18.8049638 L4.89625583,18.8049638 L1.33134675,7.98556011 L10.4919768,1.28235273 L19.9099241,7.98556011 L16.3791415,18.8049638 Z" id="形状" fill="url(#linearGradient-1)"></path>
+                <polygon id="路径" fill="url(#linearGradient-2)" points="20.5759322 8.21871514 20.2844884 7.11122871 11.2497306 9.50106787 11.2497306 1.28235273 10.0839555 1.28235273 10.0839555 9.38449034 0.932620148 7.16951746 0.641176367 8.33529267 9.7342229 10.5502655 3.96363568 19.0021357 4.95454458 19.6433121 10.666843 11.3080194 16.2042752 19.7016008 17.1951841 19.0604245 11.5994632 10.6085543"></polygon>
+                <path d="M10.6085543,4.89625583 L16.3791415,8.68502522 L14.0475911,15.3882326 L7.28609499,15.3882326 L4.89625583,8.91818025 L10.6085543,4.89625583 Z M10.6147718,6.01540001 L6.12109697,9.1793139 L8.00110377,14.4205537 L13.3201474,14.4205537 L15.1543004,8.99589861 L10.6147718,6.01540001 Z" id="形状结合" fill="url(#linearGradient-3)"></path>
+                <polygon id="路径" fill="url(#linearGradient-4)" opacity="0.615397135" points="10.6147718 6.01540001 6.12109697 9.1793139 8.00110377 14.4205537 13.3201474 14.4205537 15.1543004 8.99589861"></polygon>
+            </g>
+        </g>
+    </g>
+</svg>

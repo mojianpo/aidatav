@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="30px" height="25px" viewBox="0 0 30 25" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>KV动图</title>
+    <defs>
+        <linearGradient x1="50%" y1="100%" x2="50%" y2="0%" id="linearGradient-1">
+            <stop stop-color="#82A7F8" offset="0%"></stop>
+            <stop stop-color="#4B6EEF" stop-opacity="0" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="11.9138184%" x2="50%" y2="100%" id="linearGradient-2">
+            <stop stop-color="#74CDFF" stop-opacity="0.0520292696" offset="0%"></stop>
+            <stop stop-color="#409FFF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-3">
+            <stop stop-color="#74CDFF" stop-opacity="0" offset="0%"></stop>
+            <stop stop-color="#409FFF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="93.17379%" id="linearGradient-4">
+            <stop stop-color="#74CDFF" offset="0%"></stop>
+            <stop stop-color="#409FFF" stop-opacity="0" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-5">
+            <stop stop-color="#FAD677" offset="0%"></stop>
+            <stop stop-color="#F4AD42" stop-opacity="0" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-6">
+            <stop stop-color="#FAD677" offset="0%"></stop>
+            <stop stop-color="#F4AD42" stop-opacity="0" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="100%" x2="50%" y2="0%" id="linearGradient-7">
+            <stop stop-color="#82A7F8" stop-opacity="0" offset="0%"></stop>
+            <stop stop-color="#4B6EEF" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="编组-5备份-161" transform="translate(-35.000000, -11.200000)">
+            <g id="编组-4" transform="translate(24.000000, 8.000000)">
+                <g id="KV动图" transform="translate(11.000000, 4.000000)">
+                    <polygon id="矩形---备份-1" fill="#000000" opacity="0" points="0 0 30 0 30 24 0 24"></polygon>
+                    <path d="M15,13 C22.1797017,13 28,15.0147186 28,17.5 C28,19.9852814 22.1797017,22 15,22 C7.82029825,22 2,19.9852814 2,17.5 C2,15.0147186 7.82029825,13 15,13 Z M15,14 C8.35935499,14 3,15.8551613 3,17.5 C3,19.1448387 8.35935499,21 15,21 C21.640645,21 27,19.1448387 27,17.5 C27,15.8551613 21.640645,14 15,14 Z" id="椭圆形" fill="url(#linearGradient-1)" fill-rule="nonzero" opacity="0.597865513"></path>
+                    <path d="M15,15 C19.9705627,15 24,16.1192881 24,17.5 C24,18.8807119 19.9705627,20 15,20 C10.0294373,20 6,18.8807119 6,17.5 C6,16.1192881 10.0294373,15 15,15 Z M15,16 C12.6657541,16 10.4867418,16.2560123 8.90368283,16.695751 C7.63980975,17.0468268 7,17.4670157 7,17.5 C7,17.5329843 7.63980975,17.9531732 8.90368283,18.304249 C10.4867418,18.7439877 12.6657541,19 15,19 C17.3342459,19 19.5132582,18.7439877 21.0963172,18.304249 C22.3601902,17.9531732 23,17.5329843 23,17.5 C23,17.4670157 22.3601902,17.0468268 21.0963172,16.695751 C19.5132582,16.2560123 17.3342459,16 15,16 Z" id="椭圆形" fill="url(#linearGradient-2)" fill-rule="nonzero"></path>
+                    <path d="M6.21976852,16.9676487 L2,4 L28,4 L23.8078575,16.9676487 C22.6276616,18.324567 19.711269,19.0030262 15.0586798,19.0030262 C10.4060905,19.0030262 7.45978673,18.324567 6.21976852,16.9676487 Z" id="路径-44" fill="url(#linearGradient-3)"></path>
+                    <rect id="矩形" fill="url(#linearGradient-4)" x="7" y="4.2" width="1.23809524" height="12" rx="0.619047619"></rect>
+                    <rect id="矩形备份-106" fill="url(#linearGradient-5)" x="18.2857143" y="2.2" width="1.23809524" height="14" rx="0.619047619"></rect>
+                    <rect id="矩形备份-105" fill="url(#linearGradient-6)" opacity="0.625119164" x="11.4761905" y="8.2" width="1.23809524" height="10" rx="0.619047619"></rect>
+                    <rect id="矩形备份-107" fill="url(#linearGradient-7)" x="22.7619048" y="7.2" width="1.23809524" height="6" rx="0.619047619"></rect>
+                    <rect id="矩形备份-108" fill="url(#linearGradient-7)" opacity="0.527913411" x="13.952381" y="5.2" width="1.23809524" height="6" rx="0.619047619"></rect>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

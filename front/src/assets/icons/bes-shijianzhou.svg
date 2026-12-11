@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="31px" height="25px" viewBox="0 0 31 25" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>时间轴图</title>
+    <defs>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-1">
+            <stop stop-color="#6FC9FF" offset="0%"></stop>
+            <stop stop-color="#47A5FF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-2">
+            <stop stop-color="#6FC9FF" offset="0%"></stop>
+            <stop stop-color="#47A5FF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-3">
+            <stop stop-color="#FAD677" offset="0%"></stop>
+            <stop stop-color="#F4AD42" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-4">
+            <stop stop-color="#82A7F8" offset="0%"></stop>
+            <stop stop-color="#4B6EEF" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="编组-140" transform="translate(-34.500000, -11.700000)">
+            <g id="时间轴图" transform="translate(35.000000, 12.000000)">
+                <rect id="Rectangle-59" x="0" y="0" width="30" height="24"></rect>
+                <g id="编组-5" transform="translate(3.556388, 2.228671)">
+                    <rect id="矩形备份-61" fill="url(#linearGradient-1)" x="0" y="15.075001" width="22.8872246" height="1.43129141"></rect>
+                    <rect id="矩形备份-4" fill="url(#linearGradient-2)" x="2.32455796" y="0" width="3.85731881" height="13.7523926"></rect>
+                    <rect id="矩形备份-71" fill="url(#linearGradient-2)" x="16.2043027" y="0" width="3.85731881" height="13.7523926"></rect>
+                    <rect id="Rectangle-15-Copy-2备份-2" fill="url(#linearGradient-3)" x="2.32455796" y="17.8289008" width="3.85770438" height="1.71375634"></rect>
+                    <rect id="Rectangle-15-Copy-2备份-3" fill="url(#linearGradient-3)" x="9.26423755" y="17.8289008" width="3.85770438" height="1.71375634"></rect>
+                    <rect id="Rectangle-15-Copy-2备份-4" fill="url(#linearGradient-3)" x="16.4049489" y="17.8289008" width="3.85770438" height="1.71375634"></rect>
+                    <rect id="Rectangle-15-Copy备份" fill="url(#linearGradient-4)" x="9.26423755" y="0" width="3.85770438" height="13.7523926"></rect>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

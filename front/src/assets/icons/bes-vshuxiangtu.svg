@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="30px" height="25px" viewBox="0 0 30 25" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>V属性图</title>
+    <defs>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-1">
+            <stop stop-color="#74CDFF" offset="0%"></stop>
+            <stop stop-color="#409FFF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="62.1995818%" y1="100%" x2="37.8004182%" y2="9.86838568%" id="linearGradient-2">
+            <stop stop-color="#82A7F8" offset="0%"></stop>
+            <stop stop-color="#4B6EEF" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="编组-5备份-150" transform="translate(-35.000000, -11.800000)">
+            <g id="编组-4" transform="translate(24.000000, 8.000000)">
+                <g id="V属性图" transform="translate(11.000000, 4.000000)">
+                    <polygon id="矩形---备份-1" fill="#000000" opacity="0" points="0 0 30 0 30 24 0 24"></polygon>
+                    <polygon id="路径" fill="url(#linearGradient-1)" fill-rule="nonzero" points="7.31980291 20.0361333 6.36109808 4.53214453 6 4 9.8390427 4 10.2275927 16.7482403 14.9324261 4 18.5814172 4 12.4321915 20.0361333"></polygon>
+                    <polygon id="路径" fill="url(#linearGradient-2)" fill-rule="nonzero" points="22.4605819 19.7531675 19.9075332 19.7531675 21.1048584 11.238855 18.5645237 11.4479118 18.8496011 9.47137494 24 8.74917879"></polygon>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

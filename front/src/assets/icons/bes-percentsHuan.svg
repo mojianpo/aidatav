@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="31px" height="24px" viewBox="0 0 31 24" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>环属性图</title>
+    <defs>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-1">
+            <stop stop-color="#FFDDB4" stop-opacity="0.85" offset="0%"></stop>
+            <stop stop-color="#FF660B" stop-opacity="0.85" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-2">
+            <stop stop-color="#99B9FF" offset="0%"></stop>
+            <stop stop-color="#4B6EEF" offset="100%"></stop>
+        </linearGradient>
+        <path d="M16.4325041,5.10722691 C15.9616049,5.00936157 15.4816015,4.95994507 15.000007,4.95994507 L15.000007,1 C15.9406212,1 16.8773509,1.12064574 17.7872678,1.35898419 C20.3246166,2.02360284 22.5409615,3.57301646 24.0365589,5.7277703 L20.7834005,7.9857182 C19.8262181,6.60667568 18.4077573,5.61505092 16.783854,5.18969496 Z" id="path-3"></path>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-4">
+            <stop stop-color="#FAD677" offset="0%"></stop>
+            <stop stop-color="#F4AD42" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-5">
+            <stop stop-color="#74CDFF" offset="0%"></stop>
+            <stop stop-color="#409FFF" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="环属性图" transform="translate(0.062962, 0.000000)">
+            <polygon id="矩形---备份-1" fill="#000000" opacity="0" points="0 0 30 0 30 24 0 24"></polygon>
+            <g id="形状结合" fill-rule="nonzero">
+                <use fill="url(#linearGradient-1)" xlink:href="#path-3"></use>
+                <use fill="url(#linearGradient-2)" xlink:href="#path-3"></use>
+            </g>
+            <path d="M20.7834005,7.9857182 C22.6035901,10.608122 22.4314593,14.1270164 20.3640161,16.5592558 L23.3812709,19.1239222 C26.6116507,15.3235482 26.880605,9.82527604 24.0365589,5.7277703 L20.7834005,7.9857182 Z" id="路径" fill="url(#linearGradient-4)" fill-rule="nonzero"></path>
+            <path d="M16.493908,22.8978042 C12.5074536,23.4447697 8.52854759,21.7694459 6.13585742,18.5132979 C3.68020173,15.1714618 3.31277832,10.7325788 5.18554512,7.03246947 C7.05831191,3.3323601 10.8529203,1 15,1 L15,4.95994507 C12.3458714,4.95994507 9.91732192,6.4526556 8.71875111,8.82072571 C7.5201803,11.1887958 7.7553313,14.0296811 9.32695101,16.1684563 C10.8985707,18.3072314 13.5395021,19.3803296 16.1575162,18.9439419 L16.4631501,18.8860339 C17.9819089,18.5633763 19.3546708,17.7466982 20.3640161,16.5592558 L23.3812709,19.1239222 C21.6990287,21.1029927 19.3707126,22.4229269 16.808615,22.8499941 Z" id="形状结合" fill="url(#linearGradient-5)" fill-rule="nonzero"></path>
+        </g>
+    </g>
+</svg>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="31px" height="24px" viewBox="0 0 31 24" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>WG网络链路拓扑图</title>
+    <defs>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-1">
+            <stop stop-color="#FAD677" offset="0%"></stop>
+            <stop stop-color="#F4AD42" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-2">
+            <stop stop-color="#7AC2EE" offset="0%"></stop>
+            <stop stop-color="#2592FE" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-3">
+            <stop stop-color="#82A7F8" offset="0%"></stop>
+            <stop stop-color="#4B6EEF" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="编组-142" transform="translate(-34.500000, -12.000000)">
+            <g id="WG网络链路拓扑图" transform="translate(35.000000, 12.000000)">
+                <rect id="Rectangle-59" x="0" y="0" width="30" height="24"></rect>
+                <rect id="Rectangle-15-Copy-19备份" fill="url(#linearGradient-1)" x="2.41453441" y="2.1454707" width="10.4575371" height="8.46682823" rx="1"></rect>
+                <rect id="Rectangle-15-Copy-19备份-2" fill="url(#linearGradient-2)" x="2.41453441" y="13.3877011" width="10.4575371" height="8.46682823" rx="1"></rect>
+                <rect id="Rectangle-15-Copy-19备份-3" fill="url(#linearGradient-2)" x="17.1279285" y="13.3877011" width="10.4575371" height="8.46682823" rx="1"></rect>
+                <path d="M21.9493275,6.37888481 L14.8681192,6.37888481 L13.8720715,6.37888481 C13.3197868,6.37888481 12.8720715,6.82660006 12.8720715,7.37888481 L12.8720715,13.3877011 L12.8720715,13.3877011" id="路径-24" stroke="#4B6EEF" transform="translate(17.410700, 9.883293) scale(-1, 1) translate(-17.410700, -9.883293) "></path>
+                <line x1="12.8720715" y1="17.6211152" x2="17.1279285" y2="17.6211152" id="路径-26" stroke="url(#linearGradient-3)"></line>
+            </g>
+        </g>
+    </g>
+</svg>

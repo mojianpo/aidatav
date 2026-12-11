@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="31px" height="25px" viewBox="0 0 31 25" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>视频流图</title>
+    <defs>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-1">
+            <stop stop-color="#7CC3ED" offset="0%"></stop>
+            <stop stop-color="#2290FF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-2">
+            <stop stop-color="#FAD677" offset="0%"></stop>
+            <stop stop-color="#F4AD42" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="视频流图" transform="translate(0.062962, 0.874966)">
+            <rect id="Rectangle-40" x="0" y="0" width="30" height="24"></rect>
+            <path d="M26.7,2.25 L26.7,21.75 L3.3,21.75 L3.3,2.25 L26.7,2.25 Z M24.75,10 L5.25,10 L5.25,19.8 L24.75,19.8 L24.75,10 Z M5.517,4.2 L5.25,4.2 L5.25,8 L7.71,8 L5.517,4.2 Z M10.184,4.2 L7.827,4.2 L10.021,8 L12.377,8 L10.184,4.2 Z M14.851,4.2 L12.493,4.2 L14.687,8 L17.044,8 L14.851,4.2 Z M19.517,4.2 L17.16,4.2 L19.354,8 L21.71,8 L19.517,4.2 Z M24.75,4.2 L21.827,4.2 L24.021,8 L24.75,8 L24.75,4.2 Z" id="形状结合" fill="url(#linearGradient-1)" fill-rule="nonzero"></path>
+            <path d="M13.4098434,12.4622382 L13.4098434,17.3290718 C13.4098434,17.6052142 13.6337011,17.8290718 13.9098434,17.8290718 C14.0191592,17.8290718 14.1254629,17.7932466 14.2124802,17.7270806 L17.3039759,15.3763785 C17.5237901,15.2092369 17.5664897,14.8955472 17.399348,14.675733 C17.3753576,14.6441822 17.3477006,14.615596 17.3169597,14.5905763 L14.2254639,12.0744447 C14.0112915,11.9001324 13.6963624,11.9324453 13.52205,12.1466177 C13.4494707,12.2357938 13.4098434,12.3472594 13.4098434,12.4622382 Z" id="路径-4" fill="url(#linearGradient-2)"></path>
+        </g>
+    </g>
+</svg>

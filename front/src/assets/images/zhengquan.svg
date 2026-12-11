@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="576px" height="576px" viewBox="0 0 576 576" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>光环旋转</title>
+    <defs>
+        <linearGradient x1="19.1778886%" y1="2.79379974%" x2="77.7240954%" y2="95.551505%" id="linearGradient-1">
+            <stop stop-color="#34FCFF" offset="0%"></stop>
+            <stop stop-color="#2569FF" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="驾驶舱" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="告警总览" transform="translate(-672.000000, -192.000000)">
+            <g id="编组-6" transform="translate(591.000000, 192.000000)">
+                <g id="光环旋转" transform="translate(81.000000, 0.000000)">
+                    <circle id="椭圆形" stroke="#34FCFF" stroke-width="2" cx="559" cy="494" r="16"></circle>
+                    <circle id="椭圆形备份-8" stroke="#34FCFF" stroke-width="2" cx="9" cy="357" r="8"></circle>
+                    <circle id="椭圆形备份-18" stroke="#34FCFF" stroke-width="2" opacity="0.259347098" cx="127" cy="547" r="8"></circle>
+                    <circle id="椭圆形备份-4" stroke="#266AFF" stroke-width="2" opacity="0.512559048" cx="370" cy="557" r="18"></circle>
+                    <circle id="椭圆形备份-5" stroke="#266AFF" stroke-width="2" cx="453.5" cy="36.5" r="10.5"></circle>
+                    <ellipse id="椭圆形" stroke="#34FCFF" opacity="0.4" cx="287.5" cy="288.5" rx="179.5" ry="179"></ellipse>
+                    <path d="M287.5,440 C371.447282,440 439.5,372.17114 439.5,288.5 C439.5,204.82886 371.447282,137 287.5,137 C203.552718,137 135.5,204.82886 135.5,288.5 C135.5,372.17114 203.552718,440 287.5,440 Z" id="椭圆形备份-22" stroke="url(#linearGradient-1)" stroke-width="30" stroke-dasharray="1,8"></path>
+                    <circle id="椭圆形备份-7" stroke="#34FCFF" opacity="0.2" cx="288" cy="288" r="267.5"></circle>
+                    <circle id="椭圆形" stroke="#34FCFF" stroke-width="2" opacity="0.433843568" cx="98.5" cy="11.5" r="10.5"></circle>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

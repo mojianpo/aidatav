@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="14px" height="14px" viewBox="0 0 14 14" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 63 (92445) - https://sketch.com -->
+    <title>缩小</title>
+    <desc>Created with Sketch.</desc>
+    <defs>
+        <polygon id="path-1" points="0 0 14 0 14 14 0 14"></polygon>
+    </defs>
+    <g id="配置库" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="编辑服务器1-关系拓扑-编辑" transform="translate(-1529.000000, -369.000000)">
+            <g id="编组-22" transform="translate(1520.000000, 220.000000)">
+                <g id="编组-20" transform="translate(0.000000, 140.000000)">
+                    <g id="缩小" transform="translate(9.000000, 9.000000)">
+                        <mask id="mask-2" fill="white">
+                            <use xlink:href="#path-1"></use>
+                        </mask>
+                        <g id="Clip-2"></g>
+                        <path d="M12.8333523,8.16664768 L8.16664768,8.16664768 L5.83335232,8.16664768 L1.16664768,8.16664768 C0.52151537,8.16664768 0,7.64399298 0,7 C0,6.35600702 0.52151537,5.83335232 1.16664768,5.83335232 L5.83335232,5.83335232 L8.16664768,5.83335232 L12.8333523,5.83335232 C13.4773453,5.83335232 14,6.35600702 14,7 C14,7.64399298 13.4773453,8.16664768 12.8333523,8.16664768 Z" id="Fill-1" fill="#4B6EEF" mask="url(#mask-2)"></path>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="31px" height="24px" viewBox="0 0 31 24" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>热力图</title>
+    <defs>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-1">
+            <stop stop-color="#FAD676" offset="0%"></stop>
+            <stop stop-color="#F4AD42" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-2">
+            <stop stop-color="#6FC9FF" offset="0%"></stop>
+            <stop stop-color="#47A5FF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-3">
+            <stop stop-color="#678BF4" offset="0%"></stop>
+            <stop stop-color="#5679F1" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="编组-87" transform="translate(-34.500000, -12.000000)">
+            <g id="热力图" transform="translate(35.000000, 12.000000)">
+                <rect id="Rectangle-45" x="0" y="0" width="30" height="24"></rect>
+                <g id="编组-3" transform="translate(1.769577, 1.855452)">
+                    <polygon id="Fill-1" fill="#5AB6FF" points="0 20.2890956 26.4608458 20.2890956 26.4608458 17.7529586 0 17.7529586"></polygon>
+                    <rect id="矩形备份-3" fill="url(#linearGradient-1)" x="6.34312378" y="12.6832362" width="2.53613695" height="2.53486122"></rect>
+                    <rect id="矩形备份-16" fill="url(#linearGradient-1)" x="8.87926073" y="10.1470992" width="2.53613695" height="2.53486122"></rect>
+                    <rect id="矩形备份-19" fill="url(#linearGradient-1)" x="11.4160755" y="10.1470992" width="2.53613695" height="2.53486122"></rect>
+                    <rect id="矩形备份-38" fill="url(#linearGradient-1)" x="11.4153977" y="15.2180974" width="2.53613695" height="2.53486122"></rect>
+                    <rect id="矩形备份-39" fill="url(#linearGradient-1)" x="16.4890273" y="12.6832362" width="2.53613695" height="2.53486122"></rect>
+                    <rect id="矩形备份-20" fill="url(#linearGradient-1)" x="11.4160755" y="12.6832362" width="2.53613695" height="2.53486122"></rect>
+                    <rect id="矩形备份-100" fill="url(#linearGradient-1)" x="13.9535682" y="12.6832362" width="2.53613695" height="2.53486122"></rect>
+                    <rect id="矩形备份-21" fill="url(#linearGradient-1)" x="8.87993858" y="5.07610107" width="2.53613695" height="2.53486122"></rect>
+                    <rect id="矩形备份-41" fill="url(#linearGradient-1)" x="11.4160755" y="0" width="2.53613695" height="2.53486122"></rect>
+                    <polygon id="矩形备份-15" fill="url(#linearGradient-2)" transform="translate(10.147329, 13.950029) rotate(90.000000) translate(-10.147329, -13.950029) " points="8.87926073 12.6819605 11.4153977 12.6819605 11.4153977 15.2180974 8.87926073 15.2180974"></polygon>
+                    <polygon id="矩形备份-23" fill="url(#linearGradient-2)" transform="translate(15.220281, 11.413892) rotate(90.000000) translate(-15.220281, -11.413892) " points="13.9522125 10.1458235 16.4883494 10.1458235 16.4883494 12.6819605 13.9522125 12.6819605"></polygon>
+                    <polygon id="矩形备份-24" fill="url(#linearGradient-2)" transform="translate(15.220281, 8.877755) rotate(90.000000) translate(-15.220281, -8.877755) " points="13.9522125 7.60968657 16.4883494 7.60968657 16.4883494 10.1458235 13.9522125 10.1458235"></polygon>
+                    <polygon id="矩形备份-45" fill="url(#linearGradient-2)" transform="translate(17.756418, 8.877755) rotate(90.000000) translate(-17.756418, -8.877755) " points="16.4883494 7.60968657 19.0244864 7.60968657 19.0244864 10.1458235 16.4883494 10.1458235"></polygon>
+                    <polygon id="矩形备份-46" fill="url(#linearGradient-2)" transform="translate(20.293911, 11.413892) rotate(90.000000) translate(-20.293911, -11.413892) " points="19.0258421 10.1458235 21.561979 10.1458235 21.561979 12.6819605 19.0258421 12.6819605"></polygon>
+                    <polygon id="矩形备份-47" fill="url(#linearGradient-2)" transform="translate(20.293911, 16.482339) rotate(90.000000) translate(-20.293911, -16.482339) " points="19.0258421 15.2142702 21.561979 15.2142702 21.561979 17.7504072 19.0258421 17.7504072"></polygon>
+                    <polygon id="矩形备份-48" fill="url(#linearGradient-2)" transform="translate(20.293911, 13.952580) rotate(90.000000) translate(-20.293911, -13.952580) " points="19.0258421 12.6845119 21.561979 12.6845119 21.561979 15.2206489 19.0258421 15.2206489"></polygon>
+                    <polygon id="矩形备份-49" fill="url(#linearGradient-2)" transform="translate(22.830047, 13.952580) rotate(90.000000) translate(-22.830047, -13.952580) " points="21.561979 12.6845119 24.098116 12.6845119 24.098116 15.2206489 21.561979 15.2206489"></polygon>
+                    <polygon id="矩形备份-17" fill="url(#linearGradient-2)" transform="translate(2.538241, 8.879031) rotate(90.000000) translate(-2.538241, -8.879031) " points="1.27017204 7.61096229 3.80630899 7.61096229 3.80630899 10.1470992 1.27017204 10.1470992"></polygon>
+                    <polygon id="矩形备份-42" fill="url(#linearGradient-2)" transform="translate(10.148007, 1.271896) rotate(90.000000) translate(-10.148007, -1.271896) " points="8.87993858 0.00382717331 11.4160755 0.00382717331 11.4160755 2.53996412 8.87993858 2.53996412"></polygon>
+                    <polygon id="矩形备份-44" fill="url(#linearGradient-2)" transform="translate(20.293911, 1.271896) rotate(90.000000) translate(-20.293911, -1.271896) " points="19.0258421 0.00382717331 21.561979 0.00382717331 21.561979 2.53996412 19.0258421 2.53996412"></polygon>
+                    <polygon id="矩形备份-43" fill="url(#linearGradient-2)" transform="translate(10.148007, 3.802930) rotate(90.000000) translate(-10.148007, -3.802930) " points="8.87993858 2.53486122 11.4160755 2.53486122 11.4160755 5.07099817 8.87993858 5.07099817"></polygon>
+                    <polygon id="矩形备份-18" fill="url(#linearGradient-2)" transform="translate(12.684144, 8.879031) rotate(90.000000) translate(-12.684144, -8.879031) " points="11.4160755 7.61096229 13.9522125 7.61096229 13.9522125 10.1470992 11.4160755 10.1470992"></polygon>
+                    <polygon id="矩形备份-25" fill="url(#linearGradient-2)" transform="translate(12.684144, 6.341618) rotate(90.000000) translate(-12.684144, -6.341618) " points="11.4160755 5.07354962 13.9522125 5.07354962 13.9522125 7.60968657 11.4160755 7.60968657"></polygon>
+                    <polygon id="矩形备份-26" fill="url(#linearGradient-2)" transform="translate(12.684144, 3.805481) rotate(90.000000) translate(-12.684144, -3.805481) " points="11.4160755 2.53741267 13.9522125 2.53741267 13.9522125 5.07354962 11.4160755 5.07354962"></polygon>
+                    <polygon id="矩形备份-27" fill="url(#linearGradient-2)" transform="translate(15.220281, 3.805481) rotate(90.000000) translate(-15.220281, -3.805481) " points="13.9522125 2.53741267 16.4883494 2.53741267 16.4883494 5.07354962 13.9522125 5.07354962"></polygon>
+                    <polygon id="矩形备份-9" fill="url(#linearGradient-3)" transform="translate(7.611192, 11.415168) rotate(90.000000) translate(-7.611192, -11.415168) " points="6.34312378 10.1470992 8.87926073 10.1470992 8.87926073 12.6832362 6.34312378 12.6832362"></polygon>
+                    <polygon id="矩形备份-33" fill="url(#linearGradient-3)" transform="translate(7.611192, 3.808033) rotate(90.000000) translate(-7.611192, -3.808033) " points="6.34312378 2.53996412 8.87926073 2.53996412 8.87926073 5.07610107 6.34312378 5.07610107"></polygon>
+                    <polygon id="矩形备份-34" fill="url(#linearGradient-3)" transform="translate(17.757096, 3.805481) rotate(90.000000) translate(-17.757096, -3.805481) " points="16.4890273 2.53741267 19.0251642 2.53741267 19.0251642 5.07354962 16.4890273 5.07354962"></polygon>
+                    <polygon id="矩形备份-40" fill="url(#linearGradient-3)" transform="translate(17.757096, 16.482339) rotate(90.000000) translate(-17.757096, -16.482339) " points="16.4890273 15.2142702 19.0251642 15.2142702 19.0251642 17.7504072 16.4890273 17.7504072"></polygon>
+                    <polygon id="矩形备份-35" fill="url(#linearGradient-3)" transform="translate(22.830047, 3.805481) rotate(90.000000) translate(-22.830047, -3.805481) " points="21.561979 2.53741267 24.098116 2.53741267 24.098116 5.07354962 21.561979 5.07354962"></polygon>
+                    <polygon id="矩形备份-36" fill="url(#linearGradient-3)" transform="translate(22.830047, 6.344170) rotate(90.000000) translate(-22.830047, -6.344170) " points="21.561979 5.07610107 24.098116 5.07610107 24.098116 7.61223802 21.561979 7.61223802"></polygon>
+                    <polygon id="矩形备份-37" fill="url(#linearGradient-3)" transform="translate(22.830047, 8.877755) rotate(90.000000) translate(-22.830047, -8.877755) " points="21.561979 7.60968657 24.098116 7.60968657 24.098116 10.1458235 21.561979 10.1458235"></polygon>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

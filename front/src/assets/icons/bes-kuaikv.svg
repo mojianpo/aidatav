@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="30px" height="25px" viewBox="0 0 30 25" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>块KV图</title>
+    <defs>
+        <linearGradient x1="100%" y1="57.9978906%" x2="0%" y2="43.5806348%" id="linearGradient-1">
+            <stop stop-color="#82A7F8" offset="0%"></stop>
+            <stop stop-color="#4B6EEF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-2">
+            <stop stop-color="#74CDFF" offset="0%"></stop>
+            <stop stop-color="#409FFF" offset="100%"></stop>
+        </linearGradient>
+        <rect id="path-3" x="11" y="9" width="8" height="1"></rect>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-4">
+            <stop stop-color="#74CDFF" offset="0%"></stop>
+            <stop stop-color="#409FFF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-5">
+            <stop stop-color="#FAD677" offset="0%"></stop>
+            <stop stop-color="#F4AD42" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="100%" y1="100%" x2="0%" y2="9.86838568%" id="linearGradient-6">
+            <stop stop-color="#82A7F8" offset="0%"></stop>
+            <stop stop-color="#4B6EEF" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="编组-5备份-153" transform="translate(-35.000000, -11.400000)">
+            <g id="编组-4" transform="translate(24.000000, 8.000000)">
+                <g id="块KV图" transform="translate(11.000000, 4.000000)">
+                    <polygon id="矩形---备份-1" fill="#000000" opacity="0" points="0 0 30 0 30 24 0 24"></polygon>
+                    <polygon id="路径-27" fill="url(#linearGradient-1)" fill-rule="nonzero" points="27.9865265 6.1549324 27.9865265 7.1549324 10.2734371 7.1549324 4.79327033 15.7684338 3.94960381 15.2315662 9.57816674 6.38649861 9.72552401 6.1549324"></polygon>
+                    <g id="矩形">
+                        <use fill="#D8D8D8" xlink:href="#path-3"></use>
+                        <use fill="url(#linearGradient-2)" xlink:href="#path-3"></use>
+                    </g>
+                    <path d="M27,17 L27,14 L28,14 L28,18 L22,18 L22,17 L27,17 Z" id="形状结合" fill="url(#linearGradient-4)"></path>
+                    <path d="M13.404,13.894 L13.536,13.408 C13.668,12.946 13.8,12.442 13.914,11.956 L13.938,11.956 C14.07,12.436 14.19,12.946 14.328,13.408 L14.46,13.894 L13.404,13.894 Z M14.964,15.724 L15.894,15.724 L14.466,11.284 L13.422,11.284 L12,15.724 L12.9,15.724 L13.212,14.584 L14.652,14.584 L14.964,15.724 Z M17.416,15.724 L19,15.724 C19.978,15.724 20.722,15.31 20.722,14.416 C20.722,13.816 20.368,13.48 19.888,13.366 L19.888,13.336 C20.266,13.204 20.494,12.784 20.494,12.376 C20.494,11.548 19.798,11.284 18.886,11.284 L17.416,11.284 L17.416,15.724 Z M18.304,13.09 L18.304,11.962 L18.832,11.962 C19.366,11.962 19.63,12.118 19.63,12.508 C19.63,12.862 19.384,13.09 18.82,13.09 L18.304,13.09 Z M18.304,15.04 L18.304,13.75 L18.922,13.75 C19.534,13.75 19.858,13.93 19.858,14.362 C19.858,14.824 19.528,15.04 18.922,15.04 L18.304,15.04 Z M24.314,15.808 C24.89,15.808 25.364,15.58 25.73,15.154 L25.262,14.602 C25.022,14.86 24.722,15.04 24.344,15.04 C23.642,15.04 23.186,14.458 23.186,13.492 C23.186,12.538 23.69,11.962 24.362,11.962 C24.698,11.962 24.956,12.118 25.178,12.334 L25.646,11.77 C25.358,11.47 24.908,11.2 24.344,11.2 C23.222,11.2 22.28,12.058 22.28,13.522 C22.28,15.004 23.192,15.808 24.314,15.808 Z" id="形状结合" fill="url(#linearGradient-5)" fill-rule="nonzero"></path>
+                    <circle id="椭圆形" fill="url(#linearGradient-6)" opacity="0.500498454" cx="4.5" cy="15.5" r="2.5"></circle>
+                    <circle id="椭圆形" fill="url(#linearGradient-6)" cx="4.5" cy="15.5" r="1.5"></circle>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

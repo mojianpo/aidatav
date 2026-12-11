@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="48px" height="36px" viewBox="0 0 48 36" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>zhutu_lan_dizuo</title>
+    <defs>
+        <ellipse id="path-1" cx="24" cy="30.5" rx="24" ry="5.5"></ellipse>
+        <filter x="-6.2%" y="-27.3%" width="112.5%" height="154.5%" filterUnits="objectBoundingBox" id="filter-2">
+            <feGaussianBlur stdDeviation="3" in="SourceAlpha" result="shadowBlurInner1"></feGaussianBlur>
+            <feOffset dx="0" dy="0" in="shadowBlurInner1" result="shadowOffsetInner1"></feOffset>
+            <feComposite in="shadowOffsetInner1" in2="SourceAlpha" operator="arithmetic" k2="-1" k3="1" result="shadowInnerInner1"></feComposite>
+            <feColorMatrix values="0 0 0 0 0.0745098039   0 0 0 0 0.549019608   0 0 0 0 1  0 0 0 1 0" type="matrix" in="shadowInnerInner1"></feColorMatrix>
+        </filter>
+        <linearGradient x1="50%" y1="16.4427091%" x2="50%" y2="100%" id="linearGradient-3">
+            <stop stop-color="#7B83F3" stop-opacity="0" offset="0%"></stop>
+            <stop stop-color="#138CFF" offset="100%"></stop>
+        </linearGradient>
+        <ellipse id="path-4" cx="24" cy="27.5" rx="12" ry="2.5"></ellipse>
+        <filter x="-10.4%" y="-50.0%" width="120.8%" height="200.0%" filterUnits="objectBoundingBox" id="filter-5">
+            <feMorphology radius="1" operator="erode" in="SourceAlpha" result="shadowSpreadInner1"></feMorphology>
+            <feGaussianBlur stdDeviation="2" in="shadowSpreadInner1" result="shadowBlurInner1"></feGaussianBlur>
+            <feOffset dx="0" dy="0" in="shadowBlurInner1" result="shadowOffsetInner1"></feOffset>
+            <feComposite in="shadowOffsetInner1" in2="SourceAlpha" operator="arithmetic" k2="-1" k3="1" result="shadowInnerInner1"></feComposite>
+            <feColorMatrix values="0 0 0 0 0   0 0 0 0 0.701960784   0 0 0 0 1  0 0 0 1 0" type="matrix" in="shadowInnerInner1"></feColorMatrix>
+        </filter>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-6">
+            <stop stop-color="#00B3FF" stop-opacity="0" offset="0%"></stop>
+            <stop stop-color="#00B3FF" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="仪表板" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="仪表板切图" transform="translate(-1492.000000, -636.000000)">
+            <g id="zhutu_lan_dizuo" transform="translate(1492.000000, 636.000000)">
+                <g id="椭圆形">
+                    <use fill="black" fill-opacity="1" filter="url(#filter-2)" xlink:href="#path-1"></use>
+                    <ellipse stroke-opacity="0.404829545" stroke="#128BFF" stroke-width="0.5" stroke-linejoin="square" cx="24" cy="30.5" rx="23.75" ry="5.25"></ellipse>
+                </g>
+                <ellipse id="椭圆形备份-16" stroke="url(#linearGradient-3)" stroke-width="0.5" cx="24" cy="30" rx="20.75" ry="3.75"></ellipse>
+                <g id="椭圆形备份-20" opacity="0.8">
+                    <use fill="black" fill-opacity="1" filter="url(#filter-5)" xlink:href="#path-4"></use>
+                    <ellipse stroke="#00B3FF" stroke-width="0.5" stroke-linejoin="square" cx="24" cy="27.5" rx="11.75" ry="2.25"></ellipse>
+                </g>
+                <path d="M5,0 L43,0 L36.0909091,27.4629729 C36.0909091,28.8641343 30.6776247,30 24,30 C17.3223753,30 11.9090909,28.8641343 11.9090909,27.4629729 L11.9090909,27.4629729 L5,0 Z" id="形状结合" fill="url(#linearGradient-6)" opacity="0.8"></path>
+            </g>
+        </g>
+    </g>
+</svg>

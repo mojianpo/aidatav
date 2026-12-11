@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="30px" height="24px" viewBox="0 0 30 24" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>系统列表状态图</title>
+    <defs>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-1">
+            <stop stop-color="#82A7F8" offset="0%"></stop>
+            <stop stop-color="#4B6EEF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-2">
+            <stop stop-color="#82A7F8" offset="0%"></stop>
+            <stop stop-color="#4B6EEF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-3">
+            <stop stop-color="#FAD677" offset="0%"></stop>
+            <stop stop-color="#F4AD42" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-4">
+            <stop stop-color="#7AC2EE" offset="0%"></stop>
+            <stop stop-color="#2592FE" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="编组-5备份-182" transform="translate(-35.000000, -11.700000)">
+            <g id="编组-4" transform="translate(24.000000, 8.000000)">
+                <g id="系统列表状态图" transform="translate(11.000000, 3.700000)">
+                    <polygon id="矩形---备份-1" fill="#000000" opacity="0" points="0 0 30 0 30 24 0 24"></polygon>
+                    <g id="编组-67" transform="translate(3.000000, 3.800000)">
+                        <path d="M3.75113135,4.22805818 L8.63800917,4.22805818 L8.63800917,5.72902596 L3.75113135,5.72902596 L3.75113135,4.22805818 Z" id="Vector" fill="url(#linearGradient-1)" fill-rule="nonzero"></path>
+                        <path d="M3.75113135,8.2073693 L7.66063361,8.2073693 L7.66063361,13.0942471 L3.75113135,13.0942471 L3.75113135,8.2073693 Z" id="Vector" fill="url(#linearGradient-2)" fill-rule="nonzero"></path>
+                        <path d="M10.0473591,8.2073693 L13.9568614,8.2073693 L13.9568614,13.0942471 L10.0473591,13.0942471 L10.0473591,8.2073693 Z" id="Vector备份" fill="url(#linearGradient-2)" fill-rule="nonzero"></path>
+                        <path d="M16.4570137,8.2073693 L20.366516,8.2073693 L20.366516,13.0942471 L16.4570137,13.0942471 L16.4570137,8.2073693 Z" id="Vector备份-2" fill="url(#linearGradient-2)" fill-rule="nonzero"></path>
+                        <circle id="椭圆形" fill="url(#linearGradient-3)" cx="18.3529412" cy="4.59366516" r="1.46606335"></circle>
+                        <path d="M23.0769231,0 C23.5867244,0 24,0.413275616 24,0.923076923 L24,15.6923077 C24,16.202109 23.5867244,16.6153846 23.0769231,16.6153846 L0.923076923,16.6153846 C0.413275616,16.6153846 0,16.202109 0,15.6923077 L0,0.923076923 C0,0.413275616 0.413275616,0 0.923076923,0 L23.0769231,0 Z M22.3728076,1.70360964 L1.65376841,1.70360964 L1.65376841,14.9734952 L22.3728076,14.9734952 L22.3728076,1.70360964 Z" id="矩形" fill="url(#linearGradient-4)" fill-rule="nonzero"></path>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

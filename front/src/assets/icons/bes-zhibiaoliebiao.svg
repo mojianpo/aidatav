@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="31px" height="24px" viewBox="0 0 31 24" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>指标列表图</title>
+    <defs>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-1">
+            <stop stop-color="#6FC9FF" offset="0%"></stop>
+            <stop stop-color="#47A5FF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-2">
+            <stop stop-color="#FAD676" offset="0%"></stop>
+            <stop stop-color="#F4AD42" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-3">
+            <stop stop-color="#FAD676" offset="0%"></stop>
+            <stop stop-color="#F4AD42" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="编组-118" transform="translate(-34.500000, -12.000000)">
+            <g id="指标列表图" transform="translate(35.000000, 12.000000)">
+                <rect id="Rectangle-59" x="0" y="0" width="30" height="24"></rect>
+                <g id="编组-10" transform="translate(3.164845, 3.349273)">
+                    <rect id="矩形备份-4" fill="url(#linearGradient-1)" x="6.2387861" y="0.742758524" width="17.4315231" height="2.66934135"></rect>
+                    <rect id="矩形备份-101" fill="url(#linearGradient-1)" x="6.2387861" y="7.31605612" width="17.4315231" height="2.66934135"></rect>
+                    <rect id="矩形备份-102" fill="url(#linearGradient-1)" x="6.2387861" y="13.8893537" width="17.4315231" height="2.66934135"></rect>
+                    <g id="编组-9">
+                        <rect id="矩形备份-55" fill="url(#linearGradient-2)" x="1.12562519" y="0" width="3.15394703" height="1.12562519"></rect>
+                        <rect id="矩形备份-68" fill="url(#linearGradient-2)" x="1.12562519" y="3.02923321" width="3.15394703" height="1.12562519"></rect>
+                        <rect id="矩形备份-69" fill="url(#linearGradient-3)" transform="translate(0.562813, 2.077429) rotate(90.000000) translate(-0.562813, -2.077429) " x="-1.5146166" y="1.5146166" width="4.1548584" height="1.12562519"></rect>
+                        <rect id="矩形备份-70" fill="url(#linearGradient-3)" transform="translate(3.716760, 2.077429) rotate(90.000000) translate(-3.716760, -2.077429) " x="1.63933042" y="1.5146166" width="4.1548584" height="1.12562519"></rect>
+                    </g>
+                    <g id="编组-9备份" transform="translate(0.000000, 6.573298)">
+                        <rect id="矩形备份-55" fill="url(#linearGradient-2)" x="1.12562519" y="0" width="3.15394703" height="1.12562519"></rect>
+                        <rect id="矩形备份-68" fill="url(#linearGradient-2)" x="1.12562519" y="3.02923321" width="3.15394703" height="1.12562519"></rect>
+                        <rect id="矩形备份-69" fill="url(#linearGradient-3)" transform="translate(0.562813, 2.077429) rotate(90.000000) translate(-0.562813, -2.077429) " x="-1.5146166" y="1.5146166" width="4.1548584" height="1.12562519"></rect>
+                        <rect id="矩形备份-70" fill="url(#linearGradient-3)" transform="translate(3.716760, 2.077429) rotate(90.000000) translate(-3.716760, -2.077429) " x="1.63933042" y="1.5146166" width="4.1548584" height="1.12562519"></rect>
+                    </g>
+                    <g id="编组-9备份-2" transform="translate(0.000000, 13.146595)">
+                        <rect id="矩形备份-55" fill="url(#linearGradient-2)" x="1.12562519" y="0" width="3.15394703" height="1.12562519"></rect>
+                        <rect id="矩形备份-68" fill="url(#linearGradient-2)" x="1.12562519" y="3.02923321" width="3.15394703" height="1.12562519"></rect>
+                        <rect id="矩形备份-69" fill="url(#linearGradient-3)" transform="translate(0.562813, 2.077429) rotate(90.000000) translate(-0.562813, -2.077429) " x="-1.5146166" y="1.5146166" width="4.1548584" height="1.12562519"></rect>
+                        <rect id="矩形备份-70" fill="url(#linearGradient-3)" transform="translate(3.716760, 2.077429) rotate(90.000000) translate(-3.716760, -2.077429) " x="1.63933042" y="1.5146166" width="4.1548584" height="1.12562519"></rect>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

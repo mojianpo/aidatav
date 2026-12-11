@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="31px" height="25px" viewBox="0 0 31 25" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>菜单图</title>
+    <defs>
+        <linearGradient x1="97.5058908%" y1="50%" x2="3.21845586%" y2="50%" id="linearGradient-1">
+            <stop stop-color="#7AC2EE" offset="0%"></stop>
+            <stop stop-color="#2592FE" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="97.5058908%" y1="50%" x2="3.21845586%" y2="50%" id="linearGradient-2">
+            <stop stop-color="#7AC2EE" offset="0%"></stop>
+            <stop stop-color="#2592FE" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="1.43182518e-11%" y1="50%" x2="100%" y2="50%" id="linearGradient-3">
+            <stop stop-color="#DBD0B1" offset="0%"></stop>
+            <stop stop-color="#F4AE44" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="菜单图" transform="translate(0.062962, 0.550342)">
+            <polygon id="矩形---备份-1" fill="#000000" opacity="0" points="0 0 30 0 30 24 0 24"></polygon>
+            <polygon id="路径" fill="url(#linearGradient-1)" fill-rule="nonzero" transform="translate(18.883112, 7.318619) scale(1, -1) translate(-18.883112, -7.318619) " points="8.99055712 6.09538393 28.7756668 6.09538393 28.7756668 8.54185427 8.99055712 8.54185427"></polygon>
+            <polygon id="路径备份-3" fill="url(#linearGradient-2)" fill-rule="nonzero" transform="translate(20.968541, 12.297692) scale(1, -1) translate(-20.968541, -12.297692) " points="13.1614161 11.0744568 28.7756668 11.0744568 28.7756668 13.5209271 13.1614161 13.5209271"></polygon>
+            <polygon id="路径备份-4" fill="url(#linearGradient-2)" fill-rule="nonzero" transform="translate(20.968541, 17.276765) scale(1, -1) translate(-20.968541, -17.276765) " points="13.1614161 16.0535297 28.7756668 16.0535297 28.7756668 18.5 13.1614161 18.5"></polygon>
+            <path d="M4.71879637,7.7016326 L2.3889094,10.0315196 L3.42596633,11.0744568 L6.79879,7.7016326 L3.4325812,4.3354238 L2.3889094,5.37174563 L4.71879637,7.7016326 Z" id="Vector" fill="url(#linearGradient-3)" fill-rule="nonzero" transform="translate(4.593850, 7.704940) rotate(90.000000) translate(-4.593850, -7.704940) "></path>
+        </g>
+    </g>
+</svg>

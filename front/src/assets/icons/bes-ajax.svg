@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="31px" height="24px" viewBox="0 0 31 24" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>Ajax图</title>
+    <defs>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-1">
+            <stop stop-color="#7AC2EE" offset="0%"></stop>
+            <stop stop-color="#2592FE" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-2">
+            <stop stop-color="#FAD675" offset="0%"></stop>
+            <stop stop-color="#F4AE44" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-3">
+            <stop stop-color="#82A7F8" offset="0%"></stop>
+            <stop stop-color="#4B6EEF" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="Ajax图" transform="translate(0.066500, -0.000000)">
+            <g id="动态Echart图">
+                <rect id="Rectangle-51" x="0" y="0" width="30" height="24"></rect>
+            </g>
+            <g id="AJAX" transform="translate(0.495500, 7.866000)" fill-rule="nonzero">
+                <path d="M6.149,7.634 L7.92,7.634 L5.093,0 L2.849,0 L0,7.634 L1.738,7.634 L2.398,5.742 L5.5,5.742 L6.149,7.634 Z M2.882,4.356 L3.894,1.463 L4.026,1.463 L5.016,4.356 L2.882,4.356 Z" id="形状" fill="url(#linearGradient-1)"></path>
+                <path d="M8.643,9.702 C10.282,9.702 11.261,8.855 11.261,7.084 L11.261,0 L9.6,0 L9.6,7.007 C9.6,7.876 9.336,8.382 8.489,8.382 C8.236,8.382 7.994,8.36 7.774,8.327 L7.774,9.647 C8.027,9.68 8.379,9.702 8.643,9.702 Z" id="路径" fill="url(#linearGradient-2)"></path>
+                <path d="M19.046,7.634 L20.817,7.634 L17.99,0 L15.746,0 L12.897,7.634 L14.635,7.634 L15.295,5.742 L18.397,5.742 L19.046,7.634 Z M15.779,4.356 L16.791,1.463 L16.923,1.463 L17.913,4.356 L15.779,4.356 Z" id="形状" fill="url(#linearGradient-1)"></path>
+                <polygon id="路径" fill="url(#linearGradient-3)" points="21.804 7.634 23.74 7.634 25.39 4.774 25.456 4.774 27.018 7.634 29.009 7.634 26.655 3.685 28.932 0 27.007 0 25.478 2.728 25.412 2.728 23.916 0 21.969 0 24.202 3.751"></polygon>
+            </g>
+        </g>
+    </g>
+</svg>

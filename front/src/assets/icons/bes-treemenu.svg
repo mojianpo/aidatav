@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="31px" height="25px" viewBox="0 0 31 25" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>菜单树图</title>
+    <defs>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-1">
+            <stop stop-color="#74CDFF" offset="0%"></stop>
+            <stop stop-color="#409FFF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-2">
+            <stop stop-color="#FAD677" offset="0%"></stop>
+            <stop stop-color="#F4AD42" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="编组-138" transform="translate(-34.500000, -11.700000)">
+            <g id="菜单树图" transform="translate(35.000000, 12.000000)">
+                <rect id="Rectangle-59" x="0" y="0" width="30" height="24"></rect>
+                <g id="编组-8" transform="translate(3.000000, 1.439978)">
+                    <polygon id="Rectangle-15备份-9" fill="url(#linearGradient-1)" transform="translate(19.200000, 18.720058) scale(1, -1) rotate(90.000000) translate(-19.200000, -18.720058) " points="16.8000133 13.9200578 21.5999867 13.9200578 21.5999867 23.5200578 16.8000133 23.5200578"></polygon>
+                    <rect id="Rectangle-15-Copy-19备份" fill="url(#linearGradient-2)" x="0" y="0" width="9.6" height="4.93459099"></rect>
+                    <path d="M4.80876407,4.93459099 C4.79707864,7.98813562 4.79707864,12.4624857 4.80876407,18.3576413 C4.80929823,18.6271172 4.99527327,19.2281971 5.61859487,19.2281971 C6.0341426,19.2281971 8.96127764,19.2281971 14.4,19.2281971" id="路径-23" stroke="#4B6EEF"></path>
+                    <line x1="5.25124088" y1="10.3616542" x2="14.4" y2="10.3616542" id="直线" stroke="#4B6EEF" stroke-linecap="square"></line>
+                    <polygon id="Rectangle-15备份-7" fill="url(#linearGradient-1)" transform="translate(19.200000, 10.361654) scale(1, -1) rotate(90.000000) translate(-19.200000, -10.361654) " points="16.8000133 5.56165418 21.5999867 5.56165418 21.5999867 15.1616542 16.8000133 15.1616542"></polygon>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

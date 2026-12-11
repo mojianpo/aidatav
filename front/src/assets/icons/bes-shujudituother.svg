@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="31px" height="24px" viewBox="0 0 31 24" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>DGP数据地图</title>
+    <defs>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-1">
+            <stop stop-color="#74CDFF" offset="0%"></stop>
+            <stop stop-color="#409FFF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-2">
+            <stop stop-color="#82A7F8" offset="0%"></stop>
+            <stop stop-color="#4B6EEF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-3">
+            <stop stop-color="#82A7F8" offset="0%"></stop>
+            <stop stop-color="#4B6EEF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-4">
+            <stop stop-color="#74CDFF" offset="0%"></stop>
+            <stop stop-color="#409FFF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-5">
+            <stop stop-color="#7AC2EE" offset="0%"></stop>
+            <stop stop-color="#2592FE" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-6">
+            <stop stop-color="#FAD675" offset="0%"></stop>
+            <stop stop-color="#F4AE44" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="DGP数据地图" transform="translate(0.500000, 0.000000)">
+            <rect id="Rectangle-59" x="0" y="0" width="30" height="24"></rect>
+            <g transform="translate(3.584750, 1.688985)" id="编组-19">
+                <g id="编组-17" transform="translate(3.149454, 0.517570)">
+                    <rect id="Rectangle-15" fill="url(#linearGradient-1)" x="4.93130621" y="10.9263353" width="2.6494159" height="7.70417415"></rect>
+                    <rect id="Rectangle-15-Copy" fill="url(#linearGradient-2)" x="0.294828392" y="14.0986284" width="2.6494159" height="4.53188104"></rect>
+                    <rect id="Rectangle-15-Copy-2" fill="url(#linearGradient-3)" x="9.56778403" y="12.1390432" width="2.6494159" height="6.49146629"></rect>
+                    <rect id="Rectangle-15-Copy-3" fill="url(#linearGradient-4)" x="14.2042619" y="6.13835228" width="2.6494159" height="12.4921572"></rect>
+                    <path d="M0.305807497,12.2398217 C0.464918836,12.3573524 0.664502344,12.4061989 0.859907987,12.3754337 C1.05531363,12.3446685 1.2302328,12.2368592 1.34553328,12.0761245 L4.25636865,8.04619492 L8.60774015,10.2496596 C9.01060761,10.4549404 9.50149272,10.3596269 9.79826585,10.0184992 L16.371952,2.51223456 C16.6443989,2.20066584 16.6156549,1.72793797 16.3074652,1.45167456 C16.1601966,1.31957641 15.9661182,1.25203028 15.7686567,1.2641502 C15.5711951,1.27627013 15.3868342,1.36704437 15.2568263,1.51616138 L8.93513472,8.73372352 L4.54804746,6.50843254 C4.11414601,6.28923714 3.58523518,6.4189382 3.30196388,6.81400081 L0.143102309,11.1901749 C-0.0991061965,11.5259534 -0.0266191507,11.9940252 0.305807497,12.2408139 L0.305807497,12.2398217 Z" id="路径" fill="url(#linearGradient-5)" fill-rule="nonzero"></path>
+                    <path d="M8.28300989,6.13835228 C8.21032576,6.13835228 8.16934428,6.12984669 8.14382752,6.09969052 C7.40495637,5.24108342 6.74187549,4.32006587 6.16202529,3.34697262 C6.01247239,3.03277738 5.93330617,2.68972376 5.93005468,2.34176666 C5.93411164,1.04440062 6.98912341,-0.00403353768 8.28648945,1.16665153e-05 C9.58385548,0.00408033908 10.6322897,1.0590921 10.6282327,2.35645813 C10.636674,2.71026932 10.5498802,3.05984779 10.3769312,3.36862321 C9.78255631,4.31773739 9.12917581,5.22859629 8.42064578,6.09582433 C8.40363461,6.11747492 8.37270519,6.13835228 8.28300989,6.13835228 L8.28300989,6.13835228 Z M8.28300989,1.44790658 C7.9177243,1.44790658 7.58840708,1.66794931 7.44861834,2.00542919 C7.30882959,2.34290907 7.38609833,2.73136522 7.64439425,2.98966114 C7.90269017,3.24795705 8.29114632,3.32522578 8.62862619,3.18543703 C8.96610607,3.04564828 9.18614879,2.71633106 9.18614879,2.35104547 C9.18529748,1.85260868 8.78144668,1.44875788 8.28300989,1.44790658 L8.28300989,1.44790658 Z" id="形状" fill="url(#linearGradient-6)" fill-rule="nonzero"></path>
+                </g>
+                <rect id="Rectangle-17-Copy" fill="#C9D0DA" x="0" y="0" width="1" height="20.6220296"></rect>
+                <rect id="Rectangle-18-Copy" fill="#C9D0DA" x="0.215265042" y="19.9251746" width="22.615236" height="1"></rect>
+            </g>
+        </g>
+    </g>
+</svg>

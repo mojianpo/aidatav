@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="31px" height="25px" viewBox="0 0 31 25" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>力导向图</title>
+    <defs>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-1">
+            <stop stop-color="#FAD677" offset="0%"></stop>
+            <stop stop-color="#F4AD42" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-2">
+            <stop stop-color="#74CDFF" offset="0%"></stop>
+            <stop stop-color="#409FFF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="100%" y1="100%" x2="0%" y2="9.86838568%" id="linearGradient-3">
+            <stop stop-color="#82A7F8" offset="0%"></stop>
+            <stop stop-color="#4B6EEF" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="编组-122" transform="translate(0.459077, 0.200000)">
+            <rect id="Rectangle-59" x="0" y="0" width="30" height="24"></rect>
+            <g id="编组-10" transform="translate(0.289519, 1.900000)">
+                <line x1="8.6082917" y1="12.1950479" x2="3.76722224" y2="2.97407295" id="Path-8" stroke="#4B6EEF"></line>
+                <line x1="3.22793422" y1="9.98210629" x2="3.76722224" y2="2.97407295" id="Path-8" stroke="#4B6EEF"></line>
+                <line x1="10.9220557" y1="7.09480377" x2="3.76722224" y2="2.97407295" id="Path-8" stroke="#4B6EEF"></line>
+                <line x1="17.2434141" y1="13.9284129" x2="4.08904389" y2="3.36474123" id="Path-8" stroke="#4B6EEF"></line>
+                <line x1="17.2434141" y1="13.9284129" x2="12.5668972" y2="17.4792284" id="Path-8" stroke="#4B6EEF"></line>
+                <line x1="17.2434141" y1="13.9284129" x2="22.494135" y2="18.9442593" id="Path-8" stroke="#4B6EEF"></line>
+                <line x1="17.2434141" y1="13.9284129" x2="28.1652221" y2="4.22981369" id="Path-8" stroke="#4B6EEF"></line>
+                <line x1="17.2434141" y1="13.9284129" x2="18.2956224" y2="3.36474123" id="Path-8" stroke="#4B6EEF"></line>
+                <line x1="17.2434141" y1="13.9284129" x2="15.7841409" y2="8.64657707" id="Path-8" stroke="#4B6EEF"></line>
+                <line x1="17.2434141" y1="13.9284129" x2="1.25574075" y2="17.4792284" id="Path-8" stroke="#4B6EEF"></line>
+                <line x1="10.5915385" y1="2.10900048" x2="3.76722224" y2="2.97407295" id="Path-8" stroke="#4B6EEF"></line>
+                <circle id="Oval-6" fill="url(#linearGradient-1)" cx="3.76722224" cy="2.51148149" r="2.51148149"></circle>
+                <circle id="Oval-6-Copy" fill="url(#linearGradient-2)" cx="8.82983589" cy="12.3890185" r="1.46503087"></circle>
+                <circle id="Oval-6-Copy备份" fill="url(#linearGradient-2)" cx="17.5560171" cy="13.6447593" r="2.48712817"></circle>
+                <circle id="Oval-6-Copy-2" fill="url(#linearGradient-3)" cx="3.22793422" cy="9.83663585" r="1.25574075"></circle>
+                <circle id="Oval-6-Copy-2备份" fill="url(#linearGradient-3)" cx="10.5915385" cy="6.85242947" r="1.25574075"></circle>
+                <circle id="Oval-6-Copy-2备份-3" fill="url(#linearGradient-3)" cx="15.7841409" cy="8.5808951" r="1.25574075"></circle>
+                <circle id="Oval-6-Copy-2备份-4" fill="url(#linearGradient-3)" cx="18.2956224" cy="3.36474123" r="1.25574075"></circle>
+                <circle id="Oval-6-Copy-2备份-5" fill="url(#linearGradient-3)" cx="28.1652221" cy="4.22981369" r="1.25574075"></circle>
+                <circle id="Oval-6-Copy-2备份-6" fill="url(#linearGradient-3)" cx="12.5668972" cy="17.4792284" r="1.25574075"></circle>
+                <circle id="Oval-6-Copy-2备份-7" fill="url(#linearGradient-3)" cx="1.25574075" cy="17.4792284" r="1.25574075"></circle>
+                <circle id="Oval-6-Copy-2备份-8" fill="url(#linearGradient-3)" cx="22.494135" cy="18.9442593" r="1.25574075"></circle>
+                <circle id="Oval-6-Copy-2备份-2" fill="url(#linearGradient-3)" cx="10.5915385" cy="2.10900048" r="1.25574075"></circle>
+            </g>
+        </g>
+    </g>
+</svg>

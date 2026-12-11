@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="31px" height="24px" viewBox="0 0 31 24" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>桑基图</title>
+    <defs>
+        <linearGradient x1="100%" y1="52.362949%" x2="0%" y2="48.1034209%" id="linearGradient-1">
+            <stop stop-color="#82A7F8" offset="0%"></stop>
+            <stop stop-color="#4B6EEF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="100%" y1="50.8506616%" x2="0%" y2="49.3172315%" id="linearGradient-2">
+            <stop stop-color="#82A7F8" offset="0%"></stop>
+            <stop stop-color="#4B6EEF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="100%" y1="53.851829%" x2="0%" y2="46.9083977%" id="linearGradient-3">
+            <stop stop-color="#82A7F8" offset="0%"></stop>
+            <stop stop-color="#4B6EEF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="100%" y1="53.5558628%" x2="0%" y2="47.1459497%" id="linearGradient-4">
+            <stop stop-color="#82A7F8" offset="0%"></stop>
+            <stop stop-color="#4B6EEF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="49.2167946%" y1="79.5940216%" x2="50.350335%" y2="27.7416682%" id="linearGradient-5">
+            <stop stop-color="#74CDFF" offset="0%"></stop>
+            <stop stop-color="#409FFF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-6">
+            <stop stop-color="#FAD677" offset="0%"></stop>
+            <stop stop-color="#F4AD42" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="49.4003584%" y1="79.5940216%" x2="50.2682252%" y2="27.7416682%" id="linearGradient-7">
+            <stop stop-color="#74CDFF" offset="0%"></stop>
+            <stop stop-color="#409FFF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="49.5262401%" y2="82.1159558%" id="linearGradient-8">
+            <stop stop-color="#85FFD2" offset="0%"></stop>
+            <stop stop-color="#00E1E4" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="55.5555556%" y1="100%" x2="44.4444444%" y2="9.86838568%" id="linearGradient-9">
+            <stop stop-color="#82A7F8" offset="0%"></stop>
+            <stop stop-color="#4B6EEF" offset="100%"></stop>
+        </linearGradient>
+        <rect id="path-10" x="23" y="15" width="1" height="3"></rect>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-11">
+            <stop stop-color="#FAD677" offset="0%"></stop>
+            <stop stop-color="#F4AD42" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="48.6840003%" y2="82.1159558%" id="linearGradient-12">
+            <stop stop-color="#85FFD2" offset="0%"></stop>
+            <stop stop-color="#00E1E4" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="桑基图" transform="translate(0.500000, -0.000000)">
+            <rect id="Rectangle-45" x="0" y="0" width="30" height="24"></rect>
+            <g id="编组-49" transform="translate(3.000000, 3.000000)">
+                <polygon id="路径-36" fill="url(#linearGradient-1)" opacity="0.404521833" points="0.5 0 10.513 0 23.5 0 23.5 5 0.5 5"></polygon>
+                <polygon id="路径-36备份-3" fill="url(#linearGradient-2)" opacity="0.404521833" points="0.5 15 10.513 15 23.5 15 23.5 18 0.5 18"></polygon>
+                <path d="M0.5,5 L11,5 C13.6666667,5 15.9740072,5.4248759 17.9220216,6.27462769 C19.870036,7.12437948 21.7293621,7.52502823 23.5,7.47657394 L23.5,11.3366394 C21.4053333,11.5446417 19.3816667,11.0639657 17.429,9.89461136 C15.4763333,8.72525703 13.3333333,8.42705325 11,9 L0.5,9 L0.5,5 Z" id="路径-36备份" fill="url(#linearGradient-3)" opacity="0.404521833"></path>
+                <path d="M0.5,8.87558174 C2.5018959,9.44210879 4.60101,9.81691488 6.7973423,10 C8.9936746,10.1830851 11.0612272,10.1830851 13,10 L14,10 C15.6164505,9.74764265 16.923791,9.83918522 17.9220216,10.2746277 C19.870036,11.1243795 21.7293621,11.5250282 23.5,11.4765739 L23.5,15.0091801 C20.9279951,14.8608348 19.0404333,14.4802316 17.8373146,13.8673706 C16.6341959,13.2545096 15.355091,13.2987194 14,14 C13.5407445,13.9789489 13.2074112,13.9789489 13,14 C10.45118,14.2586911 8.40697243,13.9180363 6.48961067,13.7815599 C4.43670082,13.6354354 2.44016393,13.346824 0.5,12.9157257 L0.5,8.87558174 Z" id="路径-36备份-2" fill="url(#linearGradient-4)" opacity="0.404521833"></path>
+                <rect id="矩形" fill="url(#linearGradient-5)" x="0" y="0" width="1" height="7"></rect>
+                <rect id="矩形备份-58" fill="url(#linearGradient-6)" x="10" y="1" width="1" height="8"></rect>
+                <rect id="矩形备份-61" fill="url(#linearGradient-7)" x="13" y="10" width="1" height="8"></rect>
+                <rect id="矩形备份-59" fill="url(#linearGradient-8)" x="23" y="0" width="1" height="5"></rect>
+                <rect id="矩形备份-60" fill="url(#linearGradient-7)" x="23" y="7" width="1" height="8"></rect>
+                <g id="矩形备份-60">
+                    <use fill="#D8D8D8" xlink:href="#path-10"></use>
+                    <use fill="url(#linearGradient-9)" xlink:href="#path-10"></use>
+                </g>
+                <rect id="矩形备份-56" fill="url(#linearGradient-11)" x="0" y="7" width="1" height="6"></rect>
+                <rect id="矩形备份-57" fill="url(#linearGradient-12)" x="0" y="15" width="1" height="3"></rect>
+            </g>
+        </g>
+    </g>
+</svg>

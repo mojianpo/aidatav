@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="31px" height="24px" viewBox="0 0 31 24" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>阶梯折线列表图</title>
+    <defs>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-1">
+            <stop stop-color="#99B9FF" offset="0%"></stop>
+            <stop stop-color="#4B6EEF" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="编组-95" transform="translate(-34.500000, -12.000000)">
+            <g id="阶梯折线列表图" transform="translate(35.000000, 12.000000)">
+                <rect id="Rectangle-60" x="0" y="0" width="30" height="24"></rect>
+                <g id="漏斗图" transform="translate(15.000000, 11.989997) scale(-1, 1) translate(-15.000000, -11.989997) translate(2.000000, 4.000000)" fill="url(#linearGradient-1)" fill-rule="nonzero">
+                    <path d="M3.986,10 L3.98729899,0 L11.0135847,0 L11.013,5.17020663 L11.013,9.14920663 L14.899,9.149 L14.9,6.119 L14.901,5.17020663 L14.901,5.17 L14.901955,4.12929973 L22,4.11666635 L21.999,5.17 L22,9.17 L26,9.17020663 L26,11.1702066 L20,11.1702066 L20,10 L20,6.119 L16.901,6.126 L16.901955,11.1502 L9.01358466,11.1502 L9.013,10 L9.013,2 L5.987,2 L5.987,10 L5.98729899,15.9799933 L0,15.9799933 L0,13.9799933 L3.987,13.979 L3.987,10 Z" id="形状结合"></path>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

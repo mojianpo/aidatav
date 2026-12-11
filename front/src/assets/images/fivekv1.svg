@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="291px" height="293px" viewBox="0 0 291 293" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>1</title>
+    <defs>
+        <linearGradient x1="3.81057309%" y1="53.0494579%" x2="96.7694346%" y2="22.9292262%" id="linearGradient-1">
+            <stop stop-color="#05114C" stop-opacity="0" offset="0%"></stop>
+            <stop stop-color="#FA7335" stop-opacity="0.978491173" offset="100%"></stop>
+            <stop stop-color="#FF7534" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="驾驶舱" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="资产总览" transform="translate(-828.000000, -514.000000)" stroke="url(#linearGradient-1)" stroke-width="3">
+            <g id="编组-41" transform="translate(524.000000, 180.000000)">
+                <g id="编组-38" transform="translate(231.000000, 277.000000)">
+                    <path d="M217.149523,59.4027019 C257.027298,59.4448098 293.135729,75.6425348 319.278446,101.796441 C345.421016,127.950202 361.598104,164.060176 361.612816,203.927444 C361.627519,243.793532 345.477865,279.868529 319.355279,305.966449 C293.232546,332.064515 257.136911,348.185269 217.260319,348.143244 C177.382544,348.101136 141.274112,331.903411 115.131396,305.749505 C88.9888255,279.595744 72.8117382,243.485769 72.7970254,203.618502 C72.782323,163.752414 88.9319763,127.677416 115.054563,101.579497 C141.177296,75.4814312 177.27293,59.3606773 217.149523,59.4027019 Z" id="1"></path>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

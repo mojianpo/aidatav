@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="30px" height="25px" viewBox="0 0 30 25" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>图标属性图</title>
+    <defs>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-1">
+            <stop stop-color="#74CDFF" offset="0%"></stop>
+            <stop stop-color="#409FFF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="94.9934006%" y1="44.7627688%" x2="3.59560649%" y2="52.257123%" id="linearGradient-2">
+            <stop stop-color="#74CDFF" offset="0%"></stop>
+            <stop stop-color="#409FFF" stop-opacity="0.503267728" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-3">
+            <stop stop-color="#74CDFF" offset="0%"></stop>
+            <stop stop-color="#409FFF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-4">
+            <stop stop-color="#74CDFF" offset="0%"></stop>
+            <stop stop-color="#409FFF" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="编组-5备份-46" transform="translate(-35.000000, -11.300000)">
+            <g id="编组-4" transform="translate(24.000000, 8.000000)">
+                <g id="图标属性图" transform="translate(11.000000, 3.740449)">
+                    <rect id="Rectangle-46" x="0" y="0" width="30" height="24"></rect>
+                    <g id="编组-40" transform="translate(2.000000, 5.000000)">
+                        <path d="M5.00534307,2 L22.9382345,2 C23.9532917,2 24.8073737,2.76037921 24.9248053,3.76862067 L25.7401074,10.7686207 C25.8678947,11.8657734 25.0820687,12.8587835 23.9849159,12.9865708 C23.9081139,12.9955161 23.8308578,13 23.7535366,13 L3.97044379,13 C2.86587429,13 1.97044379,12.1045695 1.97044379,11 C1.97044379,10.9021031 1.97763164,10.8043382 1.99194936,10.7074939 L3.02684864,3.70749393 C3.17187227,2.7265623 4.01374903,2 5.00534307,2 Z" id="矩形" fill="url(#linearGradient-1)" opacity="0.454347156"></path>
+                        <path d="M23,2 C24.1045695,2 25,2.8954305 25,4 L26,11 C26,12.1045695 25.1045695,13 24,13 L4,13 C2.8954305,13 2,12.1045695 2,11 L3,4 C3,2.8954305 3.8954305,2 5,2 L23,2 Z M23,3 L5,3 C4.44771525,3 4,3.44771525 4,4 L3,11 C3,11.5522847 3.44771525,12 4,12 L24,12 C24.5522847,12 25,11.5522847 25,11 L24,4 C24,3.44771525 23.5522847,3 23,3 Z" id="矩形" fill="url(#linearGradient-2)" fill-rule="nonzero"></path>
+                        <path d="M3.01108879,0 L12.6007548,0 C13.7053243,2.41183085e-16 14.6007548,0.8954305 14.6007548,2 C14.6007548,2.17813699 14.5769557,2.35547555 14.529989,2.52730954 L14,4.46634696 L14,4.46634696 L9.28449249,11 L2.23423644,11 C1.12966694,11 0.23423644,10.1045695 0.23423644,9 C0.23423644,8.92629682 0.238310557,8.85264999 0.246440144,8.77939654 L1.02329249,1.77939654 C1.13571182,0.766417322 1.99189057,1.87223675e-16 3.01108879,0 Z" id="矩形备份-110" fill="url(#linearGradient-3)" opacity="0.547662644"></path>
+                        <path d="M13,0 C14.1045695,0 15,0.8954305 15,2 L15,4.46634696 L9.28449249,11 L2,11 C0.8954305,11 0,10.1045695 0,9 L1,2 C1,0.8954305 1.8954305,0 3,0 L13,0 Z M13,1 L3,1 C2.44771525,1 2,1.44771525 2,2 L1,9 C1,9.55228475 1.44771525,10 2,10 L8.772,10 L14,4.143 L14,2 C14,1.48716416 13.6139598,1.06449284 13.1166211,1.00672773 L13,1 Z" id="矩形备份-110" fill="url(#linearGradient-4)" fill-rule="nonzero"></path>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

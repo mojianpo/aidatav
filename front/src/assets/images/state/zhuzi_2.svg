@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="38px" height="101px" viewBox="0 0 38 101" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>zhutu_cheng_zhuzi</title>
+    <defs>
+        <path d="M38,-2.27373675e-13 L38,93.4861909 L37.997,93.486 L38,93.5274725 C38,95.1822616 29.7280635,96.5280848 19.4360582,96.5651496 L18.5639418,96.5651496 C8.27193653,96.5280848 0,95.1822616 0,93.5274725 C0,93.5138213 0.000562940026,93.5001912 0.0016853102,93.4865826 L0,93.4861909 L0,3.77475828e-14 L0,3.77475828e-14 C0,2.15755196 8.50658975,3.90659341 19,3.90659341 C29.3496649,3.90659341 37.7665699,2.20514269 37.9952279,0.088433099 L38,-2.27373675e-13 Z" id="path-1"></path>
+        <path d="M0,-23.3810488 C0,-20.2772021 8.50658975,-17.7610372 19,-17.7610372 C29.3516074,-17.7610372 37.7697293,-20.2096571 37.9953558,-23.2555439 L38,-23.3820488 L38,114.796703 C38,117.161144 29.7248712,119.084034 19.4301008,119.136272 L19,119.137363 C8.50658975,119.137363 0,117.193983 0,114.796703 L0,114.796703 L0,-23.3810488 L0,-23.3810488 Z" id="path-3"></path>
+        <filter x="-26.3%" y="-7.0%" width="152.6%" height="114.0%" filterUnits="objectBoundingBox" id="filter-4">
+            <feMorphology radius="4" operator="erode" in="SourceAlpha" result="shadowSpreadInner1"></feMorphology>
+            <feGaussianBlur stdDeviation="8" in="shadowSpreadInner1" result="shadowBlurInner1"></feGaussianBlur>
+            <feOffset dx="0" dy="0" in="shadowBlurInner1" result="shadowOffsetInner1"></feOffset>
+            <feComposite in="shadowOffsetInner1" in2="SourceAlpha" operator="arithmetic" k2="-1" k3="1" result="shadowInnerInner1"></feComposite>
+            <feColorMatrix values="0 0 0 0 1   0 0 0 0 0.415686275   0 0 0 0 0.211764706  0 0 0 1 0" type="matrix" in="shadowInnerInner1"></feColorMatrix>
+        </filter>
+    </defs>
+    <g id="仪表板" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="仪表板切图" transform="translate(-1672.000000, -568.000000)">
+            <g id="zhutu_cheng_zhuzi" transform="translate(1672.000000, 568.000000)">
+                <g id="形状结合备份-2" transform="translate(0.000000, 4.000000)">
+                    <mask id="mask-2" fill="white">
+                        <use xlink:href="#path-1"></use>
+                    </mask>
+                    <g id="蒙版"></g>
+                    <g mask="url(#mask-2)" fill="black" fill-opacity="1">
+                        <use filter="url(#filter-4)" xlink:href="#path-3"></use>
+                    </g>
+                </g>
+                <path d="M19,8 C29.4934102,8 38,6.209139 38,4 C38,1.790861 29.4934102,0 19,0 C8.50658975,0 0,1.790861 0,4 C0,6.209139 8.50658975,8 19,8 Z" id="椭圆形备份-19" fill="#FF6A36" opacity="0.8"></path>
+            </g>
+        </g>
+    </g>
+</svg>

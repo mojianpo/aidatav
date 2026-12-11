@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="30px" height="25px" viewBox="0 0 30 25" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>系统状态图</title>
+    <defs>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-1">
+            <stop stop-color="#7AC2EE" offset="0%"></stop>
+            <stop stop-color="#2592FE" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="0%" y1="-56.531431%" x2="0%" y2="100%" id="linearGradient-2">
+            <stop stop-color="#FFEAB0" offset="0%"></stop>
+            <stop stop-color="#F4AE44" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-3">
+            <stop stop-color="#7AC2EE" offset="0%"></stop>
+            <stop stop-color="#2592FE" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="0%" y1="-56.531431%" x2="0%" y2="100%" id="linearGradient-4">
+            <stop stop-color="#FFEAB0" offset="0%"></stop>
+            <stop stop-color="#F4AE44" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="0%" y1="-56.531431%" x2="0%" y2="100%" id="linearGradient-5">
+            <stop stop-color="#FFEAB0" offset="0%"></stop>
+            <stop stop-color="#F4AE44" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-6">
+            <stop stop-color="#7AC2EE" offset="0%"></stop>
+            <stop stop-color="#2592FE" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="编组-5备份-164" transform="translate(-35.000000, -11.500000)">
+            <g id="编组-4" transform="translate(24.000000, 8.000000)">
+                <g id="系统状态图" transform="translate(11.000000, 4.000000)">
+                    <polygon id="矩形---备份-1" fill="#000000" opacity="0" points="0 0 30 0 30 24 0 24"></polygon>
+                    <g transform="translate(5.500672, 2.500562)" fill-rule="nonzero">
+                        <path d="M15.355679,7.88010383 L15.355679,13.0846406 L3.47996705,13.0846406 L3.47996705,7.88010383 L15.355679,7.88010383 Z M13.93628,9.2995028 L4.89936601,9.2995028 L4.89936601,11.6652417 L13.93628,11.6652417 L13.93628,9.2995028 Z" id="形状结合" fill="url(#linearGradient-1)"></path>
+                        <polygon id="路径" fill="url(#linearGradient-2)" points="11.3421066 4.80488727 12.7615056 4.80488727 12.7615056 6.69734529 11.3421066 6.69734529"></polygon>
+                        <polygon id="路径" fill="url(#linearGradient-3)" points="5.84570592 9.82002301 7.26510488 9.82002301 7.26510488 11.239422 5.84570592 11.239422"></polygon>
+                        <polygon id="路径" fill="url(#linearGradient-3)" points="8.40062405 9.82002301 9.82002301 9.82002301 9.82002301 11.239422 8.40062405 11.239422"></polygon>
+                        <polygon id="路径" fill="url(#linearGradient-4)" points="14.1975381 2.76694085 15.6169371 2.76694085 15.6169371 6.68381665 14.1975381 6.68381665"></polygon>
+                        <polygon id="路径" fill="url(#linearGradient-5)" points="17.032344 1.11444997 18.451743 1.11444997 18.451743 6.68403843 17.032344 6.68403843"></polygon>
+                        <path d="M17.1061971,9.49932756 C17.1061971,13.6938733 13.6936515,17.1061971 9.49932756,17.1061971 C5.30500362,17.1061971 1.89245802,13.6938733 1.89245802,9.49932756 C1.89245802,5.30478184 5.30478184,1.89245802 9.49932756,1.89245802 C10.1440452,1.89245802 10.7841054,1.97318634 11.4019875,2.13220338 L11.8739377,0.299404469 C11.1021395,0.100688614 10.3030622,0 9.49932756,0 C4.26130182,0 0,4.2615236 0,9.49954934 C0,14.7375751 4.2615236,18.9988769 9.49932756,18.9988769 C14.7373533,18.9988769 18.9986551,14.7373533 18.9986551,9.49954934 L17.1061971,9.49954934 L17.1061971,9.49932756 Z" id="路径" fill="url(#linearGradient-6)"></path>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

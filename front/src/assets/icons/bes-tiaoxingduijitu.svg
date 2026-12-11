@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="31px" height="24px" viewBox="0 0 31 24" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>堆积条形图</title>
+    <defs>
+        <linearGradient x1="50%" y1="9.86838568%" x2="50%" y2="84.3145643%" id="linearGradient-1">
+            <stop stop-color="#82A7F8" offset="0%"></stop>
+            <stop stop-color="#4B6EEF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-2">
+            <stop stop-color="#FAD677" offset="0%"></stop>
+            <stop stop-color="#F4AD42" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-3">
+            <stop stop-color="#74CDFF" offset="0%"></stop>
+            <stop stop-color="#409FFF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="9.86838568%" x2="50%" y2="84.3145643%" id="linearGradient-4">
+            <stop stop-color="#82A7F8" offset="0%"></stop>
+            <stop stop-color="#4B6EEF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-5">
+            <stop stop-color="#FAD677" offset="0%"></stop>
+            <stop stop-color="#F4AD42" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-6">
+            <stop stop-color="#74CDFF" offset="0%"></stop>
+            <stop stop-color="#409FFF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="9.86838568%" x2="50%" y2="84.3145643%" id="linearGradient-7">
+            <stop stop-color="#82A7F8" offset="0%"></stop>
+            <stop stop-color="#4B6EEF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-8">
+            <stop stop-color="#FAD677" offset="0%"></stop>
+            <stop stop-color="#F4AD42" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-9">
+            <stop stop-color="#74CDFF" offset="0%"></stop>
+            <stop stop-color="#409FFF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="9.86838568%" x2="50%" y2="84.3145643%" id="linearGradient-10">
+            <stop stop-color="#82A7F8" offset="0%"></stop>
+            <stop stop-color="#4B6EEF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-11">
+            <stop stop-color="#FAD677" offset="0%"></stop>
+            <stop stop-color="#F4AD42" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-12">
+            <stop stop-color="#74CDFF" offset="0%"></stop>
+            <stop stop-color="#409FFF" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="编组-81" transform="translate(-34.500000, -12.000000)">
+            <g id="堆积条形图" transform="translate(35.000000, 12.000000)">
+                <rect id="Rectangle-48" transform="translate(15.000000, 12.000000) rotate(-270.000000) translate(-15.000000, -12.000000) " x="3" y="-3" width="24" height="30"></rect>
+                <g id="编组-74" transform="translate(3.000000, 1.200000)">
+                    <rect id="Rectangle-15-Copy-20" fill="url(#linearGradient-1)" transform="translate(5.500000, 1.800000) rotate(-270.000000) translate(-5.500000, -1.800000) " x="3.7" y="-3.7" width="3.6" height="11"></rect>
+                    <rect id="Rectangle-15-Copy-20备份" fill="url(#linearGradient-2)" transform="translate(14.000000, 1.800000) rotate(-270.000000) translate(-14.000000, -1.800000) " x="12.2" y="-1.2" width="3.6" height="6"></rect>
+                    <rect id="Rectangle-15-Copy-20备份-2" fill="url(#linearGradient-3)" transform="translate(20.500000, 1.800000) rotate(-270.000000) translate(-20.500000, -1.800000) " x="18.7" y="-1.7" width="3.6" height="7"></rect>
+                    <rect id="Rectangle-15-Copy-21" fill="url(#linearGradient-4)" transform="translate(2.500000, 13.800000) rotate(-270.000000) translate(-2.500000, -13.800000) " x="0.7" y="11.3" width="3.6" height="5"></rect>
+                    <rect id="Rectangle-15-Copy-21备份" fill="url(#linearGradient-5)" transform="translate(7.500000, 13.800000) rotate(-270.000000) translate(-7.500000, -13.800000) " x="5.7" y="11.3" width="3.6" height="5"></rect>
+                    <rect id="Rectangle-15-Copy-21备份-2" fill="url(#linearGradient-6)" transform="translate(12.000000, 13.800000) rotate(-270.000000) translate(-12.000000, -13.800000) " x="10.2" y="11.8" width="3.6" height="4"></rect>
+                    <rect id="Rectangle-15-Copy-19" fill="url(#linearGradient-7)" transform="translate(3.500000, 7.800000) rotate(-270.000000) translate(-3.500000, -7.800000) " x="1.7" y="4.3" width="3.6" height="7"></rect>
+                    <rect id="Rectangle-15-Copy-19备份" fill="url(#linearGradient-8)" transform="translate(10.500000, 7.800000) rotate(-270.000000) translate(-10.500000, -7.800000) " x="8.7" y="4.3" width="3.6" height="7"></rect>
+                    <rect id="Rectangle-15-Copy-19备份-2" fill="url(#linearGradient-9)" transform="translate(17.000000, 7.800000) rotate(-270.000000) translate(-17.000000, -7.800000) " x="15.2" y="4.8" width="3.6" height="6"></rect>
+                    <rect id="Rectangle-15-Copy-22" fill="url(#linearGradient-10)" transform="translate(2.000000, 19.800000) rotate(-270.000000) translate(-2.000000, -19.800000) " x="0.2" y="17.8" width="3.6" height="4"></rect>
+                    <rect id="Rectangle-15-Copy-22备份" fill="url(#linearGradient-11)" transform="translate(5.500000, 19.800000) rotate(-270.000000) translate(-5.500000, -19.800000) " x="3.7" y="18.3" width="3.6" height="3"></rect>
+                    <rect id="Rectangle-15-Copy-22备份-2" fill="url(#linearGradient-12)" transform="translate(8.500000, 19.800000) rotate(-270.000000) translate(-8.500000, -19.800000) " x="6.7" y="18.3" width="3.6" height="3"></rect>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

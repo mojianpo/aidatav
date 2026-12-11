@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="31px" height="25px" viewBox="0 0 31 25" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>DGP血缘关系拓扑图</title>
+    <defs>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-1">
+            <stop stop-color="#82A7F8" offset="0%"></stop>
+            <stop stop-color="#4B6EEF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-2">
+            <stop stop-color="#74CDFF" offset="0%"></stop>
+            <stop stop-color="#409FFF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-3">
+            <stop stop-color="#FAD677" offset="0%"></stop>
+            <stop stop-color="#F4AD42" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="DGP血缘关系拓扑图" transform="translate(0.500000, 0.500000)">
+            <rect id="Rectangle-59" x="0" y="0" width="30" height="24"></rect>
+            <g id="编组-20" transform="translate(3.000000, 1.359674)">
+                <path d="M13.9669646,7.393347 L10.8509893,7.393347 C10.2088145,7.393347 9.88772707,7.72342522 9.88772707,8.38358168 C9.88772707,8.79290523 9.89854151,14.0354724 9.92017039,24.9469798 C9.92082952,25.2795001 10.1503138,26.0212037 10.9194626,26.0212037 C11.4322285,26.0212037 12.4480625,26.0212037 13.9669646,26.0212037" id="路径-23" stroke="#4B6EEF" transform="translate(11.927346, 16.707275) rotate(90.000000) translate(-11.927346, -16.707275) "></path>
+                <line x1="11.5881454" y1="15.8895888" x2="13.6277642" y2="15.8895888" id="直线" stroke="#4B6EEF" stroke-linecap="square" transform="translate(12.534591, 15.614102) rotate(90.000000) translate(-12.534591, -15.614102) "></line>
+                <line x1="11.3488849" y1="4.05306799" x2="14.1277642" y2="4.05306799" id="直线备份-3" stroke="#4B6EEF" stroke-linecap="square" transform="translate(12.534591, 3.777581) rotate(90.000000) translate(-12.534591, -3.777581) "></line>
+                <line x1="5.30219989" y1="12.2456268" x2="9.21871233" y2="12.2456268" id="直线备份" stroke="#4B6EEF" stroke-linecap="square" transform="translate(7.478263, 11.970140) rotate(90.000000) translate(-7.478263, -11.970140) "></line>
+                <line x1="15.1222981" y1="12.2456268" x2="19.0388105" y2="12.2456268" id="直线备份-2" stroke="#4B6EEF" stroke-linecap="square" transform="translate(17.298361, 11.970140) rotate(90.000000) translate(-17.298361, -11.970140) "></line>
+                <polygon id="Rectangle-15备份-4" fill="url(#linearGradient-1)" transform="translate(21.038532, 19.241033) scale(1, -1) translate(-21.038532, -19.241033) " points="18.0770639 17.2014144 24 17.2014144 24 21.2806519 18.0770639 21.2806519"></polygon>
+                <polygon id="Rectangle-15备份-7" fill="url(#linearGradient-2)" transform="translate(12.000000, 19.241033) scale(1, -1) translate(-12.000000, -19.241033) " points="9.03853194 17.2014144 14.9614681 17.2014144 14.9614681 21.2806519 9.03853194 21.2806519"></polygon>
+                <polygon id="Rectangle-15备份-10" fill="url(#linearGradient-2)" transform="translate(12.259104, 2.039619) scale(1, -1) translate(-12.259104, -2.039619) " points="9.29763572 3.86120432e-16 15.2205718 3.86120432e-16 15.2205718 4.0792375 9.29763572 4.0792375"></polygon>
+                <polygon id="Rectangle-15备份-8" fill="url(#linearGradient-1)" transform="translate(2.961468, 19.241033) scale(1, -1) translate(-2.961468, -19.241033) " points="1.81376298e-15 17.2014144 5.92293611 17.2014144 5.92293611 21.2806519 1.81376298e-15 21.2806519"></polygon>
+                <path d="M7.47826257,8.34011103 L7.47826257,6.68925551 C7.47826257,6.13697076 7.92597782,5.68925551 8.47826257,5.68925551 L16.2983608,5.68925551 C16.8506455,5.68925551 17.2983608,6.13697076 17.2983608,6.68925551 L17.2983608,8.68925551 L17.2983608,8.68925551" id="路径-28" stroke="#4B6EEF"></path>
+                <rect id="Rectangle-15-Copy-19备份" fill="url(#linearGradient-3)" transform="translate(7.202776, 9.997735) rotate(90.000000) translate(-7.202776, -9.997735) " x="5.16315689" y="6.95321142" width="4.0792375" height="6.0890478"></rect>
+                <rect id="Rectangle-15-Copy-19备份-2" fill="url(#linearGradient-3)" transform="translate(17.298361, 9.997735) rotate(90.000000) translate(-17.298361, -9.997735) " x="15.258742" y="6.95321142" width="4.0792375" height="6.0890478"></rect>
+            </g>
+        </g>
+    </g>
+</svg>

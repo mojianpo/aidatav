@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="31px" height="24px" viewBox="0 0 31 24" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>柱状图</title>
+    <defs>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-1">
+            <stop stop-color="#74CDFF" offset="0%"></stop>
+            <stop stop-color="#409FFF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-2">
+            <stop stop-color="#82A7F8" offset="0%"></stop>
+            <stop stop-color="#4B6EEF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-3">
+            <stop stop-color="#FAD677" offset="0%"></stop>
+            <stop stop-color="#F4AD42" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-4">
+            <stop stop-color="#74CDFF" offset="0%"></stop>
+            <stop stop-color="#409FFF" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="编组-29" transform="translate(-34.500000, -12.000000)">
+            <g id="柱状图" transform="translate(35.000000, 12.000000)">
+                <rect id="Rectangle-51" x="0" y="0" width="30" height="24"></rect>
+                <g id="编组-10" transform="translate(3.000000, 0.000000)">
+                    <rect id="Rectangle-15" fill="url(#linearGradient-1)" x="6.46153846" y="0" width="3.69230769" height="24"></rect>
+                    <rect id="Rectangle-15-Copy" fill="url(#linearGradient-2)" x="7.90478794e-14" y="10.1538462" width="3.69230769" height="13.8461538"></rect>
+                    <rect id="Rectangle-15-Copy-2" fill="url(#linearGradient-3)" x="12.9230769" y="5.53846154" width="3.69230769" height="18.4615385"></rect>
+                    <rect id="Rectangle-15-Copy-3" fill="url(#linearGradient-4)" x="19.3846154" y="13.8461538" width="3.69230769" height="10.1538462"></rect>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

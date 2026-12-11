@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="31px" height="24px" viewBox="0 0 31 24" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>流程图设计器</title>
+    <defs>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-1">
+            <stop stop-color="#74CDFF" offset="0%"></stop>
+            <stop stop-color="#409FFF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="-6.48338949%" y1="4.23037957e-12%" x2="86.7158608%" y2="92.2738385%" id="linearGradient-2">
+            <stop stop-color="#FAD675" offset="0%"></stop>
+            <stop stop-color="#F4AE44" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="流程图设计器" transform="translate(0.500000, 0.000000)">
+            <rect id="Rectangle-59" x="0" y="0" width="30" height="24"></rect>
+            <g id="编组-21" transform="translate(4.206936, 1.679467)">
+                <polygon id="Rectangle-15备份-9" fill="url(#linearGradient-1)" transform="translate(17.107902, 18.401966) scale(1, -1) rotate(90.000000) translate(-17.107902, -18.401966) " points="14.8688018 13.9237399 19.3470032 13.9237399 19.3470032 22.8801925 14.8688018 22.8801925"></polygon>
+                <path d="M3.68140023,5.54062467 C3.67049815,8.3894713 3.67049815,12.563878 3.68140023,18.0638448 C3.68189858,18.3152561 3.85540656,18.8760418 4.43694305,18.8760418 C4.82463404,18.8760418 7.5555451,18.8760418 12.6296762,18.8760418" id="路径-23" stroke="#4B6EEF"></path>
+                <line x1="4.09421508" y1="11.5322923" x2="12.6296762" y2="11.5322923" id="直线" stroke="#4B6EEF" stroke-linecap="square"></line>
+                <polygon id="Rectangle-15备份-7" fill="url(#linearGradient-1)" transform="translate(17.107902, 11.532292) scale(1, -1) rotate(90.000000) translate(-17.107902, -11.532292) " points="14.8688018 7.05406607 19.3470032 7.05406607 19.3470032 16.0105186 14.8688018 16.0105186"></polygon>
+                <polygon id="矩形" fill="url(#linearGradient-2)" transform="translate(3.673224, 11.532292) rotate(45.000000) translate(-3.673224, -11.532292) " points="1.0758623 8.93493098 6.27058503 8.93493098 6.27058503 14.1296537 1.0758623 14.1296537"></polygon>
+                <circle id="椭圆形" fill="url(#linearGradient-2)" cx="3.67322367" cy="3.15477731" r="3.15477731"></circle>
+            </g>
+        </g>
+    </g>
+</svg>

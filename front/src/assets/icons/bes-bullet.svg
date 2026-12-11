@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="31px" height="24px" viewBox="0 0 31 24" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>子弹图</title>
+    <defs>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-1">
+            <stop stop-color="#6FC9FF" offset="0%"></stop>
+            <stop stop-color="#47A5FF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-2">
+            <stop stop-color="#678BF4" offset="0%"></stop>
+            <stop stop-color="#5679F1" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-3">
+            <stop stop-color="#FAD676" offset="0%"></stop>
+            <stop stop-color="#F4AD42" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-4">
+            <stop stop-color="#6FC9FF" offset="0%"></stop>
+            <stop stop-color="#47A5FF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-5">
+            <stop stop-color="#678BF4" offset="0%"></stop>
+            <stop stop-color="#5679F1" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="编组-72" transform="translate(-34.500000, -12.000000)">
+            <g id="子弹图" transform="translate(35.000000, 12.000000)">
+                <rect id="Rectangle-51" x="0" y="0" width="30" height="24"></rect>
+                <g id="编组-3" transform="translate(1.221760, 2.846639)">
+                    <g id="编组-2" transform="translate(0.000000, 0.000000)">
+                        <rect id="矩形备份-15" fill="url(#linearGradient-1)" transform="translate(9.972660, 2.000000) rotate(90.000000) translate(-9.972660, -2.000000) " x="7.97266038" y="-7.97266038" width="4" height="19.9453208"></rect>
+                        <rect id="矩形备份-9" fill="url(#linearGradient-2)" transform="translate(22.807909, 2.000000) rotate(90.000000) translate(-22.807909, -2.000000) " x="20.8079089" y="-0.862588153" width="4" height="5.72517631"></rect>
+                        <rect id="矩形备份-3" fill="url(#linearGradient-3)" x="23.2451481" y="0.5" width="1.1660689" height="3"></rect>
+                    </g>
+                    <g id="编组-2备份" transform="translate(0.000000, 7.306721)">
+                        <rect id="矩形备份-15" fill="url(#linearGradient-4)" transform="translate(6.054224, 2.000000) rotate(90.000000) translate(-6.054224, -2.000000) " x="4.05422419" y="-4.05422419" width="4" height="12.1084484"></rect>
+                        <rect id="矩形备份-9" fill="url(#linearGradient-5)" transform="translate(18.889473, 2.000000) rotate(90.000000) translate(-18.889473, -2.000000) " x="16.8894727" y="-4.78102434" width="4" height="13.5620487"></rect>
+                        <rect id="矩形备份-3" fill="url(#linearGradient-3)" x="14.1639174" y="0.5" width="1.1660689" height="3"></rect>
+                    </g>
+                    <g id="编组-2备份-2" transform="translate(0.000000, 14.306721)">
+                        <rect id="矩形备份-15" fill="url(#linearGradient-1)" transform="translate(9.972660, 2.000000) rotate(90.000000) translate(-9.972660, -2.000000) " x="7.97266038" y="-7.97266038" width="4" height="19.9453208"></rect>
+                        <rect id="矩形备份-9" fill="url(#linearGradient-2)" transform="translate(22.807909, 2.000000) rotate(90.000000) translate(-22.807909, -2.000000) " x="20.8079089" y="-0.862588153" width="4" height="5.72517631"></rect>
+                        <rect id="矩形备份-3" fill="url(#linearGradient-3)" x="26.7919853" y="0.5" width="1.1660689" height="3"></rect>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="298px" height="150px" viewBox="0 0 298 150" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>中心</title>
+    <g id="驾驶舱" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="资产总览" transform="translate(-815.000000, -457.000000)" fill="#0C60E7">
+            <g id="编组-41" transform="translate(524.000000, 180.000000)">
+                <g id="中心" transform="translate(291.212497, 277.000000)">
+                    <polygon id="矩形" points="2.04636308e-12 64 297 66.3690969 297 76.5526419 147.492869 150 2.17001417e-12 75.3637243"></polygon>
+                    <polygon id="矩形备份-19" points="148.498716 0 297 66.3690969 148.485344 139 2.11020426e-12 64"></polygon>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

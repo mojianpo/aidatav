@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="31px" height="25px" viewBox="0 0 31 25" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>图片轮播图</title>
+    <defs>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-1">
+            <stop stop-color="#74CDFF" offset="0%"></stop>
+            <stop stop-color="#409FFF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="10%" x2="50%" y2="84%" id="linearGradient-2">
+            <stop stop-color="#82A6F8" offset="0%"></stop>
+            <stop stop-color="#4B6EEF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="10.118785%" y1="50%" x2="84.8382141%" y2="50%" id="linearGradient-3">
+            <stop stop-color="#74CDFF" offset="0%"></stop>
+            <stop stop-color="#409FFF" stop-opacity="0" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="115.812239%" y1="78.0927083%" x2="14.7360845%" y2="78.0927083%" id="linearGradient-4">
+            <stop stop-color="#82A6F8" stop-opacity="0" offset="0%"></stop>
+            <stop stop-color="#4B6EEF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-5">
+            <stop stop-color="#FAD676" offset="0%"></stop>
+            <stop stop-color="#F4AD42" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="10%" x2="50%" y2="84%" id="linearGradient-6">
+            <stop stop-color="#82A6F8" offset="0%"></stop>
+            <stop stop-color="#4B6EEF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="10%" x2="50%" y2="84%" id="linearGradient-7">
+            <stop stop-color="#82A6F8" offset="0%"></stop>
+            <stop stop-color="#4B6EEF" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="图片轮播图" transform="translate(0.062962, 0.300000)">
+            <rect id="Rectangle-37" x="0" y="0" width="30" height="24"></rect>
+            <g id="编组-62" transform="translate(0.984285, 4.000000)">
+                <path d="M21.5541768,0 L21.5541768,11.8461538 L6.4772537,11.8461538 L6.4772537,0 L21.5541768,0 Z M20.4772537,1.07692308 L7.55417678,1.07692308 L7.55417678,10.7692308 L20.4772537,10.7692308 L20.4772537,1.07692308 Z" id="形状结合" fill="url(#linearGradient-1)"></path>
+                <polygon id="路径" fill="url(#linearGradient-2)" points="7.55417678 9.69230769 10.784946 4.30769231 15.0926383 7.53846154 17.2464845 5.38461538 20.4772537 9.69230769"></polygon>
+                <g id="编组-7" transform="translate(0.000000, 1.076923)">
+                    <g transform="translate(22.631100, 0.000000)" id="路径">
+                        <polygon fill="url(#linearGradient-3)" points="5.38275231 0 0 0 0 9.69230769 5.38275231 9.69230769 5.38275231 8.81119077 0.897125385 8.81119077 0.897125385 0.881119077 5.38275231 0.881119077"></polygon>
+                        <polygon fill="url(#linearGradient-4)" points="0.897125612 7.93007091 3.58850715 3.52447552 5.38466407 4.84756168 5.38275792 7.93007091"></polygon>
+                    </g>
+                    <g id="编组-7备份" transform="translate(2.692332, 4.846154) scale(-1, 1) translate(-2.692332, -4.846154) ">
+                        <polygon id="路径" fill="url(#linearGradient-3)" points="5.38275231 0 0 0 0 9.69230769 5.38275231 9.69230769 5.38275231 8.81119077 0.897125385 8.81119077 0.897125385 0.881119077 5.38275231 0.881119077"></polygon>
+                        <polygon id="路径" fill="url(#linearGradient-4)" points="0.897125612 7.93007091 3.58850715 3.52447552 5.38466407 4.84756168 5.38275792 7.93007091"></polygon>
+                    </g>
+                </g>
+                <path d="M15.0926383,4.30769231 C15.6874014,4.30769231 16.1695614,3.82553231 16.1695614,3.23076923 C16.1695614,2.63600077 15.6874014,2.15384615 15.0926383,2.15384615 C14.4978699,2.15384615 14.0157152,2.63600077 14.0157152,3.23076923 C14.0157152,3.82553231 14.4978699,4.30769231 15.0926383,4.30769231 Z" id="路径" fill="url(#linearGradient-5)"></path>
+                <path d="M8.63109985,15.5384615 C8.63109985,15.2410778 8.8721777,15 9.16956139,15 L10.2464845,15 C10.543866,15 10.784946,15.2410778 10.784946,15.5384615 L10.784946,15.5384615 C10.784946,15.8358452 10.543866,16.0769231 10.2464845,16.0769231 L9.16956139,16.0769231 C8.8721777,16.0769231 8.63109985,15.8358452 8.63109985,15.5384615 L8.63109985,15.5384615 Z" id="路径" fill="url(#linearGradient-6)"></path>
+                <path d="M12.4003306,15.5384615 C12.4003306,15.2410778 12.6414085,15 12.9387922,15 L15.0926383,15 C15.3900199,15 15.6310999,15.2410778 15.6310999,15.5384615 L15.6310999,15.5384615 C15.6310999,15.8358452 15.3900199,16.0769231 15.0926383,16.0769231 L12.9387922,16.0769231 C12.6414085,16.0769231 12.4003306,15.8358452 12.4003306,15.5384615 L12.4003306,15.5384615 Z" id="路径" fill="url(#linearGradient-7)"></path>
+                <path d="M17.2464845,15.5384615 C17.2464845,15.2410778 17.4875623,15 17.784946,15 L18.8618691,15 C19.1592506,15 19.4003306,15.2410778 19.4003306,15.5384615 L19.4003306,15.5384615 C19.4003306,15.8358452 19.1592506,16.0769231 18.8618691,16.0769231 L17.784946,16.0769231 C17.4875623,16.0769231 17.2464845,15.8358452 17.2464845,15.5384615 L17.2464845,15.5384615 Z" id="路径" fill="url(#linearGradient-6)"></path>
+            </g>
+        </g>
+    </g>
+</svg>

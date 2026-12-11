@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="390px" height="21px" viewBox="0 0 390 21" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 63 (92445) - https://sketch.com -->
+    <title>装饰</title>
+    <desc>Created with Sketch.</desc>
+    <defs>
+        <linearGradient x1="100.003579%" y1="50%" x2="-0.354343391%" y2="50%" id="linearGradient-1">
+            <stop stop-color="#29ABE2" offset="0%"></stop>
+            <stop stop-color="#28A9E1" stop-opacity="0.98" offset="16%"></stop>
+            <stop stop-color="#24A5DE" stop-opacity="0.93" offset="32%"></stop>
+            <stop stop-color="#1F9DD9" stop-opacity="0.85" offset="49%"></stop>
+            <stop stop-color="#1791D1" stop-opacity="0.74" offset="66%"></stop>
+            <stop stop-color="#0D83C8" stop-opacity="0.59" offset="83%"></stop>
+            <stop stop-color="#0072BC" stop-opacity="0.41" offset="99%"></stop>
+            <stop stop-color="#0071BC" stop-opacity="0.4" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="100.008214%" y1="50%" x2="-0.821355236%" y2="50%" id="linearGradient-2">
+            <stop stop-color="#29ABE2" offset="0%"></stop>
+            <stop stop-color="#28A9E1" stop-opacity="0.98" offset="16%"></stop>
+            <stop stop-color="#24A5DE" stop-opacity="0.93" offset="32%"></stop>
+            <stop stop-color="#1F9DD9" stop-opacity="0.85" offset="49%"></stop>
+            <stop stop-color="#1791D1" stop-opacity="0.74" offset="66%"></stop>
+            <stop stop-color="#0D83C8" stop-opacity="0.59" offset="83%"></stop>
+            <stop stop-color="#0072BC" stop-opacity="0.41" offset="99%"></stop>
+            <stop stop-color="#0071BC" stop-opacity="0.4" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="100.008213%" y1="50%" x2="-0.813074901%" y2="50%" id="linearGradient-3">
+            <stop stop-color="#29ABE2" offset="0%"></stop>
+            <stop stop-color="#28A9E1" stop-opacity="0.98" offset="16%"></stop>
+            <stop stop-color="#24A5DE" stop-opacity="0.93" offset="32%"></stop>
+            <stop stop-color="#1F9DD9" stop-opacity="0.85" offset="49%"></stop>
+            <stop stop-color="#1791D1" stop-opacity="0.74" offset="66%"></stop>
+            <stop stop-color="#0D83C8" stop-opacity="0.59" offset="83%"></stop>
+            <stop stop-color="#0072BC" stop-opacity="0.41" offset="99%"></stop>
+            <stop stop-color="#0071BC" stop-opacity="0.4" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="-0.00821355236%" y1="50%" x2="100.813142%" y2="50%" id="linearGradient-4">
+            <stop stop-color="#29ABE2" offset="0%"></stop>
+            <stop stop-color="#28A9E1" stop-opacity="0.98" offset="16%"></stop>
+            <stop stop-color="#24A5DE" stop-opacity="0.93" offset="32%"></stop>
+            <stop stop-color="#1F9DD9" stop-opacity="0.85" offset="49%"></stop>
+            <stop stop-color="#1791D1" stop-opacity="0.74" offset="66%"></stop>
+            <stop stop-color="#0D83C8" stop-opacity="0.59" offset="83%"></stop>
+            <stop stop-color="#0072BC" stop-opacity="0.41" offset="99%"></stop>
+            <stop stop-color="#0071BC" stop-opacity="0.4" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="-0.00821287779%" y1="50%" x2="100.813075%" y2="50%" id="linearGradient-5">
+            <stop stop-color="#29ABE2" offset="0%"></stop>
+            <stop stop-color="#28A9E1" stop-opacity="0.98" offset="16%"></stop>
+            <stop stop-color="#24A5DE" stop-opacity="0.93" offset="32%"></stop>
+            <stop stop-color="#1F9DD9" stop-opacity="0.85" offset="49%"></stop>
+            <stop stop-color="#1791D1" stop-opacity="0.74" offset="66%"></stop>
+            <stop stop-color="#0D83C8" stop-opacity="0.59" offset="83%"></stop>
+            <stop stop-color="#0072BC" stop-opacity="0.41" offset="99%"></stop>
+            <stop stop-color="#0071BC" stop-opacity="0.4" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="-0.00400256164%" y1="50%" x2="100.400256%" y2="50%" id="linearGradient-6">
+            <stop stop-color="#29ABE2" offset="0%"></stop>
+            <stop stop-color="#28A9E1" stop-opacity="0.98" offset="16%"></stop>
+            <stop stop-color="#24A5DE" stop-opacity="0.93" offset="32%"></stop>
+            <stop stop-color="#1F9DD9" stop-opacity="0.85" offset="49%"></stop>
+            <stop stop-color="#1791D1" stop-opacity="0.74" offset="66%"></stop>
+            <stop stop-color="#0D83C8" stop-opacity="0.59" offset="83%"></stop>
+            <stop stop-color="#0072BC" stop-opacity="0.41" offset="99%"></stop>
+            <stop stop-color="#0071BC" stop-opacity="0.4" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="切图" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g transform="translate(-139.000000, -180.000000)" fill-rule="nonzero" id="装饰">
+            <g transform="translate(139.000000, 180.400000)">
+                <path d="M387.69,11.07 L109.3,10.07 L387.69,9.07 C388.242285,9.07 388.69,9.51771525 388.69,10.07 C388.69,10.6222847 388.242285,11.07 387.69,11.07 Z" id="路径" fill="url(#linearGradient-1)"></path>
+                <ellipse id="椭圆形" fill="#29ABE2" cx="386.61" cy="10.07" rx="2.9" ry="2.88"></ellipse>
+                <path d="M364.69,2.44 L243.94,1.44 L364.69,0.44 C365.242285,0.44 365.69,0.88771525 365.69,1.44 C365.69,1.99228475 365.242285,2.44 364.69,2.44 Z" id="路径" fill="url(#linearGradient-2)"></path>
+                <ellipse id="椭圆形" fill="#29ABE2" cx="364.15" cy="1.44" rx="1.45" ry="1.44"></ellipse>
+                <path d="M332.82,19.69 L212.06,18.69 L332.82,17.69 C333.372285,17.69 333.82,18.1377153 333.82,18.69 C333.82,19.2422847 333.372285,19.69 332.82,19.69 Z" id="路径" fill="url(#linearGradient-3)"></path>
+                <ellipse id="椭圆形" fill="#29ABE2" cx="332.27" cy="18.69" rx="1.45" ry="1.44"></ellipse>
+                <path d="M32.79,0.44 L153.54,1.44 L32.79,2.44 C32.2377153,2.44 31.79,1.99228475 31.79,1.44 C31.79,0.88771525 32.2377153,0.44 32.79,0.44 Z" id="路径" fill="url(#linearGradient-4)"></path>
+                <ellipse id="椭圆形" fill="#29ABE2" cx="33.33" cy="1.44" rx="1.45" ry="1.44"></ellipse>
+                <path d="M64.66,17.69 L185.42,18.69 L64.66,19.69 C64.1077153,19.69 63.66,19.2422847 63.66,18.69 C63.66,18.1377153 64.1077153,17.69 64.66,17.69 Z" id="路径" fill="url(#linearGradient-5)"></path>
+                <ellipse id="椭圆形" fill="#29ABE2" cx="65.2" cy="18.69" rx="1.45" ry="1.44"></ellipse>
+                <path d="M1.46,9.07 L250.3,10.07 L1.46,11.07 C0.90771525,11.07 0.46,10.6222847 0.46,10.07 C0.46,9.51771525 0.90771525,9.07 1.46,9.07 Z" id="路径" fill="url(#linearGradient-6)"></path>
+                <ellipse id="椭圆形" fill="#29ABE2" cx="2.9" cy="10.07" rx="2.9" ry="2.88"></ellipse>
+            </g>
+        </g>
+    </g>
+</svg>

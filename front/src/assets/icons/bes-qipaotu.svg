@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="31px" height="24px" viewBox="0 0 31 24" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>气泡图</title>
+    <defs>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-1">
+            <stop stop-color="#74CDFF" offset="0%"></stop>
+            <stop stop-color="#409FFF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-2">
+            <stop stop-color="#FAD677" offset="0%"></stop>
+            <stop stop-color="#F4AD42" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="9.86838568%" x2="50%" y2="66.1049737%" id="linearGradient-3">
+            <stop stop-color="#82A7F8" offset="0%"></stop>
+            <stop stop-color="#4B6EEF" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="编组-73" transform="translate(-34.500000, -12.000000)">
+            <g id="气泡图" transform="translate(35.000000, 12.000000)">
+                <rect id="Rectangle-46" x="0" y="0" width="30" height="24"></rect>
+                <rect id="Rectangle-17-Copy" fill="#C9D0DA" x="3" y="1.8" width="1" height="20.4"></rect>
+                <rect id="Rectangle-18-Copy" fill="#C9D0DA" x="3" y="21.6" width="24" height="1"></rect>
+                <circle id="椭圆形" fill="url(#linearGradient-1)" cx="14.7777778" cy="15.4444444" r="4.44444444"></circle>
+                <circle id="椭圆形备份-9" fill="url(#linearGradient-2)" cx="9.55555556" cy="7.44444444" r="3.55555556"></circle>
+                <circle id="椭圆形备份-11" fill="url(#linearGradient-3)" cx="23.3333333" cy="12.4444444" r="2.66666667"></circle>
+            </g>
+        </g>
+    </g>
+</svg>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="31px" height="24px" viewBox="0 0 31 24" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>磐基表格图</title>
+    <defs>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-1">
+            <stop stop-color="#7AC2EE" offset="0%"></stop>
+            <stop stop-color="#2592FE" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-2">
+            <stop stop-color="#7AC2EE" offset="0%"></stop>
+            <stop stop-color="#2592FE" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-3">
+            <stop stop-color="#7AC2EE" offset="0%"></stop>
+            <stop stop-color="#2592FE" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="编组-114" transform="translate(-34.500000, -12.000000)">
+            <g id="磐基表格图" transform="translate(35.000000, 12.000000)">
+                <rect id="Rectangle-59" x="0" y="0" width="30" height="24"></rect>
+                <g id="编组-80" transform="translate(4.968481, 2.255096)">
+                    <path d="M18.629964,0 C19.0100389,0 19.3745466,0.171115317 19.6433002,0.475702651 C19.9120537,0.780289985 20.0630381,1.19339914 20.0630381,1.62415071 L20.0630381,17.8656578 C20.0630381,18.2964093 19.9120537,18.7095181 19.6433002,19.0141054 C19.3745466,19.3186928 19.0100389,19.4898085 18.629964,19.4898085 L1.43307415,19.4898085 C1.05299924,19.4898085 0.688491163,19.3186928 0.419737633,19.0141054 C0.150984103,18.7095181 0,18.2964093 0,17.8656578 L0,1.62415071 C0,1.19339914 0.150984103,0.780289985 0.419737633,0.475702651 C0.688491163,0.171115317 1.05299924,0 1.43307415,0 Z M18.629964,1.62415071 L1.43307415,1.62415071 L1.43307415,17.8656578 L18.629964,17.8656578 L18.629964,1.62415071 Z" id="形状结合备份-3" fill="url(#linearGradient-1)" fill-rule="nonzero"></path>
+                    <rect id="矩形" fill="url(#linearGradient-2)" x="1.43170897" y="5.56409721" width="17.2078367" height="1.33451463"></rect>
+                    <rect id="矩形备份-84" fill="url(#linearGradient-2)" x="1.43170897" y="11.6565129" width="17.2078367" height="1.33451463"></rect>
+                    <polygon id="矩形备份-84" fill="url(#linearGradient-3)" transform="translate(10.035627, 12.408982) rotate(90.000000) translate(-10.035627, -12.408982) " points="4.52525688 11.7417249 15.5459977 11.7417249 15.5459977 13.0762396 4.52525688 13.0762396"></polygon>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

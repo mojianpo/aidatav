@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="31px" height="25px" viewBox="0 0 31 25" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>布局3图</title>
+    <defs>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-1">
+            <stop stop-color="#7AC2EE" offset="0%"></stop>
+            <stop stop-color="#2592FE" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-2">
+            <stop stop-color="#82A7F8" offset="0%"></stop>
+            <stop stop-color="#4B6EEF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-3">
+            <stop stop-color="#7AC2EE" offset="0%"></stop>
+            <stop stop-color="#2592FE" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-4">
+            <stop stop-color="#FAD675" offset="0%"></stop>
+            <stop stop-color="#F4AE44" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="布局3图" transform="translate(0.562962, 0.500000)">
+            <polygon id="矩形---备份-1" fill="#000000" opacity="0" points="0 0 30 0 30 24 0 24"></polygon>
+            <g id="编组-46" transform="translate(5.083333, 3.500000)">
+                <path d="M18.4166667,0 C18.79239,0 19.1527245,0.149255463 19.418401,0.414931993 C19.6840775,0.680608522 19.8333333,1.04094329 19.8333333,1.41666667 L19.8333333,15.5833333 C19.8333333,15.9590567 19.6840775,16.3193911 19.418401,16.5850677 C19.1527245,16.8507442 18.79239,17 18.4166667,17 L1.41666667,17 C1.04094329,17 0.680608522,16.8507442 0.414931993,16.5850677 C0.149255463,16.3193911 0,15.9590567 0,15.5833333 L0,1.41666667 C0,1.04094329 0.149255463,0.680608522 0.414931993,0.414931993 C0.680608522,0.149255463 1.04094329,0 1.41666667,0 Z M18.4166667,1.41251205 L1.41666667,1.41251205 L1.41666667,15.7089712 L18.4166667,15.7089712 L18.4166667,1.41251205 Z" id="形状结合" fill="url(#linearGradient-1)" fill-rule="nonzero"></path>
+                <rect id="矩形备份-82" fill="url(#linearGradient-2)" x="1.84163082" y="1.7937578" width="16.206599" height="5.86474111"></rect>
+                <rect id="矩形备份-87" fill="url(#linearGradient-3)" x="1.84163082" y="8.04827415" width="7.85728745" height="7.24258551"></rect>
+                <rect id="矩形备份-88" fill="url(#linearGradient-4)" x="10.1909424" y="8.04827415" width="7.85728745" height="7.24258551"></rect>
+            </g>
+        </g>
+    </g>
+</svg>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="30px" height="25px" viewBox="0 0 30 25" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>词云状态图</title>
+    <defs>
+        <linearGradient x1="100%" y1="62.5%" x2="0%" y2="39.9670964%" id="linearGradient-1">
+            <stop stop-color="#82A7F8" offset="0%"></stop>
+            <stop stop-color="#4B6EEF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-2">
+            <stop stop-color="#FAD677" offset="0%"></stop>
+            <stop stop-color="#F4AD42" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-3">
+            <stop stop-color="#74CDFF" offset="0%"></stop>
+            <stop stop-color="#409FFF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-4">
+            <stop stop-color="#74CDFF" offset="0%"></stop>
+            <stop stop-color="#409FFF" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="编组-5备份-159" transform="translate(-35.000000, -11.800000)">
+            <g id="编组-4" transform="translate(24.000000, 8.000000)">
+                <g id="词云状态图" transform="translate(11.000000, 4.200000)">
+                    <rect id="Rectangle-60" x="0" y="0" width="30" height="24"></rect>
+                    <polygon id="矩形" fill="url(#linearGradient-1)" opacity="0.741683233" points="3 6 5.00853729 6 5.01380157 6.30135117 6.98834229 6.30135117 6.98834229 6 23.0373421 6 23.0373421 6.30135117 25.012249 6.30135117 25.012249 6 27 6 27 18 25.012249 18 25.012249 17.6789671 23.0373421 17.6789671 23.0373421 18 7.00648499 18 6.98834229 17.6789671 5.00853729 17.6789671 5.01380157 18 3 18"></polygon>
+                    <path d="M9.404,12.694 L9.536,12.208 C9.668,11.746 9.8,11.242 9.914,10.756 L9.938,10.756 C10.07,11.236 10.19,11.746 10.328,12.208 L10.46,12.694 L9.404,12.694 Z M10.964,14.524 L11.894,14.524 L10.466,10.084 L9.422,10.084 L8,14.524 L8.9,14.524 L9.212,13.384 L10.652,13.384 L10.964,14.524 Z M13.416,14.524 L15,14.524 C15.978,14.524 16.722,14.11 16.722,13.216 C16.722,12.616 16.368,12.28 15.888,12.166 L15.888,12.136 C16.266,12.004 16.494,11.584 16.494,11.176 C16.494,10.348 15.798,10.084 14.886,10.084 L13.416,10.084 L13.416,14.524 Z M14.304,11.89 L14.304,10.762 L14.832,10.762 C15.366,10.762 15.63,10.918 15.63,11.308 C15.63,11.662 15.384,11.89 14.82,11.89 L14.304,11.89 Z M14.304,13.84 L14.304,12.55 L14.922,12.55 C15.534,12.55 15.858,12.73 15.858,13.162 C15.858,13.624 15.528,13.84 14.922,13.84 L14.304,13.84 Z M20.314,14.608 C20.89,14.608 21.364,14.38 21.73,13.954 L21.262,13.402 C21.022,13.66 20.722,13.84 20.344,13.84 C19.642,13.84 19.186,13.258 19.186,12.292 C19.186,11.338 19.69,10.762 20.362,10.762 C20.698,10.762 20.956,10.918 21.178,11.134 L21.646,10.57 C21.358,10.27 20.908,10 20.344,10 C19.222,10 18.28,10.858 18.28,12.322 C18.28,13.804 19.192,14.608 20.314,14.608 Z" id="形状结合" fill="url(#linearGradient-2)" fill-rule="nonzero"></path>
+                    <polygon id="矩形" fill="url(#linearGradient-3)" points="3 7.74562607 27 7.74562607 27 8.24562607 3 8.24562607"></polygon>
+                    <rect id="矩形备份-120" fill="url(#linearGradient-4)" x="3" y="16" width="24" height="1"></rect>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

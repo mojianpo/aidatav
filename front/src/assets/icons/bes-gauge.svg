@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="31px" height="24px" viewBox="0 0 31 24" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>仪表盘</title>
+    <defs>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="59.9849112%" id="linearGradient-1">
+            <stop stop-color="#409FFF" offset="0%"></stop>
+            <stop stop-color="#74CDFF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-2">
+            <stop stop-color="#FAD677" offset="0%"></stop>
+            <stop stop-color="#F4AD42" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="仪表盘" transform="translate(0.062962, 0.000000)">
+            <rect id="Rectangle-45" x="0" y="0" width="30" height="24"></rect>
+            <path d="M15,1 C21.627417,1 27,6.372583 27,13 C27,16.4832229 25.5049201,19.7270239 22.9527413,21.9864946 L22.7686509,22.1462013 L20.4369653,19.4033484 C22.3048963,17.8154295 23.4,15.4987712 23.4,13 C23.4,8.3608081 19.6391919,4.6 15,4.6 C10.3608081,4.6 6.6,8.3608081 6.6,13 C6.6,15.4235249 7.6301461,17.6757324 9.39636695,19.2579017 L9.56409765,19.4042518 L7.23286456,22.1474894 C4.5677391,19.8826368 3,16.5668559 3,13 C3,6.372583 8.372583,1 15,1 Z" id="Oval-2-Copy-5" fill="url(#linearGradient-1)" fill-rule="nonzero"></path>
+            <polygon id="Rectangle-19" fill="url(#linearGradient-2)" transform="translate(16.767851, 10.921697) rotate(-90.000000) translate(-16.767851, -10.921697) " points="13.6461538 7.8 15.4461538 7.8 19.8895476 14.0433938 13.6461538 9.6"></polygon>
+        </g>
+    </g>
+</svg>

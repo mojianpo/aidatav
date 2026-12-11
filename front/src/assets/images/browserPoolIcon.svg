@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="63px" height="87px" viewBox="0 0 63 87" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>大屏图标/浏览器应用-红</title>
+    <defs>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-1">
+            <stop stop-color="#FF3535" offset="0%"></stop>
+            <stop stop-color="#FF3535" stop-opacity="0" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="14.0922713%" y1="16.8774699%" x2="84.7243733%" y2="85.4498651%" id="linearGradient-2">
+            <stop stop-color="#FF3535" offset="0%"></stop>
+            <stop stop-color="#D01E1E" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="14.0922713%" y1="16.8774699%" x2="84.7243733%" y2="85.4498651%" id="linearGradient-3">
+            <stop stop-color="#FF6F5F" offset="0%"></stop>
+            <stop stop-color="#D01E1E" offset="100%"></stop>
+        </linearGradient>
+        <polygon id="path-4" points="31.1769145 16 48.4974226 26 48.4974226 46 31.1769145 56 13.8564065 46 13.8564065 26"></polygon>
+    </defs>
+    <g id="大屏图标/浏览器应用-红" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <polygon id="多边形" fill="url(#linearGradient-1)" points="31.1769145 57 44.1672956 64.5 44.1672956 79.5 31.1769145 87 18.1865335 79.5 18.1865335 64.5"></polygon>
+        <polygon id="多边形备份-3" fill="url(#linearGradient-1)" opacity="0.6" points="18.1769145 49 31.1672956 56.5 31.1672956 71.5 18.1769145 79 5.18653348 71.5 5.18653348 56.5"></polygon>
+        <polygon id="多边形备份-4" fill="url(#linearGradient-1)" opacity="0.6" points="44.1769145 49 57.1672956 56.5 57.1672956 71.5 44.1769145 79 31.1865335 71.5 31.1865335 56.5"></polygon>
+        <g id="编组-38">
+            <polygon id="路径-25" fill="#3A4AB8" points="-2.27373675e-13 18 -2.27373675e-13 54 23.3826859 40.5 23.3826859 31.5"></polygon>
+            <polygon id="路径-26" fill="#2E3C9E" points="31.1769145 72 31.1769145 45 23.3826859 40.5 0 54"></polygon>
+            <polygon id="路径-27" fill="#202D89" points="62.3538291 54 31.1769145 72 31.1769145 45 38.9711432 40.5"></polygon>
+            <polygon id="路径-28" fill="#2E3C9E" points="62.3538291 18 62.3538291 54 38.9711432 40.5 38.9711432 31.5"></polygon>
+            <polygon id="路径-29" fill="#3A4AB8" points="62.3538291 18 38.9711432 31.5 31.1769145 27 31.1769145 0"></polygon>
+            <polygon id="路径-30" fill="#5162DA" points="31.1769145 -7.11930515e-15 31.1769145 27 23.3826859 31.5 0 18"></polygon>
+        </g>
+        <g id="编组-38备份" transform="translate(7.000000, 9.000000)">
+            <polygon id="路径" fill="#2E3C9E" points="0.794228634 13.5 6.79391454 16.964 6.79391454 37.035 6.79522863 37.035 0.794228634 40.5"></polygon>
+            <polygon id="路径" fill="#3A4AB8" points="6.79422863 37.035 24.1769145 47.071 24.1769145 54 0.794228634 40.5"></polygon>
+            <polygon id="路径" fill="#5162DA" points="41.5589145 37.035 47.5596004 40.5 24.1769145 54 24.1769145 47.071"></polygon>
+            <polygon id="路径" fill="#3A4AB8" points="47.5596004 13.5 47.5596004 40.5 41.5589145 37.035 41.5582286 16.965"></polygon>
+            <polygon id="路径" fill="#2E3C9E" points="24.1769145 0 47.5596004 13.5 41.5589145 16.964 24.1769145 6.928"></polygon>
+            <polygon id="路径" fill="#202D89" points="24.1769145 0 24.1769145 6.928 6.79391454 16.964 0.794228634 13.5"></polygon>
+        </g>
+        <g id="多边形备份-2" opacity="0.6">
+            <use fill="url(#linearGradient-2)" xlink:href="#path-4"></use>
+            <use fill="url(#linearGradient-3)" xlink:href="#path-4"></use>
+        </g>
+        <polygon id="多边形备份" fill="url(#linearGradient-3)" points="31.1769145 22 43.3012702 29 43.3012702 43 31.1769145 50 19.0525589 43 19.0525589 29"></polygon>
+    </g>
+</svg>

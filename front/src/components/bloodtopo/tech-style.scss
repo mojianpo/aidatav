@@ -1,0 +1,40 @@
+.tech {
+  $border-color: #419BF9;
+  $text-color: #BFD9FF;
+
+  &.graph-card {
+    background-color: rgba(2,25,83,.8);
+
+    ::v-deep {
+      .card-header {
+      }
+    }
+  }
+
+  ::v-deep {
+    .toolbar {
+      .button {
+        .anticon, svg {
+          color: $text-color;
+        }
+
+        &:hover {
+          .anticon, svg {
+            color: $text-color;
+          }
+        }
+      }
+
+      > div {
+        background-color: rgba(59, 139, 255, 0.10);
+        border: 1px solid $border-color;
+      }
+    }
+
+    .legend {
+      span {
+        color: $text-color;
+      }
+    }
+  }
+}

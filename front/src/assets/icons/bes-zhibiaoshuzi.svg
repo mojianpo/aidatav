@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="31px" height="24px" viewBox="0 0 31 24" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>指标数字图</title>
+    <defs>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-1">
+            <stop stop-color="#7AC2EE" offset="0%"></stop>
+            <stop stop-color="#2592FE" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-2">
+            <stop stop-color="#7AC2EE" offset="0%"></stop>
+            <stop stop-color="#2592FE" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-3">
+            <stop stop-color="#7AC2EE" offset="0%"></stop>
+            <stop stop-color="#2592FE" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-4">
+            <stop stop-color="#82A7F8" offset="0%"></stop>
+            <stop stop-color="#4B6EEF" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="编组-117" transform="translate(-34.500000, -12.000000)">
+            <g id="指标数字图" transform="translate(35.000000, 12.000000)">
+                <rect id="Rectangle-59" x="0" y="0" width="30" height="24"></rect>
+                <g id="编组-78" transform="translate(3.626368, 2.251173)">
+                    <path d="M21.1224595,0 C21.5533845,0 21.9666596,0.171184207 22.2713695,0.475894165 C22.5760795,0.780604123 22.7472641,1.19387959 22.7472641,1.62480458 L22.7472641,17.8728503 C22.7472641,18.3037753 22.5760795,18.7170504 22.2713695,19.0217604 C21.9666596,19.3264703 21.5533845,19.4976549 21.1224595,19.4976549 L1.62480458,19.4976549 C1.19387959,19.4976549 0.780604123,19.3264703 0.475894165,19.0217604 C0.171184207,18.7170504 0,18.3037753 0,17.8728503 L0,1.62480458 C0,1.19387959 0.171184207,0.780604123 0.475894165,0.475894165 C0.780604123,0.171184207 1.19387959,0 1.62480458,0 Z M21.1224595,1.62480458 L1.62480458,1.62480458 L1.62480458,17.8728503 L21.1224595,17.8728503 L21.1224595,1.62480458 Z" id="形状结合备份-3" fill="url(#linearGradient-1)" fill-rule="nonzero"></path>
+                    <polygon id="路径备份-10" fill="url(#linearGradient-2)" fill-rule="nonzero" points="2.60889929 4.62115068 6.62312233 4.62115068 6.62312233 5.95922504 2.60889929 5.95922504"></polygon>
+                    <polygon id="路径备份-11" fill="url(#linearGradient-2)" fill-rule="nonzero" points="2.60889929 9.30007947 6.62312233 9.30007947 6.62312233 10.6381538 2.60889929 10.6381538"></polygon>
+                    <polygon id="路径备份-12" fill="url(#linearGradient-2)" fill-rule="nonzero" points="2.60889929 13.9790083 6.62312233 13.9790083 6.62312233 15.3170826 2.60889929 15.3170826"></polygon>
+                    <rect id="矩形" stroke="url(#linearGradient-3)" x="8.46961871" y="2.12480458" width="1" height="15.2480458"></rect>
+                    <path d="M18.5100286,8.74369677 L18.5100286,7.47749612 L17.5944628,7.47749612 L17.9832647,5.09648838 L16.653813,5.09648838 L16.265011,7.47749612 L14.4213374,7.47749612 L14.8101393,5.09648838 L13.4806876,5.09648838 L13.0918857,7.47749612 L11.373632,7.47749612 L11.373632,8.74369677 L12.8912137,8.74369677 L12.5400378,10.8632065 L11.373632,10.8632065 L11.373632,12.1294072 L12.3393658,12.1294072 L11.9254799,14.6480454 L13.2423897,14.6480454 L13.6562756,12.1294072 L15.5124912,12.1294072 L15.0986053,14.6480454 L16.415515,14.6480454 L16.8294009,12.1294072 L18.5100286,12.1294072 L18.5100286,10.8632065 L17.0426149,10.8632065 L17.3812488,8.74369677 L18.5100286,8.74369677 Z M15.7131632,10.8632065 L13.8694895,10.8632065 L14.2081235,8.74369677 L16.0643391,8.74369677 L15.7131632,10.8632065 Z" id="形状" fill="url(#linearGradient-4)" fill-rule="nonzero"></path>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

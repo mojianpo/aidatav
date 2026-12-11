@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="480px" height="45px" viewBox="0 0 480 45" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>总览标题背景</title>
+    <defs>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-1">
+            <stop stop-color="#34FCFF" stop-opacity="0" offset="0%"></stop>
+            <stop stop-color="#34FCFF" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="驾驶舱" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="资产总览" transform="translate(-20.000000, -93.000000)">
+            <g id="编组-42备份-3" transform="translate(20.000000, 88.000000)">
+                <g id="总览标题背景" transform="translate(0.000000, 5.000000)">
+                    <rect id="矩形" fill="#FFFFFF" opacity="0" x="0" y="0" width="480" height="40"></rect>
+                    <polygon id="矩形" fill="#34FCFF" opacity="0.2" points="0 39 480 39 480 40 0 40"></polygon>
+                    <path d="M270,20 L254.681384,39 L241,39 L256.318616,20 L270,20 Z M296,20 L280.681384,39 L267,39 L282.318616,20 L296,20 Z M323,20 L307.681384,39 L294,39 L309.318616,20 L323,20 Z M349,20 L333.681384,39 L320,39 L335.318616,20 L349,20 Z M374,20 L358.681384,39 L345,39 L360.318616,20 L374,20 Z M401,20 L385.681384,39 L372,39 L387.318616,20 L401,20 Z M427,20 L411.681384,39 L398,39 L413.318616,20 L427,20 Z M454,20 L438.681384,39 L425,39 L440.318616,20 L454,20 Z M480,20 L464.681384,39 L451,39 L466.318616,20 L480,20 Z" id="形状" fill="url(#linearGradient-1)" opacity="0.143945313"></path>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

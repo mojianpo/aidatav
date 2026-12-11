@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="28px" height="17px" viewBox="0 0 28 17" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 63 (92445) - https://sketch.com -->
+    <title>装饰2</title>
+    <desc>Created with Sketch.</desc>
+    <defs>
+        <linearGradient x1="-3.25%" y1="50%" x2="103.25%" y2="50%" id="linearGradient-1">
+            <stop stop-color="#29ABE2" stop-opacity="0" offset="0%"></stop>
+            <stop stop-color="#29ABE2" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="切图" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g transform="translate(-618.000000, -185.000000)" id="装饰2" stroke="url(#linearGradient-1)">
+            <g transform="translate(618.000000, 186.000000)">
+                <line x1="15" y1="15" x2="27" y2="0" id="路径"></line>
+                <line x1="7.5" y1="15" x2="19.5" y2="0" id="路径"></line>
+                <line x1="0" y1="15" x2="12" y2="0" id="路径"></line>
+            </g>
+        </g>
+    </g>
+</svg>

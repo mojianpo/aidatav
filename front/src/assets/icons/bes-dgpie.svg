@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="31px" height="25px" viewBox="0 0 31 25" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>蛋糕图</title>
+    <defs>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-1">
+            <stop stop-color="#74CDFF" offset="0%"></stop>
+            <stop stop-color="#409FFF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-2">
+            <stop stop-color="#74CDFF" offset="0%"></stop>
+            <stop stop-color="#409FFF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-3">
+            <stop stop-color="#82A7F8" offset="0%"></stop>
+            <stop stop-color="#4B6EEF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-4">
+            <stop stop-color="#FAD677" offset="0%"></stop>
+            <stop stop-color="#F4AD42" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="蛋糕图" transform="translate(0.062962, 0.500000)">
+            <polygon id="矩形---备份-1" fill="#000000" opacity="0" points="0 0 30 0 30 24 0 24"></polygon>
+            <g id="编组-26" transform="translate(3.000000, 3.072275)">
+                <rect id="Rectangle-15-Copy-20" fill="url(#linearGradient-1)" transform="translate(12.000000, 16.055451) rotate(-270.000000) translate(-12.000000, -16.055451) " x="10.2" y="4.05545098" width="3.6" height="24"></rect>
+                <rect id="Rectangle-15-Copy-20备份" fill="url(#linearGradient-2)" transform="translate(12.000000, 6.551817) rotate(-270.000000) translate(-12.000000, -6.551817) " x="10.2" y="-0.471875642" width="3.6" height="14.0473853"></rect>
+                <rect id="Rectangle-15-Copy-21" fill="url(#linearGradient-3)" transform="translate(12.000000, 11.303634) rotate(-270.000000) translate(-12.000000, -11.303634) " x="10.2" y="1.54965592" width="3.6" height="19.5079561"></rect>
+                <rect id="Rectangle-15-Copy-19" fill="url(#linearGradient-4)" transform="translate(12.000000, 1.800000) rotate(-270.000000) translate(-12.000000, -1.800000) " x="10.2" y="-2.50429717" width="3.6" height="8.60859435"></rect>
+            </g>
+        </g>
+    </g>
+</svg>

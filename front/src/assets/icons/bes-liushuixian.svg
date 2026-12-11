@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="31px" height="25px" viewBox="0 0 31 25" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>流水线图</title>
+    <defs>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-1">
+            <stop stop-color="#74CDFF" offset="0%"></stop>
+            <stop stop-color="#409FFF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-2">
+            <stop stop-color="#FAD677" offset="0%"></stop>
+            <stop stop-color="#F4AD42" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="编组-137" transform="translate(-34.500000, -11.600000)">
+            <g id="流水线图" transform="translate(35.000000, 12.000000)">
+                <rect id="Rectangle-59" x="0" y="0" width="30" height="24"></rect>
+                <g id="编组-11" transform="translate(3.957884, 1.261021)">
+                    <polygon id="Rectangle-15备份-4" fill="url(#linearGradient-1)" transform="translate(18.345042, 3.637184) scale(1, -1) rotate(90.000000) translate(-18.345042, -3.637184) " points="14.7078576 -0.102006642 21.9822262 -0.102006642 21.9822262 7.37637526 14.7078576 7.37637526"></polygon>
+                    <circle id="Oval-6" fill="url(#linearGradient-2)" cx="3.63718431" cy="17.8407733" r="3.63718431"></circle>
+                    <path d="M13.5539023,3.63718431 L3.95011013,3.63718431 L3.3378327,3.63718431 C2.78554795,3.63718431 2.3378327,4.08489956 2.3378327,4.63718431 L2.3378327,5.31549702 L2.3378327,5.31549702 L2.3378327,9.98781416 C2.3378327,10.5400989 2.78554795,10.9878142 3.3378327,10.9878142 L17.7526841,10.9878142 C18.3049688,10.9878142 18.7526841,11.4355294 18.7526841,11.9878142 L18.7526841,16.8407733 C18.7526841,17.393058 18.3049688,17.8407733 17.7526841,17.8407733 L8.67684538,17.8407733 L8.67684538,17.8407733" id="路径-24" stroke="#4B6EEF"></path>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="30px" height="24px" viewBox="0 0 30 24" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>进度条图</title>
+    <defs>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-1">
+            <stop stop-color="#7AC2EE" offset="0%"></stop>
+            <stop stop-color="#2592FE" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-2">
+            <stop stop-color="#7AC2EE" offset="0%"></stop>
+            <stop stop-color="#2592FE" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-3">
+            <stop stop-color="#82A7F8" offset="0%"></stop>
+            <stop stop-color="#4B6EEF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-4">
+            <stop stop-color="#82A7F8" offset="0%"></stop>
+            <stop stop-color="#4B6EEF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-5">
+            <stop stop-color="#82A7F8" offset="0%"></stop>
+            <stop stop-color="#4B6EEF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-6">
+            <stop stop-color="#7AC2EE" offset="0%"></stop>
+            <stop stop-color="#2592FE" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-7">
+            <stop stop-color="#7AC2EE" offset="0%"></stop>
+            <stop stop-color="#2592FE" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-8">
+            <stop stop-color="#7AC2EE" offset="0%"></stop>
+            <stop stop-color="#2592FE" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="动态Echart图" transform="translate(0.000000, -0.000000)">
+            <rect id="Rectangle-51" x="0" y="0" width="30" height="24"></rect>
+            <g id="编组-33" transform="translate(4.000000, 2.711540)" fill-rule="nonzero">
+                <polygon id="路径" fill="url(#linearGradient-1)" points="2 0 2 18.5769197 0 18.5769197 0 0"></polygon>
+                <polygon id="路径" fill="url(#linearGradient-2)" points="22 0 22 18.5769197 20.6666667 18.5769197 20.6666667 0"></polygon>
+                <polygon id="路径" fill="url(#linearGradient-3)" points="12.6666667 16.8881088 12.6666667 18.5769197 11.3333333 18.5769197 11.3333333 16.8881088"></polygon>
+                <polygon id="路径" fill="url(#linearGradient-4)" points="9.33333331 16.8881088 9.33333331 18.5769197 7.33333331 18.5769197 7.33333331 16.8881088"></polygon>
+                <polygon id="路径" fill="url(#linearGradient-3)" points="5.33333331 16.8881088 5.33333331 18.5769197 4 18.5769197 4 16.8881088"></polygon>
+                <polygon id="路径" fill="url(#linearGradient-5)" points="18.6666667 16.8881088 18.6666667 18.5769197 14.6666667 18.5769197 14.6666667 16.8881088"></polygon>
+                <polygon id="路径" fill="url(#linearGradient-6)" points="12.6666667 0 12.6666667 15.1992979 11.3333333 15.1992979 11.3333333 0"></polygon>
+                <polygon id="路径" fill="url(#linearGradient-7)" points="9.33333331 0 9.33333331 15.1992979 7.33333331 15.1992979 7.33333331 0"></polygon>
+                <polygon id="路径" fill="url(#linearGradient-6)" points="5.33333331 0 5.33333331 15.1992979 4 15.1992979 4 0"></polygon>
+                <polygon id="路径" fill="url(#linearGradient-8)" points="18.6666667 0 18.6666667 15.1992979 14.6666667 15.1992979 14.6666667 0"></polygon>
+            </g>
+        </g>
+    </g>
+</svg>

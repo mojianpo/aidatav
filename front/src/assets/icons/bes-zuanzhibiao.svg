@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="30px" height="25px" viewBox="0 0 30 25" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>钻形指标图</title>
+    <defs>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-1">
+            <stop stop-color="#74CDFF" offset="0%"></stop>
+            <stop stop-color="#409FFF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="9.86838564%" x2="50%" y2="84.3145669%" id="linearGradient-2">
+            <stop stop-color="#82A7F8" offset="0%"></stop>
+            <stop stop-color="#4B6EEF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="9.86838564%" x2="50%" y2="84.3145669%" id="linearGradient-3">
+            <stop stop-color="#82A7F8" offset="0%"></stop>
+            <stop stop-color="#4B6EEF" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="编组-5备份-145" transform="translate(-35.000000, -11.500000)">
+            <g id="编组-4" transform="translate(24.000000, 8.000000)">
+                <g id="钻形指标图" transform="translate(11.000000, 4.000000)">
+                    <polygon id="矩形---备份-1" fill="#000000" opacity="0" points="0 0 30 0 30 24 0 24"></polygon>
+                    <g id="编组-2" transform="translate(6.000000, 3.600000)" fill-rule="nonzero">
+                        <polygon id="三角形" fill="url(#linearGradient-1)" opacity="0.699999988" points="3 5.52e-07 6 5.3052635 0 5.3052635"></polygon>
+                        <polygon id="三角形---备份-5" fill="url(#linearGradient-2)" opacity="0.600000024" transform="translate(4.500000, 11.052632) rotate(180.000000) translate(-4.500000, -11.052632) " points="5.32907052e-16 5.30526355 9 16.8 3.00000008 16.8"></polygon>
+                        <polygon id="三角形---备份-6" fill="url(#linearGradient-2)" opacity="0.699999988" transform="translate(13.500000, 11.052632) scale(-1, 1) rotate(-180.000000) translate(-13.500000, -11.052632) " points="9 5.30526355 18 16.8 12.0000001 16.8"></polygon>
+                        <polygon id="三角形---备份-7" fill="url(#linearGradient-3)" transform="translate(9.000000, 11.052632) scale(-1, 1) rotate(-180.000000) translate(-9.000000, -11.052632) " points="9 5.30526355 12 16.8 6 16.8"></polygon>
+                        <polygon id="三角形---备份-1" fill="url(#linearGradient-1)" points="9 5.52e-07 12 5.3052635 6 5.3052635"></polygon>
+                        <polygon id="三角形---备份-3" fill="url(#linearGradient-1)" opacity="0.850000024" transform="translate(12.000000, 2.652631) rotate(180.000000) translate(-12.000000, -2.652631) " points="12 1.0658141e-15 15 5.30526295 9 5.30526295"></polygon>
+                        <polygon id="三角形---备份-2" fill="url(#linearGradient-1)" opacity="0.699999988" points="15 5.52e-07 18 5.3052635 12 5.3052635"></polygon>
+                        <polygon id="三角形---备份-4" fill="url(#linearGradient-1)" opacity="0.850000024" transform="translate(6.000000, 2.652631) rotate(180.000000) translate(-6.000000, -2.652631) " points="6 0 9 5.30526295 3 5.30526295"></polygon>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

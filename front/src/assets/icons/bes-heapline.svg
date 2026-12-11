@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="31px" height="24px" viewBox="0 0 31 24" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>堆积折线图</title>
+    <defs>
+        <linearGradient x1="50%" y1="9.86838568%" x2="50%" y2="84.3145643%" id="linearGradient-1">
+            <stop stop-color="#82A7F8" offset="0%"></stop>
+            <stop stop-color="#4B6EEF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-2">
+            <stop stop-color="#74CDFF" offset="0%"></stop>
+            <stop stop-color="#409FFF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-3">
+            <stop stop-color="#FAD677" offset="0%"></stop>
+            <stop stop-color="#F4AD42" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="编组-60" transform="translate(-34.500000, -12.000000)">
+            <g id="堆积折线图" transform="translate(35.000000, 12.000000)">
+                <rect id="Rectangle-46" x="0" y="0" width="30" height="24"></rect>
+                <rect id="Rectangle-17-Copy" fill="#C9D0DA" x="3" y="1.8" width="1" height="20.4"></rect>
+                <rect id="Rectangle-18-Copy" fill="#C9D0DA" x="3" y="21.6" width="24" height="1"></rect>
+                <polygon id="Path-4-Copy" fill="url(#linearGradient-1)" fill-rule="nonzero" points="15.3009231 17.6630769 21.9104537 14.8857405 27.0157463 15.9271056 26.6836677 17.5551209 22.0809231 16.6163077 15.4894404 19.3865536 8.952 18.1966154 5.21712573 20.3658225 4.38287427 18.9289041 8.64762765 16.4528576"></polygon>
+                <polygon id="Path-4-Copy-2" fill="url(#linearGradient-2)" fill-rule="nonzero" points="15.2372308 13.6458462 21.8473307 8.67197305 27.1172565 10.4646639 26.5821576 12.0376799 22.1436923 10.5276923 15.5520392 15.489464 8.85046154 13.356 5.14045326 15.0236258 4.45954674 13.5080149 8.74932759 11.5807789"></polygon>
+                <polygon id="Path-4-Copy-3" fill="url(#linearGradient-3)" fill-rule="nonzero" points="15.1929231 8.92153846 21.7049874 2.68726701 26.9488777 3.31774923 26.7505364 4.96740702 22.2858462 4.43076923 15.5966476 10.8359068 8.85876923 8.38430769 5.18407078 10.3017962 4.41592922 8.82847726 8.74030649 6.5738847"></polygon>
+            </g>
+        </g>
+    </g>
+</svg>

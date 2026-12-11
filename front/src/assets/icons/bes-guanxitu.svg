@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="31px" height="25px" viewBox="0 0 31 25" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>关系图</title>
+    <defs>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-1">
+            <stop stop-color="#FAD677" offset="0%"></stop>
+            <stop stop-color="#F4AD42" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-2">
+            <stop stop-color="#74CDFF" offset="0%"></stop>
+            <stop stop-color="#409FFF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="100%" y1="100%" x2="0%" y2="9.86838568%" id="linearGradient-3">
+            <stop stop-color="#82A7F8" offset="0%"></stop>
+            <stop stop-color="#4B6EEF" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="编组-131" transform="translate(0.964742, 0.771794)">
+            <rect id="Rectangle-59" x="0.516815613" y="0.21345249" width="28.9663688" height="23.173095"></rect>
+            <g id="编组-133">
+                <rect id="Rectangle-56" x="0" y="0" width="30" height="24"></rect>
+                <g id="编组-132" transform="translate(2.000000, 0.300000)">
+                    <g id="Group-2" transform="translate(1.308014, 2.059210)" stroke="#4B6EEF">
+                        <polyline id="Path-5" points="5.50056152 0 9.10007935 7.43889771 17.205719 12.3749146 23.4196777 10.7299988"></polyline>
+                        <line x1="20.169281" y1="17.8596863" x2="17.1842957" y2="12.3140564" id="Path-6"></line>
+                        <polyline id="Path-7" points="13.6700745 0.289135742 9.11999512 7.45897217 6.17507935 15.5233521 0 19.1996765"></polyline>
+                        <line x1="9.77086792" y1="19.7888184" x2="6.11342773" y2="15.5436646" id="Path-8"></line>
+                    </g>
+                    <g id="Group-17">
+                        <circle id="Oval-6" fill="url(#linearGradient-1)" cx="10.4" cy="9.75" r="3.9"></circle>
+                        <circle id="Oval-6-Copy" fill="url(#linearGradient-2)" cx="6.825" cy="2.275" r="2.275"></circle>
+                        <circle id="Oval-6-Copy-3" fill="url(#linearGradient-2)" cx="18.525" cy="14.625" r="2.275"></circle>
+                        <circle id="Oval-6-Copy-4" fill="url(#linearGradient-2)" cx="7.475" cy="17.875" r="2.275"></circle>
+                        <circle id="Oval-6-Copy-2" fill="url(#linearGradient-3)" cx="14.95" cy="2.6" r="1.3"></circle>
+                        <circle id="Oval-6-Copy-5" fill="url(#linearGradient-3)" cx="24.7" cy="13" r="1.3"></circle>
+                        <circle id="Oval-6-Copy-6" fill="url(#linearGradient-3)" cx="21.45" cy="20.15" r="1.3"></circle>
+                        <circle id="Oval-6-Copy-7" fill="url(#linearGradient-3)" cx="11.05" cy="22.1" r="1.3"></circle>
+                        <circle id="Oval-6-Copy-8" fill="url(#linearGradient-3)" cx="1.3" cy="21.45" r="1.3"></circle>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

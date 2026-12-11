@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="30px" height="25px" viewBox="0 0 30 25" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>动态VUE图</title>
+    <defs>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-1">
+            <stop stop-color="#7CC3ED" offset="0%"></stop>
+            <stop stop-color="#2290FF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-2">
+            <stop stop-color="#82A7F8" offset="0%"></stop>
+            <stop stop-color="#4B6EEF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-3">
+            <stop stop-color="#FAD677" offset="0%"></stop>
+            <stop stop-color="#F4AD42" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="动态VUE图" transform="translate(0.000000, 0.500000)">
+            <rect id="Rectangle-40" x="0" y="0" width="30" height="24"></rect>
+            <path d="M11.0936732,20 L15.838,4 L11.9832345,4 L10.204112,11.2903226 C9.75933132,13.0107527 9.42045083,14.6666667 8.9756702,16.4086022 L8.86977005,16.4086022 C8.40380938,14.6666667 8.10728896,13.0107527 7.64132829,11.2903226 L5.84102572,4 L1.838,4 L6.56114675,20 L11.0936732,20 Z" id="V" fill="url(#linearGradient-1)" fill-rule="nonzero"></path>
+            <rect id="矩形备份-44" fill="url(#linearGradient-2)" x="19" y="16" width="9" height="2"></rect>
+            <path d="M19,6 L24,6 L24,8 L19,8 Z M19,11 L26,11 L26,13 L19,13 Z" id="形状结合" fill="url(#linearGradient-3)"></path>
+        </g>
+    </g>
+</svg>

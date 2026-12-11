@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="31px" height="25px" viewBox="0 0 31 25" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>拓扑图</title>
+    <defs>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-1">
+            <stop stop-color="#74CDFF" offset="0%"></stop>
+            <stop stop-color="#409FFF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-2">
+            <stop stop-color="#FAD677" offset="0%"></stop>
+            <stop stop-color="#F4AD42" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="拓扑图" transform="translate(0.500000, 0.200000)">
+            <line x1="15.4030828" y1="11.6744455" x2="23.0282044" y2="3.89361136" id="Path-8" stroke="#4B6EEF"></line>
+            <line x1="15.4030828" y1="11.6744455" x2="15.4030828" y2="2.63656358" id="Path-8" stroke="#4B6EEF"></line>
+            <line x1="15.4030828" y1="11.6744455" x2="6.9439832" y2="3.50657233" id="Path-8" stroke="#4B6EEF"></line>
+            <line x1="15.4030828" y1="20.654" x2="23.0282044" y2="12.8731659" id="Path-8" stroke="#4B6EEF" transform="translate(19.135182, 16.719439) scale(1, -1) translate(-19.135182, -16.719439) "></line>
+            <line x1="15.4030828" y1="20.654" x2="15.4030828" y2="11.6161181" id="Path-8" stroke="#4B6EEF" transform="translate(15.433738, 16.164223) scale(1, -1) translate(-15.433738, -16.164223) "></line>
+            <line x1="15.4030828" y1="20.654" x2="6.9439832" y2="12.4861269" id="Path-8" stroke="#4B6EEF" transform="translate(11.177078, 16.534367) scale(1, -1) translate(-11.177078, -16.534367) "></line>
+            <polygon id="Rectangle-15备份-2" fill="url(#linearGradient-1)" transform="translate(22.263486, 20.364699) scale(1, -1) rotate(90.000000) translate(-22.263486, -20.364699) " points="20.2739707 18.319387 24.2530005 18.319387 24.2530005 22.4100106 20.2739707 22.4100106"></polygon>
+            <polygon id="Rectangle-15备份-4" fill="url(#linearGradient-1)" transform="translate(22.263486, 3.635301) scale(1, -1) rotate(90.000000) translate(-22.263486, -3.635301) " points="20.2739707 1.58998943 24.2530005 1.58998943 24.2530005 5.68061303 20.2739707 5.68061303"></polygon>
+            <polygon id="Rectangle-15备份-2" fill="url(#linearGradient-1)" transform="translate(7.736514, 20.364699) scale(1, -1) rotate(90.000000) translate(-7.736514, -20.364699) " points="5.74699954 18.319387 9.72602928 18.319387 9.72602928 22.4100106 5.74699954 22.4100106"></polygon>
+            <polygon id="Rectangle-15备份-5" fill="url(#linearGradient-1)" transform="translate(7.736514, 3.635301) scale(1, -1) rotate(90.000000) translate(-7.736514, -3.635301) " points="5.74699954 1.58998943 9.72602928 1.58998943 9.72602928 5.68061303 5.74699954 5.68061303"></polygon>
+            <polygon id="Rectangle-15备份-3" fill="url(#linearGradient-1)" transform="translate(15.403083, 20.364699) scale(1, -1) rotate(90.000000) translate(-15.403083, -20.364699) " points="13.413568 18.319387 17.3925977 18.319387 17.3925977 22.4100106 13.413568 22.4100106"></polygon>
+            <polygon id="Rectangle-15备份-6" fill="url(#linearGradient-1)" transform="translate(15.403083, 3.635301) scale(1, -1) rotate(90.000000) translate(-15.403083, -3.635301) " points="13.413568 1.58998943 17.3925977 1.58998943 17.3925977 5.68061303 13.413568 5.68061303"></polygon>
+            <rect id="Rectangle-15-Copy-19备份" fill="url(#linearGradient-2)" x="12.2059904" y="8.80290758" width="6.39418485" height="6.39418485"></rect>
+            <rect id="Rectangle-59" x="0" y="0" width="30" height="24"></rect>
+        </g>
+    </g>
+</svg>

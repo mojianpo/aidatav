@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="30px" height="25px" viewBox="0 0 30 25" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>百分比柱图(wg）</title>
+    <defs>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-1">
+            <stop stop-color="#74CDFF" offset="0%"></stop>
+            <stop stop-color="#409FFF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-2">
+            <stop stop-color="#74CDFF" offset="0%"></stop>
+            <stop stop-color="#409FFF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-3">
+            <stop stop-color="#74CDFF" offset="0%"></stop>
+            <stop stop-color="#409FFF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-4">
+            <stop stop-color="#FAD677" offset="0%"></stop>
+            <stop stop-color="#F4AD42" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-5">
+            <stop stop-color="#FAD677" offset="0%"></stop>
+            <stop stop-color="#F4AD42" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-6">
+            <stop stop-color="#FAD677" offset="0%"></stop>
+            <stop stop-color="#F4AD42" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="编组-96" transform="translate(-35.000000, -11.500000)">
+            <g id="百分比柱图(wg）" transform="translate(35.000000, 12.000000)">
+                <rect id="Rectangle-45" x="0" y="0" width="30" height="24"></rect>
+                <g id="编组-8" transform="translate(1.074231, 4.345236)">
+                    <rect id="Rectangle-15" fill="url(#linearGradient-1)" x="0" y="0" width="3.38674683" height="15.3095283"></rect>
+                    <rect id="Rectangle-15备份" fill="url(#linearGradient-2)" x="10.3846154" y="9.73188295" width="3.39" height="5.57764536"></rect>
+                    <rect id="Rectangle-15备份-2" fill="url(#linearGradient-3)" x="20.7692308" y="6.29265097" width="3.39" height="9.01687734"></rect>
+                    <rect id="Rectangle-15-Copy-2" fill="url(#linearGradient-4)" x="3.69230769" y="8.28196" width="3.69230769" height="7.02756831"></rect>
+                    <rect id="Rectangle-15-Copy-2备份" fill="url(#linearGradient-5)" x="14.0769231" y="11.3095283" width="3.39" height="4"></rect>
+                    <rect id="Rectangle-15-Copy-2备份-2" fill="url(#linearGradient-6)" x="24.4615385" y="4.01336916" width="3.39" height="11.2961591"></rect>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="31px" height="24px" viewBox="0 0 31 24" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>走马灯排名图</title>
+    <defs>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-1">
+            <stop stop-color="#7AC2EE" offset="0%"></stop>
+            <stop stop-color="#2592FE" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-2">
+            <stop stop-color="#FAD675" offset="0%"></stop>
+            <stop stop-color="#F4AE44" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-3">
+            <stop stop-color="#FAD675" offset="0%"></stop>
+            <stop stop-color="#F4AE44" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-4">
+            <stop stop-color="#FAD675" offset="0%"></stop>
+            <stop stop-color="#F4AE44" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="走马灯排名图" transform="translate(0.562962, -0.000000)">
+            <g id="动态Echart图">
+                <rect id="Rectangle-51" x="0" y="0" width="30" height="24"></rect>
+            </g>
+            <path d="M23.0022898,17.7142857 L25.0022898,20 L16.145147,20 L18.145147,17.7142857 L23.0022898,17.7142857 Z M15.7165755,10.8571429 L18.0022898,13.4765996 L18.0022898,17.4285714 L15.7165755,20 L15.7165755,10.8571429 Z M22.5737184,10.8571429 L24.5737184,13.1428571 L18.145147,13.1428571 L16.145147,10.8571429 L22.5737184,10.8571429 Z M25.0022898,4 L25.0022898,13.1428571 L22.7165755,10.5714286 L22.7165755,6.61945671 L25.0022898,4 Z M24.5737184,4 L22.5737184,6.28571429 L17.7165755,6.28571429 L15.7165755,4 L24.5737184,4 Z" id="形状" fill="url(#linearGradient-1)" fill-rule="nonzero" transform="translate(20.359433, 12.000000) scale(-1, 1) translate(-20.359433, -12.000000) "></path>
+            <path d="M4.99771017,8.03212419 L14.2119846,8.03212419 L14.2119846,9.5899198 L4.99771017,9.5899198 L4.99771017,8.03212419 Z" id="Vector" fill="url(#linearGradient-2)" fill-rule="nonzero"></path>
+            <path d="M7.29922175,13.2371643 L14.2119846,13.2371643 L14.2119846,14.7949599 L7.29922175,14.7949599 L7.29922175,13.2371643 Z" id="Vector备份" fill="url(#linearGradient-3)" fill-rule="nonzero"></path>
+            <path d="M10.3933054,18.4422044 L14.2119846,18.4422044 L14.2119846,20 L10.3933054,20 L10.3933054,18.4422044 Z" id="Vector备份-2" fill="url(#linearGradient-4)" fill-rule="nonzero"></path>
+        </g>
+    </g>
+</svg>

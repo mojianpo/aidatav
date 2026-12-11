@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="31px" height="24px" viewBox="0 0 31 24" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>WG健康趋势图</title>
+    <defs>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-1">
+            <stop stop-color="#74CDFF" offset="0%"></stop>
+            <stop stop-color="#409FFF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-2">
+            <stop stop-color="#82A7F8" offset="0%"></stop>
+            <stop stop-color="#4B6EEF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-3">
+            <stop stop-color="#FAD677" offset="0%"></stop>
+            <stop stop-color="#F4AD42" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-4">
+            <stop stop-color="#74CDFF" offset="0%"></stop>
+            <stop stop-color="#409FFF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-5">
+            <stop stop-color="#7AC2EE" offset="0%"></stop>
+            <stop stop-color="#2592FE" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="WG健康趋势图" transform="translate(0.500000, 0.000000)">
+            <rect id="Rectangle-59" x="0" y="0" width="30" height="24"></rect>
+            <rect id="Rectangle-15" fill="url(#linearGradient-1)" x="10.5980499" y="10.1698919" width="3.27056943" height="12.7207667"></rect>
+            <rect id="Rectangle-15-Copy" fill="url(#linearGradient-2)" x="4.87455344" y="15.7192026" width="3.27056943" height="7.17145599"></rect>
+            <rect id="Rectangle-15-Copy-2" fill="url(#linearGradient-3)" x="16.3215464" y="11.4806387" width="3.27056943" height="11.4100199"></rect>
+            <rect id="Rectangle-15-Copy-3" fill="url(#linearGradient-4)" x="22.0450429" y="7.46972475" width="3.27056943" height="15.4209339"></rect>
+            <path d="M21.7125586,11.8773452 L19.0866163,9.40220611 L16.0089202,12.2674665 C15.7524941,12.5066605 15.3532545,12.5017494 15.1027898,12.2563201 L4.87440047,2.22659757 C4.62204244,1.97201796 4.62091103,1.56196326 4.87186036,1.30599493 C5.1228097,1.0500266 5.53280642,1.04303868 5.79233283,1.29030655 L15.573558,10.8813886 L18.6420748,8.0239962 C18.8948922,7.78864954 19.2869344,7.78979671 19.5383702,8.02661888 L22.6567176,10.9653138 L23.6428393,10.0132868 C23.7321788,9.92680277 23.8627564,9.89830551 23.980005,9.93970371 C24.0972536,9.98110191 24.1809899,10.0852692 24.1962214,10.2086753 L24.6027343,13.4607785 C24.6158078,13.5632407 24.5798269,13.6658722 24.5056357,13.7377408 C24.4314446,13.8096094 24.3277211,13.8423091 24.2257263,13.8259845 L20.9887034,13.3053857 C20.8661968,13.2856236 20.7653478,13.1983859 20.728153,13.0800012 C20.6909583,12.9616164 20.7237934,12.8323771 20.8129849,12.7461026 L21.7125586,11.8773452 L21.7125586,11.8773452 Z" id="路径" fill="url(#linearGradient-5)" fill-rule="nonzero" transform="translate(14.644881, 7.469725) scale(1, -1) translate(-14.644881, -7.469725) "></path>
+        </g>
+    </g>
+</svg>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="31px" height="24px" viewBox="0 0 31 24" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>瀑布图</title>
+    <defs>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-1">
+            <stop stop-color="#678BF4" offset="0%"></stop>
+            <stop stop-color="#5679F1" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-2">
+            <stop stop-color="#6FC9FF" offset="0%"></stop>
+            <stop stop-color="#47A5FF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-3">
+            <stop stop-color="#FAD676" offset="0%"></stop>
+            <stop stop-color="#F4AD42" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-4">
+            <stop stop-color="#6FC9FF" offset="0%"></stop>
+            <stop stop-color="#47A5FF" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="编组-56" transform="translate(-34.500000, -12.000000)">
+            <g id="瀑布图" transform="translate(35.000000, 12.000000)">
+                <rect id="Rectangle-47" x="0" y="0" width="30" height="24"></rect>
+                <g id="编组" transform="translate(2.000000, 3.000000)">
+                    <rect id="矩形备份-9" fill="url(#linearGradient-1)" x="0" y="8" width="4" height="10"></rect>
+                    <rect id="矩形备份-2" fill="url(#linearGradient-2)" x="7" y="3" width="4" height="5"></rect>
+                    <rect id="矩形备份-3" fill="url(#linearGradient-3)" x="14" y="0" width="4" height="3"></rect>
+                    <rect id="矩形备份-4" fill="url(#linearGradient-4)" x="21" y="0" width="4" height="18"></rect>
+                    <rect id="矩形备份-8" fill="#48A6FF" x="5" y="8" width="1" height="1"></rect>
+                    <rect id="矩形备份-10" fill="#48A6FF" x="12" y="3" width="1" height="1"></rect>
+                    <rect id="矩形备份-11" fill="#48A6FF" x="19" y="0" width="1" height="1"></rect>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

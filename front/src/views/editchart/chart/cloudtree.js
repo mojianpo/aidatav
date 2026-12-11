@@ -1,0 +1,64 @@
+import { dataConverter } from '@/utils/commonDataConverter'
+import chartSrv from '@/components/ChartList/charts.js'
+
+export default {
+  converter: function (json, srcdata, param) {
+    if (!json || !srcdata || srcdata.length === 0) {
+      return {
+        type: 'cloudtree'
+      }
+    }
+    let result = dataConverter.apply(json, [srcdata, json.ds.d, json.ds.m, json.ds.c, param.colors])
+    result.theme = json.themeId || 'white'
+    result.themeId = json.themeId || 'white'
+
+    result.srcdata = srcdata
+    result.type = json.type
+    //     subSysHealth: 10
+    // systemHealth: 73
+    // systemId: "ce6bc6f8-eb40-432a-9815-02f8ff9c138b"
+    // systemName: "顶级系统1"
+    let parentarr = []
+    let countsumarr = []
+    let items = srcdata[0].items || []
+    // let hasNext = srcdata[0].hasNext || false
+    let totalCount = srcdata[0].totalCount || 0
+
+    result.totalCount = totalCount
+    if (items.length > 0) {
+      items.forEach((e, i) => {
+        let tem = e.systemHealth || 0
+        let tem1 = e.subSysHealth || 0
+        countsumarr.push({ value: tem + tem1, key: i })
+      })
+    }
+
+    countsumarr.sort((a, b) => {
+      return a.value - b.value
+    })
+    let len = countsumarr.length
+    // let sortarr = []
+    let i = 0
+    // let tem = [1, 2, 5, 6, 7, 9, 3, 8, 4]
+    // console.log(countsumarr)
+    while ((len - i - 1) >= 0) {
+      parentarr.push(countsumarr[i].key)
+      i++
+    }
+
+    for (let i = 0; i < len; i++) {
+      parentarr[i] = items[parentarr[i]]
+    }
+    result.parentarr = parentarr
+
+    // 获取attrs参数
+    let attrs = json.attrs || []
+    let obj = chartSrv.mergeAttrs(json.type, attrs)
+    result.obj = obj
+    obj.options = srcdata
+    result.config = obj
+    result.json = json
+
+    return result
+  }
+}

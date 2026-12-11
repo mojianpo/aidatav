@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1333px" height="40px" viewBox="0 0 1333 40" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>head</title>
+    <defs>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-1">
+            <stop stop-color="#00B3FF" stop-opacity="0" offset="0.0184755068%"></stop>
+            <stop stop-color="#00B3FF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="0%" y1="50.003986%" x2="98.967467%" y2="50%" id="linearGradient-2">
+            <stop stop-color="#00B3FF" stop-opacity="0" offset="0%"></stop>
+            <stop stop-color="#00B3FF" offset="50.4434122%"></stop>
+            <stop stop-color="#00B3FF" stop-opacity="0" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="100%" y1="50%" x2="0%" y2="50%" id="linearGradient-3">
+            <stop stop-color="#00C0D4" offset="0%"></stop>
+            <stop stop-color="#00E3FD" stop-opacity="0" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="仪表板" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="仪表板切图" transform="translate(-294.000000, -65.000000)">
+            <g id="head" transform="translate(294.000000, 65.000000)">
+                <polygon id="路径" fill="url(#linearGradient-1)" fill-rule="nonzero" opacity="0.49827939" points="928.584 7 906.792 40 895.549696 40 890.518548 34 443.065452 34 438.034304 40 426.792 40 405 7"></polygon>
+                <polygon id="路径" fill="#00B3FF" fill-rule="nonzero" points="928.584 7 906.792 40 895.549696 40 890.518548 34 443.065452 34 438.034304 40 426.792 40 405 7 406.199 7 427.33 39 437.567 39 442.598939 33 890.985061 33 896.016 39 906.253 39 927.385 7"></polygon>
+                <polygon id="矩形" fill="url(#linearGradient-2)" points="445.792 36 887.792 36 890.792 40 442.792 40"></polygon>
+                <path d="M379,0 L391,19 L381,19 L369,0 L379,0 Z M366,0 L378,19 L372,19 L360,0 L366,0 Z" id="形状" fill="#00C0D4"></path>
+                <path d="M393.42,7 L401,19 L395,19 L387.421,7 L393.42,7 Z M401.999,7 L409.579,19 L403.579,19 L396,7 L401.999,7 Z" id="形状" fill="#00B3FF"></path>
+                <polygon id="路径" fill="url(#linearGradient-3)" points="357 0 369 19 363 19 352.263 2 0 2 0 0"></polygon>
+                <path d="M961,0 L973,19 L963,19 L951,0 L961,0 Z M948,0 L960,19 L954,19 L942,0 L948,0 Z" id="形状" fill="#00C0D4" transform="translate(957.500000, 9.500000) scale(-1, 1) translate(-957.500000, -9.500000) "></path>
+                <path d="M929.42,7 L937,19 L931,19 L923.421,7 L929.42,7 Z M937.999,7 L945.579,19 L939.579,19 L932,7 L937.999,7 Z" id="形状" fill="#00B3FF" transform="translate(934.500000, 13.000000) scale(-1, 1) translate(-934.500000, -13.000000) "></path>
+                <polygon id="路径" fill="url(#linearGradient-3)" transform="translate(1148.500000, 9.500000) scale(-1, 1) translate(-1148.500000, -9.500000) " points="1321 0 1333 19 1327 19 1316.263 2 964 2 964 0"></polygon>
+            </g>
+        </g>
+    </g>
+</svg>

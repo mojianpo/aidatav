@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="31px" height="24px" viewBox="0 0 31 24" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>版本列表图</title>
+    <defs>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-1">
+            <stop stop-color="#7AC2EE" offset="0%"></stop>
+            <stop stop-color="#2592FE" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-2">
+            <stop stop-color="#82A7F8" offset="0%"></stop>
+            <stop stop-color="#4B6EEF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-3">
+            <stop stop-color="#82A7F8" offset="0%"></stop>
+            <stop stop-color="#4B6EEF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-4">
+            <stop stop-color="#82A7F8" offset="0%"></stop>
+            <stop stop-color="#4B6EEF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-5">
+            <stop stop-color="#FAD675" offset="0%"></stop>
+            <stop stop-color="#F4AE44" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-6">
+            <stop stop-color="#FAD675" offset="0%"></stop>
+            <stop stop-color="#F4AE44" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-7">
+            <stop stop-color="#FAD675" offset="0%"></stop>
+            <stop stop-color="#F4AE44" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-8">
+            <stop stop-color="#FAD675" offset="0%"></stop>
+            <stop stop-color="#F4AE44" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="编组-119" transform="translate(-34.500000, -12.000000)">
+            <g id="版本列表图" transform="translate(35.000000, 12.000000)">
+                <rect id="Rectangle-59" x="0" y="0" width="30" height="24"></rect>
+                <g id="编组-78" transform="translate(3.594142, 3.500000)" fill-rule="nonzero">
+                    <polygon id="路径" fill="url(#linearGradient-1)" points="0 5.28516962 4.56234312 5.28516962 4.56234312 6.71090185 0 6.71090185"></polygon>
+                    <polygon id="路径备份-7" fill="url(#linearGradient-1)" points="0 8.5697098 4.56234312 8.5697098 4.56234312 9.99544203 0 9.99544203"></polygon>
+                    <polygon id="路径备份-8" fill="url(#linearGradient-1)" points="0 11.85425 4.56234312 11.85425 4.56234312 13.2799822 0 13.2799822"></polygon>
+                    <polygon id="路径备份-9" fill="url(#linearGradient-1)" points="0 15.5742678 4.56234312 15.5742678 4.56234312 17 0 17"></polygon>
+                    <polygon id="路径" fill="url(#linearGradient-2)" points="22.8117156 5.57031608 6.55836824 5.57031608 6.55836824 6.42575541 22.8117156 6.42575541"></polygon>
+                    <polygon id="路径" fill="url(#linearGradient-3)" points="19.3899583 8.99207342 6.55836824 8.99207342 6.55836824 9.84751276 19.3899583 9.84751276"></polygon>
+                    <polygon id="路径" fill="url(#linearGradient-4)" points="14.8276152 12.4138308 6.55836824 12.4138308 6.55836824 13.2692701 14.8276152 13.2692701"></polygon>
+                    <polygon id="路径" fill="url(#linearGradient-2)" points="22.8117156 15.8355881 6.55836824 15.8355881 6.55836824 16.6910274 22.8117156 16.6910274"></polygon>
+                    <g id="编组-77" transform="translate(0.082122, 0.000000)">
+                        <polygon id="路径" fill="url(#linearGradient-5)" points="1.25143114 4.12957229 2.10850373 4.12957229 3.38096733 0.0586586974 2.67112194 0.0586586974 1.71414518 3.3142164 1.68259649 3.3142164 0.751910309 0.0586586974 0 0.0586586974"></polygon>
+                        <polygon id="路径" fill="url(#linearGradient-6)" points="3.54922698 4.12957229 4.33794409 4.12957229 5.19501668 2.52818986 5.22656536 2.52818986 6.03631493 4.12957229 6.8513226 4.12957229 5.71031185 2.02372506 6.8145158 0.0586586974 6.03105681 0.0586586974 5.23182348 1.5896507 5.20027479 1.5896507 4.43784826 0.0586586974 3.63335681 0.0586586974 4.71127019 2.05892028"></polygon>
+                        <path d="M7.79252502,4.16476751 C8.12904432,4.16476751 8.21317414,4.09437708 8.21317414,3.69549793 C8.21317414,3.28488705 8.12904432,3.22622835 7.79252502,3.22622835 C7.44023138,3.22622835 7.37187589,3.28488705 7.37187589,3.69549793 C7.37187589,4.09437708 7.44023138,4.16476751 7.79252502,4.16476751 Z" id="路径" fill="url(#linearGradient-7)"></path>
+                        <path d="M10.1691926,4.18823099 C10.9526516,4.18823099 11.4626886,3.77175424 11.4626886,2.0941155 C11.4626886,0.422342621 10.9526516,0 10.1691926,0 C9.39099169,0 8.87569651,0.422342621 8.87569651,2.0941155 C8.87569651,3.77175424 9.39099169,4.18823099 10.1691926,4.18823099 Z M10.1691926,3.55471706 C9.72751099,3.55471706 9.54347699,3.26728944 9.54347699,2.0941155 C9.54347699,0.926807418 9.72751099,0.633513931 10.1691926,0.633513931 C10.6108741,0.633513931 10.8001663,0.926807418 10.8001663,2.0941155 C10.8001663,3.26728944 10.6108741,3.55471706 10.1691926,3.55471706 Z" id="形状" fill="url(#linearGradient-8)"></path>
+                        <path d="M12.5511182,4.16476751 C12.8876375,4.16476751 12.9717674,4.09437708 12.9717674,3.69549793 C12.9717674,3.28488705 12.8876375,3.22622835 12.5511182,3.22622835 C12.1988246,3.22622835 12.1304691,3.28488705 12.1304691,3.69549793 C12.1304691,4.09437708 12.1988246,4.16476751 12.5511182,4.16476751 Z" id="路径" fill="url(#linearGradient-7)"></path>
+                        <path d="M14.9277858,4.18823099 C15.7112448,4.18823099 16.2212818,3.77175424 16.2212818,2.0941155 C16.2212818,0.422342621 15.7112448,0 14.9277858,0 C14.1495849,0 13.6342897,0.422342621 13.6342897,2.0941155 C13.6342897,3.77175424 14.1495849,4.18823099 14.9277858,4.18823099 Z M14.9277858,3.55471706 C14.4861042,3.55471706 14.3020702,3.26728944 14.3020702,2.0941155 C14.3020702,0.926807418 14.4861042,0.633513931 14.9277858,0.633513931 C15.3694674,0.633513931 15.5587595,0.926807418 15.5587595,2.0941155 C15.5587595,3.26728944 15.3694674,3.55471706 14.9277858,3.55471706 Z" id="形状" fill="url(#linearGradient-8)"></path>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="30px" height="25px" viewBox="0 0 30 25" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>玫瑰图</title>
+    <defs>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-1">
+            <stop stop-color="#74CDFF" offset="0%"></stop>
+            <stop stop-color="#409FFF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="9.86838568%" x2="50%" y2="84.3145643%" id="linearGradient-2">
+            <stop stop-color="#82A7F8" offset="0%"></stop>
+            <stop stop-color="#4B6EEF" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-3">
+            <stop stop-color="#FAD677" offset="0%"></stop>
+            <stop stop-color="#F4AD42" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="编组-104" transform="translate(-35.000000, -11.500000)">
+            <g id="玫瑰图" transform="translate(35.000000, 12.000000)">
+                <rect id="Rectangle-50" x="0" y="0" width="30" height="24"></rect>
+                <g id="编组-9" transform="translate(4.000000, 1.000000)" fill-rule="nonzero">
+                    <path d="M12,1.59872116e-14 L12,8.4 C11.9070147,8.4 11.814852,8.40343908 11.7235601,8.4102584 C9.85799713,8.54961219 8.4,10.1137779 8.4,12 C8.4,12.7835583 8.64655493,13.5195511 9.09856284,14.1320372 L9.19855138,14.2613661 L2.6692824,19.5461222 C0.95414908,17.4270903 0,14.7810076 0,12 C0,5.70937812 4.85592437,0.49985441 11.0978404,0.0335958919 C11.2974747,0.0186836118 11.4977442,0.00872286431 11.698506,0.00373928601 L12,1.59872116e-14 Z" id="Oval-2-Copy" fill="url(#linearGradient-1)"></path>
+                    <path d="M15.4086103,13.1637479 L21.0870907,15.1014943 C19.7712883,18.9573952 16.1385878,21.6 12,21.6 C9.48714229,21.6 7.12165725,20.626196 5.34951609,18.9232549 L5.1798858,18.7561861 L9.44237149,14.5334837 C10.1161006,15.2135602 11.0236463,15.6 12,15.6 C13.5022384,15.6 14.8275406,14.6711617 15.3582146,13.302103 L15.4086103,13.1637479 Z" id="Oval-2-Copy-3" fill="url(#linearGradient-2)"></path>
+                    <path d="M12.7698915,4.84082801 C16.4126028,5.22918207 19.2,8.31060016 19.2,12 C19.2,12.4413841 19.1600686,12.8784532 19.0813284,13.3070884 L19.0294361,13.5632245 L15.5147306,12.7842221 C15.5711921,12.529479 15.6,12.2672335 15.6,12 C15.6,10.2031323 14.2761241,8.69353755 12.5271938,8.43808608 L12.3882536,8.42054204 L12.7698915,4.84082801 Z" id="Oval-2-Copy-4" fill="url(#linearGradient-3)"></path>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>
