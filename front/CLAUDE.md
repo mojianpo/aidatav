@@ -10,7 +10,7 @@ DataCool（aidatav）前端，一个 Vue 2 的大屏 / BI 数据可视化产品�
 
 ## 常用命令
 
-Node 版本必须是 14（`npm run dev` 内部强制 `nvm use 14`）。安装依赖用公司内网 npm 源，见 `README.md`。
+Node 版本必须是 14（脚本不代切，切好版本再跑；`nvm use` 会弄乱当前会话的 PATH，不要写进 npm script）。安装依赖用公司内网 npm 源，见 `README.md`。
 
 ```bash
 npm install --registry=http://master.repository.dev2.inner.bessystem.com:8081/repository/datacool-npm-hosted/
