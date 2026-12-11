@@ -59,6 +59,7 @@
 <script>
 import ChartList from '@/components/ChartList/index.vue'
 import { _insertsheetInfo, _uodatesheetInfo } from '@/api/worksheet.js'
+import { _dashboardInfo } from '@/api/dashboard.js'
 import bus from '@/utils/bus.js'
 import { saveSnapshot } from '@/views/controller/snapshotdata'
 import { MessageBox } from 'element-ui'
@@ -162,13 +163,7 @@ export default {
                   },
                 })
               } else {
-                this.$router.push({
-                  path: '/',
-                  query: {
-                    dashboardId: this.dataJson.dashboardId,
-                    autoSaveSnapshot: true,
-                  },
-                })
+                this.goDashboard({})
               }
             }
           )
@@ -196,13 +191,7 @@ export default {
                   },
                 })
               } else {
-                this.$router.push({
-                  path: '/',
-                  query: {
-                    dashboardId: this.dataJson.dashboardId,
-                    autoSaveSnapshot: true,
-                  },
-                })
+                this.goDashboard({})
               }
             }
           )
@@ -242,13 +231,19 @@ export default {
           },
         })
       } else {
-        this.$router.push({
-          path: '/',
-          query: {
-            dashboardId: this.dataJson.dashboardId,
-          },
-        })
+        this.goDashboard({})
       }
+    },
+    // 回看板的地址固定带上 dashboardId 和 dashboardName，刷新、收藏都还能进同一个看板
+    goDashboard(query) {
+      _dashboardInfo({ id: this.dataJson.dashboardId }).then((res) => {
+        let q = Object.assign({ dashboardId: this.dataJson.dashboardId }, query)
+        let dash = res.data.item
+        if (dash && dash.title) {
+          q.dashboardName = dash.title
+        }
+        this.$router.push({ path: '/', query: q })
+      })
     },
     headerLeftClick(type) {
       this.side[type] = !this.side[type]
