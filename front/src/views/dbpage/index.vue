@@ -630,7 +630,10 @@ export default {
           })
           chartLayout.forEach((item, index) => {
             if (item.content) {
-              item.content = JSON.parse(item.content)
+              // 本地缓存里单元格 content 是对象，旧数据是 JSON 字符串，两种都要认
+              if (typeof item.content === 'string') {
+                item.content = JSON.parse(item.content)
+              }
               item.i = index
             }
             item.jsfragment = this.data.jsfragment

@@ -4,11 +4,6 @@ const dashboard = {
     activeDashboardItem: {},
     newLayoutList: [],
     dataChanged: false,
-    showAside:
-      JSON.parse(sessionStorage.getItem('showAside')) === null ||
-      JSON.parse(sessionStorage.getItem('showAside')) === undefined
-        ? true
-        : JSON.parse(sessionStorage.getItem('showAside')),
   },
   mutations: {
     SET_ACTIVE_DASHBOARD_ITEM: (state, activeDashboardItem) => {
@@ -19,9 +14,6 @@ const dashboard = {
     },
     SET_DATACHANGED: (state, dataChanged) => {
       state.dataChanged = dataChanged
-    },
-    SET_SHOWASIDE: (state, showAside) => {
-      state.showAside = showAside
     },
     SET_PANELLISTJSON: (state, panellistjson) => {
       state.panellistjson = panellistjson

@@ -1,316 +1,6 @@
 <template>
   <div class="dashboard theme" theme="white" ref="dashboard">
     <el-container>
-      <el-aside width="200px" v-show="showAside" class="dashboard-left">
-        <div class="dashboard_add">
-          <span class="dashboardtitle">{{ $t('title.dashboard') }}</span>
-          <span
-            class="el-icon-plus"
-            v-if="hasPermission(['sys:project:visualdesign'])"
-            style="
-              color: #409fff;
-              font-size: 14px;
-              font-weight: bold;
-              cursor: pointer;
-            "
-            @click="addDashboard"
-          ></span>
-        </div>
-
-        <el-dialog
-          :title="$t('dashboardPlate.imp')"
-          :visible.sync="impDashboardDialog"
-          @close="impDashboardDialogCancel"
-          :close-on-click-modal="false"
-          width="450px"
-        >
-          <span v-html="$t('dashboardPlate.impInfo')"></span>
-          <div slot="footer" class="dialog-footer">
-            <el-button type="primary" @click="impDashboardDialogOk('update')">{{
-              $t('common.forceUpdate')
-            }}</el-button>
-            <el-button type="primary" @click="impDashboardDialogOk('')">{{
-              $t('common.forceAdd')
-            }}</el-button>
-            <el-button @click="impDashboardDialogCancel">{{
-              $t('common.cancel')
-            }}</el-button>
-          </div>
-        </el-dialog>
-
-        <el-dialog
-          :title="
-            isRenameDialog
-              ? $t('dashboardPlate.rename')
-              : $t('dashboardPlate.addDashboard')
-          "
-          :visible.sync="showAddDashboardDialog"
-          :close-on-click-modal="false"
-          @close="cancelAddDashboard"
-          width="450px"
-        >
-          <el-form
-            :model="dashboardForm"
-            ref="dashboardForm"
-            :rules="dashboardrules"
-            @submit.native.prevent="okAddDashboard"
-            label-position="left"
-          >
-            <el-form-item
-              :label="$t('dashboardPlate.dashboardName')"
-              label-width="100px"
-              prop="addDashboardName"
-            >
-              <el-input
-                v-model="dashboardForm.addDashboardName"
-                style="width: 300px"
-                v-focus
-              />
-            </el-form-item>
-            <el-form-item
-              :label="$t('common.fileupload')"
-              v-if="!isRenameDialog"
-              label-width="100px"
-            >
-              <el-upload
-                class="upload-file"
-                ref="upload"
-                :http-request="handleImportFile"
-                :accept="fileType"
-                :on-change="handleChange"
-                clearFiles
-                :before-upload="handleFileBeforeUp"
-                :limit="1"
-                :file-list="fileList"
-                :before-remove="beforeRemove"
-              >
-                <el-button
-                  size="small"
-                  type="primary"
-                  @click="handleFileBeforeUp"
-                  slot="trigger"
-                  >{{ $t('common.upload') }}</el-button
-                >
-              </el-upload>
-            </el-form-item>
-          </el-form>
-          <div slot="footer" class="dialog-footer">
-            <el-button type="primary" @click="okAddDashboard">{{
-              $t('common.confirm')
-            }}</el-button>
-            <el-button @click="cancelAddDashboard">{{
-              $t('common.cancel')
-            }}</el-button>
-          </div>
-        </el-dialog>
-        <el-dialog
-          :title="$t('dashboardPlate.copy')"
-          :visible.sync="showCopyDashboardDialog"
-          :close-on-click-modal="false"
-          width="450px"
-        >
-          <el-form
-            :model="copydashboardForm"
-            ref="copydashboardForm"
-            :rules="copydashboardrules"
-            label-position="left"
-            @submit.native.prevent="okCopyDashboard"
-          >
-            <el-form-item
-              :label="$t('dashboardPlate.dashboardName')"
-              label-width="100px"
-              prop="addDashboardName"
-            >
-              <el-input
-                v-model="copydashboardForm.addDashboardName"
-                style="width: 300px"
-                v-focus
-              />
-            </el-form-item>
-          </el-form>
-          <div slot="footer" class="dialog-footer">
-            <el-button type="primary" @click="okCopyDashboard">{{
-              $t('common.confirm')
-            }}</el-button>
-            <el-button @click="cancelCopyDashboard">{{
-              $t('common.cancel')
-            }}</el-button>
-          </div>
-        </el-dialog>
-
-        <el-dialog
-          :title="$t('common.' + copytogroup.type)"
-          :visible.sync="showgroupscheckdialog"
-          :close-on-click-modal="false"
-          width="450px"
-        >
-          <el-form
-            :model="copytogroup"
-            ref="copytogroup"
-            :rules="copytodashboardrules"
-            label-position="left"
-            @submit.native.prevent="copytogroups"
-          >
-            <el-form-item
-              :label="$t('dashboardPlate.dashboardName')"
-              label-width="100px"
-              prop="title"
-            >
-              <el-input v-model="copytogroup.title" v-focus />
-            </el-form-item>
-            <el-form-item
-              :label="$t('dashboardPlate.project')"
-              label-width="100px"
-              prop="projectId"
-            >
-              <el-select
-                v-model="copytogroup.projectId"
-                :filterable="true"
-                placeholder="请选择"
-              >
-                <el-option-group
-                  v-for="group in groups"
-                  :key="group.id"
-                  :label="group.name"
-                >
-                  <el-option
-                    v-for="item in group.projects"
-                    :key="item.id"
-                    :label="item.name"
-                    :value="item.id"
-                  >
-                  </el-option>
-                </el-option-group>
-              </el-select>
-            </el-form-item>
-          </el-form>
-          <div slot="footer" class="dialog-footer">
-            <el-button type="primary" @click="okCopytogroup">{{
-              $t('common.confirm')
-            }}</el-button>
-            <el-button @click="cancelCopytogroup">{{
-              $t('common.cancel')
-            }}</el-button>
-          </div>
-        </el-dialog>
-
-        <ul class="dashboard_list">
-          <li class="dashboard_item">
-            <span class="dashboard_item_title">
-              <el-input
-                size="mini"
-                maxlength="20"
-                v-model="keyword"
-                :clearable="true"
-                suffix-icon="el-icon-search"
-                :placeholder="$t('common.search')"
-                @keyup.native="keywordSearch"
-                @clear="keywordSearch"
-              />
-            </span>
-          </li>
-          <template v-for="(item, index) in dashboardList">
-            <li
-              class="dashboard_item"
-              :key="dashboarduikey + index"
-              :class="dashboardItemCss(item, index)"
-              @click.stop="selectDashboardBefore(index, item)"
-            >
-              <span class="dashboard_item_title" :title="item.title">
-                {{ item.title }}
-              </span>
-
-              <div @click.stop>
-                <el-popover
-                  placement="right-start"
-                  width="80"
-                  v-if="hasPermission(['sys:project:visualdesign'])"
-                  trigger="click"
-                  :open-delay="0"
-                  :close-delay="0"
-                  popper-class="mypopover"
-                  :visible-arrow="false"
-                  @show="showRightMenu(index)"
-                  ref="popoverRightMenu"
-                >
-                  <div>
-                    <div class="popoveritem">
-                      <span
-                        type="text"
-                        class="dashboard_item_func"
-                        @click="renameDashboard(index, item)"
-                        ><i
-                          class="iconfont bes-edit"
-                          style="font-size: 14px; margin-right: 10px"
-                        ></i
-                        >{{ $t('common.rename') }}</span
-                      >
-                    </div>
-                    <div class="popoveritem">
-                      <span
-                        type="text"
-                        class="dashboard_item_func"
-                        @click="copyDashboard(index, item)"
-                        ><i
-                          class="iconfont bes-fuzhi"
-                          style="font-size: 14px; margin-right: 10px"
-                        ></i
-                        >{{ $t('common.copy') }}</span
-                      >
-                    </div>
-                    <div class="popoveritem">
-                      <span
-                        type="text"
-                        class="dashboard_item_func"
-                        @click="beforeDelete(index, item)"
-                        ><i
-                          class="iconfont bes-shanchu"
-                          style="font-size: 14px; margin-right: 10px"
-                        ></i
-                        >{{ $t('common.delete') }}</span
-                      >
-                    </div>
-                    <div class="popoveritem">
-                      <span
-                        type="text"
-                        class="dashboard_item_func"
-                        @click="copyto(index, item)"
-                        ><i
-                          class="iconfont bes-fanhui"
-                          style="font-size: 14px; margin-right: 10px"
-                        ></i
-                        >{{ $t('common.copyto') }}</span
-                      >
-                    </div>
-                    <div class="popoveritem">
-                      <span
-                        type="text"
-                        class="dashboard_item_func"
-                        @click="moveto(index, item)"
-                        ><i
-                          class="iconfont bes-add"
-                          style="font-size: 14px; margin-right: 10px"
-                        ></i
-                        >{{ $t('common.moveto') }}</span
-                      >
-                    </div>
-                  </div>
-                  <span
-                    type="text"
-                    slot="reference"
-                    class="el-icon-more"
-                    style="
-                      color: #666666;
-                      transform: rotate(90deg);
-                      font-size: 14px;
-                    "
-                  ></span>
-                </el-popover>
-              </div>
-            </li>
-          </template>
-        </ul>
-      </el-aside>
       <el-main ref="dashboardmain">
         <div class="dashboard_title">
           <div style="color: #333435">{{ activeDashboardName }}</div>
@@ -458,20 +148,10 @@
 
 <script>
 import {
-  _getDashboardList,
-  _insertDashboard,
-  _renameDashboard,
-  _deleteDashboard,
-  _canDeleteDashboard,
-  _copyDashboard,
+  _loadDashboard,
   _dashboardInfo,
   _updateDashboard,
   _exportDashboardData,
-  _exists,
-  _impDashboard,
-  _getGroups,
-  _moveto,
-  _copyto,
 } from '@/api/dashboard'
 
 import { saveSnapshot } from '@/views/controller/snapshotdata'
@@ -484,14 +164,13 @@ import Watermarker from '@/components/Watermarker/index.vue'
 import BesGridLayout from '@/components/GridLayout/index.vue'
 import DragGridLayout from '@/components/GridLayout/DragGridLayout.vue'
 import themeFacade from '@/utils/themeFacade'
-import { msgFormat } from '@/utils/validate'
 import {
   getUrlParam,
   hasPermission,
   formatBg,
   autoplayAnimate,
 } from '@/utils/index'
-import { Message, MessageBox } from 'element-ui'
+import { Message } from 'element-ui'
 import BesPickDsdata from '@/views/editchart/data/PickDsdata.vue'
 import storage from '@/utils/storage'
 import $ from 'jquery'
@@ -500,59 +179,14 @@ import MaxRuler from '@/components/MaxRuler/index.vue'
 export default {
   name: 'Dashboard',
   data() {
-    const nameMsg = msgFormat(
-      this.$t('validator.required'),
-      this.$t('common.name')
-    )
-    const validateaddDashboardNameMsg = (rule, value, callback) => {
-      if (!value || value.trim().length === 0) {
-        callback(new Error(nameMsg))
-      } else {
-        callback()
-      }
-    }
-    const projectIdMsg = msgFormat(
-      this.$t('validator.required'),
-      this.$t('dashboardPlate.project')
-    )
-    const validateProjectIdMsg = (rule, value, callback) => {
-      if (!value || value.trim().length === 0) {
-        callback(new Error(projectIdMsg))
-      } else {
-        callback()
-      }
-    }
     return {
       loadingui: null,
-      groups: [],
-      copytogroup: {
-        title: '',
-        id: '',
-        type: 'copyto',
-        projectId: '',
-      },
       presetLines: [],
-      dashboarduikey: '' + new Date().getTime(),
-      keyword: '',
-      impAble: false,
-      fileList: [],
-      fileType: '.json',
       loading: false,
       drawer: false,
       showPreview: false,
-      showAddDashboardDialog: false,
-      impDashboardDialog: false,
       watermarkerSetting: {},
-      showCopyDashboardDialog: false,
-      isRenameDialog: false,
       disabledDrill: true,
-      dashboardForm: {
-        addDashboardName: '',
-        content: null,
-      },
-      copydashboardForm: {
-        addDashboardName: '',
-      },
       curItem: {
         type: '',
         title: '',
@@ -560,54 +194,14 @@ export default {
       },
       dataLst: [],
       fr: false,
-      renameIndex: null,
-      copyIndex: null,
       activeDashboardName: '',
       activeDashboardIndex: -1,
       dashboardList: [],
       chartLayout: [],
       tableData: [],
-      dashboardrules: {
-        addDashboardName: [
-          {
-            required: true,
-            validator: validateaddDashboardNameMsg,
-            trigger: 'blur',
-          },
-        ],
-      },
-      copydashboardrules: {
-        addDashboardName: [
-          {
-            required: true,
-            validator: validateaddDashboardNameMsg,
-            trigger: 'blur',
-          },
-        ],
-      },
-      copytodashboardrules: {
-        title: [
-          {
-            required: true,
-            validator: validateaddDashboardNameMsg,
-            trigger: 'blur',
-          },
-        ],
-        projectId: [
-          {
-            required: true,
-            validator: validateProjectIdMsg,
-            trigger: 'blur',
-          },
-        ],
-      },
-      showgroupscheckdialog: false,
     }
   },
   computed: {
-    showAside() {
-      return this.$store.state.dashboard.showAside
-    },
     compId() {
       if (
         this.dashboardList &&
@@ -743,16 +337,6 @@ export default {
       }
     })
     this.$store.commit('SET_DATACHANGED', false)
-    _getGroups().then((res, rej) => {
-      this.groups = res.data.items || []
-      this.groups = this.groups.filter((e, i) => {
-        if (!e.projects || e.projects.length === 0) {
-          return false
-        } else {
-          return true
-        }
-      })
-    })
   },
   watch: {
     activeDashboardIndex(val) {
@@ -760,60 +344,6 @@ export default {
     },
   },
   methods: {
-    cancelCopytogroup() {
-      this.copytogroup.id = ''
-      this.copytogroup.title = ''
-      this.showgroupscheckdialog = false
-    },
-    okCopytogroup() {
-      this.$refs.copytogroup.validate((valid) => {
-        if (valid) {
-          if (this.copytogroup.type === 'copyto') {
-            _copyto(this.copytogroup).then((res) => {
-              this.$message({
-                type: 'success',
-                duration: 2 * 1000,
-                message: this.$t('action.copytoSuccess'),
-              })
-              this.copytogroup.id = ''
-              this.copytogroup.title = ''
-              this.showgroupscheckdialog = false
-            })
-          } else {
-            _moveto(this.copytogroup).then((res) => {
-              this.$message({
-                type: 'success',
-                duration: 2 * 1000,
-                message: this.$t('action.movetoSuccess'),
-              })
-              this.copytogroup.id = ''
-              this.copytogroup.title = ''
-              this.showgroupscheckdialog = false
-              this.activeDashboardIndex = 0
-              this.getDashboardList()
-            })
-          }
-        }
-      })
-    },
-    copyto(index, item) {
-      if (this.$refs.copytogroup) {
-        this.$refs.copytogroup.clearValidate()
-      }
-      this.copytogroup.id = item.id
-      this.copytogroup.title = item.title || ''
-      this.copytogroup.type = 'copyto'
-      this.showgroupscheckdialog = true
-    },
-    moveto(index, item) {
-      if (this.$refs.copytogroup) {
-        this.$refs.copytogroup.clearValidate()
-      }
-      this.copytogroup.id = item.id
-      this.copytogroup.type = 'moveto'
-      this.copytogroup.title = item.title || ''
-      this.showgroupscheckdialog = true
-    },
     changePresetLines(lines) {
       this.presetLines = lines
       if (
@@ -838,139 +368,12 @@ export default {
         }
       }
     },
-    dashboardItemCss(item, index) {
-      if (index === this.activeDashboardIndex) {
-        if (item._hide) {
-          return 'active_dashboard hide'
-        }
-        return 'active_dashboard'
-      } else {
-        if (item._hide) {
-          return 'hide'
-        }
-        return ''
-      }
-    },
-    keywordSearch() {
-      if (this.dashboardList) {
-        for (let item of this.dashboardList) {
-          if (!this.keyword || item.title.indexOf(this.keyword) >= 0) {
-            item._hide = false
-          } else {
-            item._hide = true
-          }
-        }
-        this.dashboarduikey = '' + new Date().getTime()
-      }
-    },
     hasPermission(ar) {
       return hasPermission(ar)
     },
     // PDF/图片导出已在 sharemore 内本地完成，导出成功后的事件只留 JSON 导出
     exportJsonAction(dashboardId) {
       this.expDashboard(this.activeDashboardIndex, { id: dashboardId })
-    },
-    handleFileBeforeUp(file) {
-      this.dashboardForm.content = null
-      if (this.$refs.dashboardForm) {
-        this.$refs.dashboardForm.clearValidate()
-      }
-    },
-    // 本地读取上传的 JSON 文件（不再经过服务端）
-    handleImportFile(options) {
-      let file = options.file
-      let reader = new FileReader()
-      reader.onload = (e) => {
-        try {
-          let dd = JSON.parse(e.target.result)
-          if (dd && typeof dd === 'object') {
-            this.dashboardForm.addDashboardName = dd.title || ''
-            this.dashboardForm.content = dd
-            options.onSuccess({})
-          } else {
-            this.$message({
-              type: 'error',
-              message: this.$t('action.wrongfiletype'),
-            })
-            options.onError(new Error('wrong file type'))
-          }
-        } catch (e2) {
-          this.$message({
-            type: 'error',
-            message: this.$t('action.wrongfiletype'),
-          })
-          options.onError(e2)
-        }
-      }
-      reader.readAsText(file)
-    },
-    beforeRemove() {
-      this.dashboardForm.content = null
-      this.fileList = []
-    },
-    handleChange() {},
-    selectDashboardBefore(index, item) {
-      this.$nextTick(() => {
-        let dd = this.$refs.dashboardmain
-        if (dd && dd.$children) {
-          for (let c = 0; c < dd.$children.length; c++) {
-            let subdd = dd.$children[c].$children
-            if (subdd && subdd.length > 0) {
-              for (let i = 0; i < subdd.length; i++) {
-                if (subdd[i] && subdd[i].doClose) {
-                  subdd[i].doClose()
-                }
-              }
-            }
-          }
-        }
-      })
-      if (this.activeDashboardIndex === index) {
-        return
-      }
-      let callback = () => {
-        this.selectDashboard(index, item, null, true)
-      }
-      this.hasBoardDataChanged(callback)
-      storage.setItem(storage.GFS, '')
-      storage.setItem(storage.VGFS, '')
-    },
-    hasBoardDataChanged(callback) {
-      let self = this
-      let dataChanged = this.$store.state.dashboard.dataChanged
-      if (dataChanged) {
-        MessageBox.confirm(
-          this.$t('action.leavePageDataNoSave'),
-          this.$t('action.comfirm'),
-          {
-            confirmButtonText: this.$t('common.confirm'),
-            cancelButtonText: this.$t('common.cancel'),
-            type: 'warning',
-            callback: (action) => {
-              if (action === 'confirm') {
-                this.$store.commit('SET_DATACHANGED', false)
-                if (callback) {
-                  callback.bind(self)()
-                }
-              }
-            },
-          }
-        )
-      } else {
-        if (callback) {
-          callback.bind(self)()
-        }
-      }
-    },
-    showRightMenu(index) {
-      let vs = this.$refs.popoverRightMenu
-      if (vs && vs.length > 0) {
-        for (var i = 0; i < vs.length; i++) {
-          if (i !== index) {
-            vs[i].doClose()
-          }
-        }
-      }
     },
     themeSelectedEvent(item) {
       if (
@@ -1049,144 +452,59 @@ export default {
         )
       }
     },
-    onldyDashboardList() {
-      _getDashboardList().then((res) => {
-        let oldIndex = this.activeDashboardIndex
-        let id = ''
-        if (oldIndex >= 0 && this.dashboardList.length > 0) {
-          id = this.dashboardList[oldIndex].id
-        }
-        this.dashboardList = res.data.items || []
-        this.keywordSearch()
-        if (id.length) {
-          for (let i = 0; i < this.dashboardList.length; i++) {
-            if (this.dashboardList[i].id === id) {
-              this.activeDashboardIndex = i
-              break
-            }
-          }
-        }
-
-        if (this.dashboardList.length > 0) {
-          if (this.activeDashboardIndex === -1) {
-            this.activeDashboardIndex = 0
-            this.selectDashboard(
-              this.activeDashboardIndex,
-              this.dashboardList[this.activeDashboardIndex],
-              true
-            )
-            this.$store.commit(
-              'SET_ACTIVE_DASHBOARD_ITEM',
-              this.dashboardList[this.activeDashboardIndex]
-            )
-          }
-        }
-      })
-    },
     getDashboardList(autoSaveSnapshot) {
       this.$store.commit('SET_ACTIVE_DASHBOARD_ITEM', null)
-      // 仪表板列表
-      // let dashboardId = this.$route.query.dashboardId
-      _getDashboardList().then((res) => {
-        this.$store.commit('SET_DATACHANGED', false)
-        if (res.data.code === 200) {
-          this.dashboardList = res.data.items || []
-          this.keywordSearch()
-          if (this.$route.query.dashboardId) {
-            this.dashboardList.forEach((item, index) => {
-              if (item.id === this.$route.query.dashboardId) {
-                this.activeDashboardIndex = index
-              }
-            })
-            this.loading = false
-          }
-          if (this.dashboardList.length > 0) {
-            if (this.activeDashboardIndex === -1) {
-              this.activeDashboardIndex = 0
-            }
-            this.selectDashboard(
-              this.activeDashboardIndex,
-              this.dashboardList[this.activeDashboardIndex],
-              true
-            )
-            this.$store.commit(
-              'SET_ACTIVE_DASHBOARD_ITEM',
-              this.dashboardList[this.activeDashboardIndex]
-            )
-            // let item = this.dashboardList[this.activeDashboardIndex]
-            // let contentlen = 0
-            // if (item.content && item.content.length > 0) {
-            //   contentlen = JSON.parse(item.content).length || 0
-            // }
-
-            // let time = (contentlen - 1) / 5 + 2
-            // if (this.$route.query.autoSaveSnapshot || autoSaveSnapshot) {
-            //   this.loading = true
-            //   setTimeout(() => {
-            //     let compId = item.id || ''
-            //     let compType = 1
-            //     let dom = this.$refs.gridLayoutWarp
-            //     saveSnapshot(compId, compType, dom, item.themeId).then(() => {
-            //       this.loading = false
-            //     })
-            //   }, time * 1000)
-            // }
-          } else {
-            this.activeDashboardName = ''
-            this.chartLayout = []
-            this.watermarkerSetting = {}
-            this.$store.commit('SET_ACTIVE_DASHBOARD_ITEM', null)
-            this.loading = false
-          }
-        }
+      this.$store.commit('SET_DATACHANGED', false)
+      // 只载入 URL 上 dashboardId 指定的那一份本地缓存，没有就按这个 id 现建一份；
+      // 名称取 URL 上的 dashboardName
+      _loadDashboard({
+        id: this.$route.query.dashboardId || '',
+        title: this.$route.query.dashboardName || '',
+      }).then((res) => {
+        this.dashboardList = res.data.items || []
+        this.activeDashboardIndex = this.dashboardList.findIndex(
+          (d) => d.id === res.data.item.id
+        )
+        this.selectDashboard(
+          this.activeDashboardIndex,
+          this.dashboardList[this.activeDashboardIndex],
+          true
+        )
+        this.$store.commit(
+          'SET_ACTIVE_DASHBOARD_ITEM',
+          this.dashboardList[this.activeDashboardIndex]
+        )
+        this.loading = false
       })
     },
     chartClick(item) {
-      if (this.dashboardList.length === 0) {
-        this.$message({
-          type: 'error',
-          duration: 3 * 1000,
-          message: this.$t('dashboardPlate.noDashboard'),
-        })
-        return false
-      } else {
-        let dashboardId = this.dashboardList[this.activeDashboardIndex].id
-        let themeId =
-          this.dashboardList[this.activeDashboardIndex].themeId || 'white'
+      let dashboardId = this.dashboardList[this.activeDashboardIndex].id
+      let themeId =
+        this.dashboardList[this.activeDashboardIndex].themeId || 'white'
 
-        let self = this
-        let dataChanged = this.$store.state.dashboard.dataChanged
-        if (dataChanged) {
-          this.$store.commit('SET_DATACHANGED', false)
-          let data = this.dashboardList[this.activeDashboardIndex]
-          let content = []
-          JSON.parse(
-            JSON.stringify(this.$store.state.dashboard.newLayoutList)
-          ).forEach((item) => {
-            content.push({
-              workSheetId: item.workSheetId,
-              gridPos: {
-                h: item.h,
-                w: item.w,
-                x: item.x,
-                y: item.y,
-              },
-              content: item.content,
-            })
+      let self = this
+      let dataChanged = this.$store.state.dashboard.dataChanged
+      if (dataChanged) {
+        this.$store.commit('SET_DATACHANGED', false)
+        let data = this.dashboardList[this.activeDashboardIndex]
+        let content = []
+        JSON.parse(
+          JSON.stringify(this.$store.state.dashboard.newLayoutList)
+        ).forEach((item) => {
+          content.push({
+            workSheetId: item.workSheetId,
+            gridPos: {
+              h: item.h,
+              w: item.w,
+              x: item.x,
+              y: item.y,
+            },
+            content: item.content,
           })
-          data.waterconfig = this.$refs.watermarker.getConfig()
-          data.content = JSON.stringify(content)
-          _updateDashboard(data).then((res) => {
-            self.$router.push({
-              path: '/editchart',
-              query: {
-                type: item.type,
-                dashboardId: dashboardId,
-                themeId: themeId,
-              },
-            })
-          })
-        } else {
+        })
+        data.waterconfig = this.$refs.watermarker.getConfig()
+        data.content = JSON.stringify(content)
+        _updateDashboard(data).then((res) => {
           self.$router.push({
             path: '/editchart',
             query: {
@@ -1195,7 +513,16 @@ export default {
               themeId: themeId,
             },
           })
-        }
+        })
+      } else {
+        self.$router.push({
+          path: '/editchart',
+          query: {
+            type: item.type,
+            dashboardId: dashboardId,
+            themeId: themeId,
+          },
+        })
       }
     },
     previewDashboard() {
@@ -1338,222 +665,6 @@ export default {
       })
     },
 
-    // 添加仪表板
-    addDashboard() {
-      this.showAddDashboardDialog = true
-      if (this.$refs.dashboardForm) {
-        this.$refs.dashboardForm.clearValidate()
-      }
-      this.dashboardForm.addDashboardName = ''
-      this.dashboardForm.content = null
-      this.isRenameDialog = false
-    },
-    okAddDashboard() {
-      if (this.isRenameDialog) {
-        this.$refs.dashboardForm.validate((valid) => {
-          if (valid) {
-            let data = {
-              id: this.dashboardList[this.renameIndex].id,
-              title: this.dashboardForm.addDashboardName,
-              projectId: this.dashboardList[this.renameIndex].projectId,
-            }
-            _renameDashboard(data).then((res) => {
-              this.dashboardForm.addDashboardName = ''
-              this.dashboardForm.content = null
-              if (this.$refs.dashboardForm) {
-                this.$refs.dashboardForm.clearValidate()
-              }
-              this.showAddDashboardDialog = false
-              this.getDashboardList()
-            })
-          }
-        })
-      } else {
-        this.$refs.dashboardForm.validate((valid) => {
-          if (valid) {
-            if (this.dashboardForm.content) {
-              // 进行导入
-              this.impDashboard()
-            } else {
-              // 进行创建
-              let data = {
-                title: this.dashboardForm.addDashboardName,
-                name: this.dashboardForm.addDashboardName,
-              }
-              _insertDashboard(data).then((res) => {
-                if (this.$refs.dashboardForm) {
-                  this.$refs.dashboardForm.clearValidate()
-                }
-                this.showAddDashboardDialog = false
-                this.onldyDashboardList()
-              })
-            }
-          } else {
-            return false
-          }
-        })
-      }
-    },
-    impDashboard() {
-      // 进行创建
-      let data = this.dashboardForm.content
-      data['title'] = this.dashboardForm.addDashboardName
-
-      _exists(data).then((res) => {
-        if (res.data.flag) {
-          // 表示已存在是否要覆盖还是新建
-          this.impDashboardDialog = true
-        } else {
-          // 新建
-          this.impDashboardDialogOk('')
-        }
-      })
-    },
-    impDashboardDialogCancel() {
-      this.impDashboardDialog = false
-    },
-    impDashboardDialogOk(optSet) {
-      let data = this.dashboardForm.content
-      data['title'] = this.dashboardForm.addDashboardName
-      data['optSet'] = optSet
-
-      _impDashboard(data).then((res) => {
-        if (this.$refs.dashboardForm) {
-          this.$refs.dashboardForm.clearValidate()
-        }
-        this.impDashboardDialog = false
-        this.showAddDashboardDialog = false
-        this.dashboardForm.content = null
-        this.fileList = []
-        let po = res.data.item || {}
-        if (po && po.id) {
-          if (this.compId === '' || this.compId === po.id) {
-            // 刷新列表 以及重新加载当前页
-
-            this.onldyDashboardList()
-            setTimeout(() => {
-              this.selectDashboard(this.activeDashboardIndex, po, true)
-            }, 500)
-          } else {
-            this.onldyDashboardList()
-          }
-        } else {
-          this.onldyDashboardList()
-        }
-      })
-    },
-    cancelAddDashboard() {
-      this.dashboardForm.addDashboardName = ''
-      this.dashboardForm.content = null
-      this.showAddDashboardDialog = false
-      this.fileList = []
-      this.$refs.dashboardForm.clearValidate('addDashboardName')
-    },
-    renameDashboard(index, item) {
-      // 重命名
-      if (this.$refs.dashboardForm) {
-        this.$refs.dashboardForm.clearValidate()
-      }
-      this.isRenameDialog = true
-      this.showAddDashboardDialog = true
-      this.dashboardForm.addDashboardName = item.title
-      this.renameIndex = index
-      let popver = this.$refs.popoverRightMenu
-      if (popver && popver.length > 0) {
-        popver[index].doClose()
-      }
-    },
-    async beforeDelete(index, item) {
-      let data = {
-        id: item.id,
-      }
-      let popver = this.$refs.popoverRightMenu
-      if (popver && popver.length > 0) {
-        popver[index].doClose()
-      }
-      _canDeleteDashboard(data).then((res) => {
-        if (res.data.item === -1) {
-          this.$alert(
-            this.$t('dashboard.dashboardhasresultconfirm'),
-            this.$t('title.alert'),
-            {
-              confirmButtonText: this.$t('common.confirm'),
-              type: 'warning',
-            }
-          )
-            .then(() => {
-              this.$message({
-                type: 'info',
-                message: this.$t('action.cancelDelete'),
-              })
-            })
-            .catch(() => {
-              this.$message({
-                type: 'info',
-                message: this.$t('action.cancelDelete'),
-              })
-            })
-        } else if (res.data.item === 0) {
-          this.$alert(
-            this.$t('dashboard.worksheethasresultconfirm'),
-            this.$t('title.alert'),
-            {
-              confirmButtonText: this.$t('common.confirm'),
-              type: 'warning',
-            }
-          )
-            .then(() => {
-              this.$message({
-                type: 'info',
-                message: this.$t('action.cancelDelete'),
-              })
-            })
-            .catch(() => {
-              this.$message({
-                type: 'info',
-                message: this.$t('action.cancelDelete'),
-              })
-            })
-        } else if (res.data.item === 1) {
-          this.$confirm(
-            this.$t('dashboard.deletedashboardconfirm'),
-            this.$t('dashboard.tips'),
-            {
-              confirmButtonText: this.$t('common.confirm'),
-              cancelButtonText: this.$t('common.cancel'),
-              type: 'warning',
-            }
-          )
-            .then(() => {
-              this.deleteDashboard(index, item)
-            })
-            .catch(() => {
-              this.$message({
-                type: 'info',
-                message: this.$t('dashboard.canceldelete'),
-              })
-            })
-        }
-      })
-    },
-    deleteDashboard(index, item) {
-      // 删除
-      let data = {
-        id: item.id,
-      }
-
-      _deleteDashboard(data).then((res) => {
-        if (res.data.code === 200) {
-          this.$message({
-            type: 'success',
-            duration: 2 * 1000,
-            message: this.$t('action.deleteSuccess'),
-          })
-        }
-        this.activeDashboardIndex = 0
-        this.getDashboardList()
-      })
-    },
     expDashboard(index, item) {
       let data = _exportDashboardData(item.id)
       if (!data) {
@@ -1572,43 +683,6 @@ export default {
         document.body.removeChild(link)
       }, 1000)
     },
-    copyDashboard(index, item) {
-      // copy
-      if (this.$refs.copydashboardForm) {
-        this.$refs.copydashboardForm.clearValidate()
-      }
-      this.showCopyDashboardDialog = true
-      this.copydashboardForm.addDashboardName = ''
-      this.copyIndex = index
-      let popver = this.$refs.popoverRightMenu
-      if (popver && popver.length > 0) {
-        popver[index].doClose()
-      }
-    },
-    okCopyDashboard() {
-      this.$refs.copydashboardForm.validate((valid) => {
-        if (valid) {
-          let data = {
-            id: this.dashboardList[this.copyIndex].id,
-            title: this.copydashboardForm.addDashboardName,
-            projectId: this.dashboardList[this.copyIndex].projectId,
-          }
-          _copyDashboard(data).then((res) => {
-            this.copydashboardForm.addDashboardName = ''
-            this.activeDashboardIndex = 0
-            this.$route.query.dashboardId = ''
-            this.showCopyDashboardDialog = false
-            this.getDashboardList()
-          })
-        } else {
-          return false
-        }
-      })
-    },
-    cancelCopyDashboard() {
-      this.copydashboardForm.addDashboardName = ''
-      this.showCopyDashboardDialog = false
-    },
     // 选择仪表板
     async selectDashboard(index, item, fr, flag) {
       let tt = document
@@ -1625,15 +699,6 @@ export default {
         if(this.$refs.watermarker){
         this.$refs.watermarker.elChanged(this.$refs.gridLayoutWarp)
         }
-        let arr = this.$refs.popoverRightMenu
-        if (arr && arr.length) {
-          for (let i = 0; i < arr.length; i++) {
-            if (i !== index) {
-              arr[i].doClose()
-            }
-          }
-        }
-
         this.activeDashboardIndex = index
         this.activeDashboardName =
           this.dashboardList[this.activeDashboardIndex].title || ''
@@ -1664,8 +729,11 @@ export default {
             }
             if (this.chartLayout.length > 0) {
               this.chartLayout.forEach((item, index) => {
-                if (item.content && item.content.length > 0) {
-                  item.content = JSON.parse(item.content)
+                if (item.content) {
+                  // 本地缓存里单元格 content 是对象，旧数据是 JSON 字符串，两种都要认
+                  if (typeof item.content === 'string') {
+                    item.content = JSON.parse(item.content)
+                  }
                   item.i = index
                 }
                 item.jsfragment =
@@ -1813,58 +881,6 @@ export default {
   ::v-deep .el-popover {
     z-index: 1000000;
   }
-  .el-aside {
-    .dashboard_add {
-      display: flex;
-      border-bottom: 1px solid #dcdee1;
-      justify-content: space-between;
-      align-items: center;
-      box-sizing: border-box;
-      padding: 0px 10px;
-      height: 40px;
-    }
-    .el-dialog__wrapper {
-      .el-dialog {
-        width: 600px;
-      }
-    }
-    .dashboard_list {
-      box-sizing: border-box;
-      height: calc(100% - 40px);
-      .search_warp {
-        width: 100%;
-        text-align: center;
-        padding: 5px 0;
-      }
-      .dashboard_item {
-        background-color: #e8eaed;
-        height: 35px;
-        line-height: 35px;
-        display: flex;
-        justify-content: space-between;
-        align-items: center;
-        box-sizing: border-box;
-        padding: 0px 10px;
-        cursor: pointer;
-        .dashboard_item_title {
-          overflow: hidden;
-          white-space: nowrap;
-          text-overflow: ellipsis;
-        }
-      }
-      .active_dashboard {
-        background: #dcdee1;
-      }
-      .active_dashboard::before {
-        content: '';
-        width: 3px;
-        height: inherit;
-        background: #409fff;
-        margin-left: -10px;
-        position: absolute;
-      }
-    }
-  }
   .el-main {
     padding: 0;
     overflow: hidden;
@@ -1910,32 +926,8 @@ export default {
     }
   }
 }
-.dashboardtitle {
-  font-size: 14px;
-  color: #333435;
-  letter-spacing: 0;
-}
-.popoveritem {
-  height: 32px;
-  line-height: 32px;
-}
-.dashboard_item_func {
-  color: #333435 !important;
-  cursor: pointer;
-  font-size: 12px;
-  &:hover {
-    color: #4b6eef !important;
-  }
-}
-
 .btn {
   height: 32px;
   font-size: 14px;
-}
-</style>
-<style>
-.mypopover {
-  min-width: 118px;
-  padding: 4px 16px;
 }
 </style>

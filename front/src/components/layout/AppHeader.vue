@@ -1,18 +1,5 @@
 <template>
   <div class="applayout-header">
-    <div class="applayout-header-left">
-      <span class="projects">
-        <projects></projects>
-      </span>
-      <el-button
-        size="mini"
-        @click="clickFoldBtn"
-        type="text"
-        :icon="showAside ? 'el-icon-s-fold' : 'el-icon-s-unfold'"
-        class="fold-button"
-      >
-      </el-button>
-    </div>
     <el-menu
       ref="elMenu"
       unique-opened
@@ -40,7 +27,6 @@
 </template>
 
 <script>
-import Projects from '@/components/Projects'
 import { MessageBox } from 'element-ui'
 
 export default {
@@ -48,11 +34,7 @@ export default {
   data() {
     return {
       activeIndex: '/',
-      showAside: this.$store.state.dashboard.showAside,
     }
-  },
-  components: {
-    Projects,
   },
   watch: {
     '$route.path': {
@@ -89,14 +71,6 @@ export default {
     this.activeIndex = route
   },
   methods: {
-    clickFoldBtn() {
-      this.showAside = !this.showAside
-      sessionStorage.setItem('showAside', this.showAside)
-      this.$store.commit(
-        'SET_SHOWASIDE',
-        JSON.parse(sessionStorage.getItem('showAside'))
-      )
-    },
     buildPath() {
       let route = this.$route.fullPath || '/'
       const index = route.indexOf('?')
@@ -141,41 +115,6 @@ export default {
   font-weight: bold;
   position: relative;
   color: #333435;
-  .applayout-header-left {
-    display: flex;
-    width: 350px;
-    height: 50px;
-    margin: 0;
-    padding: 0;
-    position: absolute;
-    top: 0;
-    left: 0;
-    align-items: center;
-    text-align: left;
-    font-size: 15px;
-    .logo {
-      width: 200px;
-      height: 100%;
-    }
-    .fold-button {
-      border: none;
-      font-size: 28px;
-      position: absolute;
-      right: 110px;
-      z-index: 999;
-    }
-    .projects {
-      top: 0;
-      width: 200px;
-      margin-left: 0px;
-      padding-left: 10px;
-      position: absolute;
-      left: 0px;
-      z-index: 1;
-      color: #fff;
-      background-color: #304156 !important;
-    }
-  }
   .header-nav-menu {
     display: flex;
     justify-content: center;
@@ -198,8 +137,5 @@ export default {
   color: rgba(0, 0, 0, 0.65) !important;
   font-weight: 400;
   letter-spacing: 0;
-}
-.fold-button {
-  color: rgba(0, 0, 0, 0.65);
 }
 </style>

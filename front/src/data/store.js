@@ -79,52 +79,6 @@ export function updateDashboard(id, patch) {
   return clone(list[i])
 }
 
-export function deleteDashboard(id) {
-  seed()
-  write(
-    KEY_DASH,
-    read(KEY_DASH, []).filter((d) => d.id !== id)
-  )
-  // 级联删掉挂在该大屏下的组件
-  let sheets = read(KEY_SHEET, {})
-  Object.keys(sheets).forEach((sid) => {
-    if (sheets[sid].dashboardId === id) {
-      delete sheets[sid]
-    }
-  })
-  write(KEY_SHEET, sheets)
-  return true
-}
-
-export function copyDashboard(id, title) {
-  let src = getDashboard(id)
-  if (!src) {
-    return null
-  }
-  let copy = insertDashboard(
-    Object.assign({}, src, { id: '', title: title || src.title + ' 副本' })
-  )
-  // 连同组件记录一起复制，并换新 id
-  let sheets = read(KEY_SHEET, {})
-  let newContent = []
-  try {
-    newContent = JSON.parse(src.content || '[]')
-  } catch (e) {
-    newContent = []
-  }
-  newContent.forEach((cell) => {
-    let old = sheets[cell.workSheetId]
-    if (!old) {
-      return
-    }
-    let nid = uid('sheet')
-    sheets[nid] = { id: nid, dashboardId: copy.id, content: old.content, jsfragment: old.jsfragment || '' }
-    cell.workSheetId = nid
-  })
-  write(KEY_SHEET, sheets)
-  return updateDashboard(copy.id, { content: JSON.stringify(newContent) })
-}
-
 // ---------- 组件（worksheet） ----------
 
 function sheetCells(dashboardId) {
