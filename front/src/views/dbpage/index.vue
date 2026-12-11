@@ -43,12 +43,9 @@ import storage from '@/utils/storage'
 import { exportXls } from '@/utils/exportXls.js'
 import { Loading } from 'element-ui'
 import JsPDF from 'jspdf'
-import { InteractWs } from '@/utils/interactWs.js'
 import printJS from 'print-js'
-import { exportOfd } from '@/views/components/sharemore/expdata.js'
 import drawMixin from '@/mixin/drawMixin'
 import { cloneDeep } from 'lodash'
-import { DcStJs } from '@/utils/DcStJs.js'
 
 export default {
   name: 'dbpage',
@@ -66,7 +63,6 @@ export default {
       jsfragment: '{}',
       keykey: 1,
       keykey1: 1,
-      dcStJs: null,
       dcStData: {},
     }
   },
@@ -151,16 +147,6 @@ export default {
       false
     )
 
-    let wsopen = getUrlParam('wsopen')
-    if (wsopen) {
-      window.g.$interactWs = new InteractWs(function (data) {
-        self.callbackWs(data)
-      })
-    }
-    if (this.dcStJs) {
-      this.dcStJs.close()
-    }
-    this.dcStJs = new DcStJs(storage.getItem(storage.CLIENTID))
   },
   mounted() {
     this.refreshPage()
@@ -177,38 +163,10 @@ export default {
         a.setAttribute('style', 'background-image:none;')
       }
     }
-    if (window.g.$interactWs) {
-      window.g.$interactWs.close()
-      window.g.$interactWs = null
-    }
     document.body.removeAttribute('theme')
     $(document.body).removeClass('dcgray')
-    if (this.dcStJs) {
-      this.dcStJs.close()
-    }
   },
   methods: {
-    reportStData() {
-      let curPo = storage.getItemObj(storage.CUR_PO) || {}
-      let t = this.t
-      if (!t) {
-        t = getUrlParam('t') || ''
-      }
-      this.dcStData = {
-        path: this.$route.path + '?t=' + t + '&d=' + this.d,
-        userid: curPo.id,
-        username: curPo.username,
-        pageType: 'dvi',
-        compType: 1,
-        t: t,
-        d: this.d,
-        title: document.title,
-        starttimestamp: new Date().getTime(),
-        clientId: storage.getItem(storage.CLIENTID),
-      }
-
-      this.dcStJs.report(this.dcStData)
-    },
     refreshPage(dd, vgfs) {
       this.keykey1++
       this.keykey++
@@ -285,7 +243,6 @@ export default {
       scrollIntoElement(
         this.$route.query.anchorPoint || getUrlParam('anchorPoint')
       )
-      this.reportStData()
     },
     initW() {
       let baseWidth = 0
@@ -319,15 +276,6 @@ export default {
         header: '',
       }
       printJS(option)
-    },
-    callbackWs(data) {
-      let param = {
-        forcerefresh: true,
-        dashboardId: this.d,
-        emitKey: 'callbackWs',
-        data: data,
-      }
-      bus.$emit('interactionClickEvent', param)
     },
     exportIMAGE(fullPage, filename) {
       let loadingInstance = null
@@ -523,13 +471,7 @@ export default {
           if (!filename.endsWith('.pdf')) {
             filename += '.pdf'
           }
-          if (type) {
-            let base64 = doc.output('datauristring')
-            let data = { name: filename, base64: base64 }
-            exportOfd(data)
-          } else {
-            doc.save(filename)
-          }
+          doc.save(filename)
           doc = null
         })
         .catch((e) => {

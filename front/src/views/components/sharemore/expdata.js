@@ -2,7 +2,6 @@ import domtoimage from 'dom-to-image'
 import themeFacade from '@/utils/themeFacade'
 import { Loading } from 'element-ui'
 import { imageLoad } from '@/utils/index'
-import ofd from '@/api/ofd'
 
 export function exportImage(defaultOption) {
   let option = {
@@ -89,52 +88,4 @@ export function exportImage(defaultOption) {
       }, 1000)
       closeLoading()
     })
-}
-
-export function exportOfd(data) {
-  const options = {
-    target: document.body,
-    text: '',
-    lock: true,
-    fullscreen: true,
-    spinner: 'none',
-    background: 'rgba(0,0,0,0)',
-  }
-  let loadingInstance = null
-
-  function showLoading() {
-    loadingInstance = Loading.service(options)
-  }
-
-  function closeLoading() {
-    if (loadingInstance) {
-      loadingInstance.close()
-      loadingInstance = null
-    }
-  }
-  showLoading()
-  ofd._pdf2ofd(data).then((res) => {
-    let value = res.data || []
-    let name = data.name || ''
-    let index = name.lastIndexOf('.pdf')
-    if (index > 0) {
-      name = name.substring(0, index)
-    }
-    if (!name) {
-      name = new Date().getTime() + ''
-    }
-    let fileName = name + '.ofd'
-    let blob = new Blob([value], { type: 'application/octet-stream' })
-    let downloadElement = document.createElement('a')
-    let href = window.URL.createObjectURL(blob)
-    downloadElement.href = href
-    downloadElement.download = fileName
-    document.body.appendChild(downloadElement)
-    downloadElement.click()
-    setTimeout(() => {
-      document.body.removeChild(downloadElement)
-      window.URL.revokeObjectURL(href)
-    }, 1000)
-    closeLoading()
-  })
 }

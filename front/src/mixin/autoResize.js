@@ -2,10 +2,8 @@
 import { debounce, observerDomResize } from './index'
 import { getUrlParam, downloadExcelData, sizeFilter } from '@/utils/index'
 import storage from '@/utils/storage.js'
-import commandService from '@/api/command.js'
 import bus from '@/utils/bus'
 import service from '@/api/data.js'
-import axios from 'axios'
 import dataService from '@/api/data'
 import { formatDate, strToTime } from '@/utils/commonDate.js'
 import printJS from 'print-js'
@@ -395,7 +393,6 @@ export default {
       downloadExcelData(data, filename)
     },
     dataFilter(data) {
-      service.source = axios.CancelToken.source()
       if(!data){
         data = {}
       }
@@ -426,15 +423,14 @@ export default {
       }
     },
     ajaxCommand(data, callback, callbackParam) {
-      commandService._execute(data).then((res) => {
-        if (callback) {
-          if (callbackParam) {
-            callback(res.data, callbackParam)
-          } else {
-            callback(res.data)
-          }
+      // 命令执行依赖服务端，纯前端无命令服务，直接回调空结果
+      if (callback) {
+        if (callbackParam) {
+          callback({}, callbackParam)
+        } else {
+          callback({})
         }
-      })
+      }
     },
     findValueByName(name, values, gfs, vgfs) {
       if (values) {
@@ -656,12 +652,6 @@ export default {
           }
         }
       } catch (e) {}
-
-      let po = storage.getItemObj(Storage.CUR_PO)
-      if (po && po.ssoToken) {
-        let item = { name: 'dcSsoToken', value: po.ssoToken }
-        items.push(item)
-      }
 
       let params = { varname: '_', items: items }
       return [params]

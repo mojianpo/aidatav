@@ -7,28 +7,8 @@
           hideImagePdf === false && defExportAble && compId && compType === 1
         "
       >
-        <el-button type="text" v-preventReClick @click="exportDashboard(1)">{{
-          $t('dashboardPlate.exportofd')
-        }}</el-button>
-      </div>
-      <div
-        class="sharemore-button"
-        v-if="
-          hideImagePdf === false && defExportAble && compId && compType === 1
-        "
-      >
         <el-button type="text" v-preventReClick @click="exportDashboard(0)">{{
           $t('dashboardPlate.exportpdf')
-        }}</el-button>
-      </div>
-      <div
-        class="sharemore-button"
-        v-if="
-          hideImagePdf === false && defExportAble && compId && compType === 2
-        "
-      >
-        <el-button type="text" v-preventReClick @click="exportStoryboard(1)">{{
-          $t('dashboardPlate.exportofd')
         }}</el-button>
       </div>
       <div
@@ -134,15 +114,6 @@
           >{{ $t('dashboardPlate.exportimage') }}</el-button
         >
       </div>
-      <div
-        class="sharemore-button"
-        :class="panjiClass"
-        v-if="compId && compId !== '' && mode === 'manage'"
-      >
-        <el-button type="text" slot="reference" @click="shareOptionDialog">{{
-          $t('dashboardPlate.shareurl')
-        }}</el-button>
-      </div>
       <span slot="reference">
         <template v-if="iconAble === true">
           <div slot="content">{{ $t('common.share') }}</div>
@@ -156,18 +127,6 @@
           >{{ $t('common.share') }}</el-button
         >
       </span>
-      <div
-        class="sharemore-button"
-        :class="panjiClass"
-        v-if="compId && compId !== '' && mode === 'edit'"
-      >
-        <el-button
-          type="text"
-          slot="reference"
-          @click="shareEditOptionDialog"
-          >{{ $t('dashboardPlate.shareurl') }}</el-button
-        >
-      </div>
       <span slot="reference">
         <template v-if="iconAble === true">
           <div slot="content">{{ $t('common.share') }}</div>
@@ -429,7 +388,6 @@
 
 <script>
 import JsPDF from 'jspdf'
-import { _insertResult, _insertEditResult } from '@/api/result'
 import {
   randomStr,
   imageLoad,
@@ -438,7 +396,6 @@ import {
 } from '@/utils/index'
 import domtoimage from 'dom-to-image'
 import themeFacade from '@/utils/themeFacade'
-import { exportOfd } from '@/views/components/sharemore/expdata.js'
 import Decimal from 'decimal.js'
 import QRCode from 'qrcodejs2'
 import storage from '@/utils/storage'
@@ -737,13 +694,7 @@ export default {
               pdf.rect(0, position, imgWidth, pageHeight * 10, 'F')
             }
           }
-          if (type) {
-            let base64 = pdf.output('datauristring')
-            let data = { name: title, base64: base64 }
-            exportOfd(data)
-          } else {
-            pdf.save(title + '.pdf')
-          }
+          pdf.save(title + '.pdf')
           pdf = null
           closeLoading()
         })
@@ -983,13 +934,7 @@ export default {
         }
       }
 
-      if (type) {
-        let base64 = pdf.output('datauristring')
-        let data = { name: title, base64: base64 }
-        exportOfd(data)
-      } else {
-        pdf.save(title + '.pdf')
-      }
+      pdf.save(title + '.pdf')
       pdf = null
     },
     _exportStoryboard(pageDatas, type) {
@@ -1104,13 +1049,7 @@ export default {
         }
       }
 
-      if (type) {
-        let base64 = pdf.output('datauristring')
-        let data = { name: title, base64: base64 }
-        exportOfd(data)
-      } else {
-        pdf.save(title + '.pdf')
-      }
+      pdf.save(title + '.pdf')
       pdf = null
     },
     shareOptionDialog() {
@@ -1331,99 +1270,10 @@ export default {
       this.showEditShareDashboardDialog = false
     },
     creatShare() {
-      this.viewucp = false
-      let data = {
-        compId: this.compId,
-        title: this.sharetitle,
-        periodValue: this.shareDashboardForm.periodValue,
-        permType: this.shareDashboardForm.permType,
-        compType: this.compType,
-      }
-      this.$emit('shareAction', this.compId)
-      if (this.shareDashboardForm.permType === 0) {
-        data.command = randomStr(4)
-      } else {
-        data.command = ''
-      }
-      data.url = '/sharepage'
-      data.id = this.shareDashboardForm.id
-      data.ap = this.ap
-      this.shareDashboardForm.command = data.command
-      _insertResult(data).then((res) => {
-        let tem = res.data.item
-        this.shareDashboardForm.url = tem.url
-        this.shareDashboardForm.id = tem.id
-
-        this.createQrCode(this.buildUrl())
-      })
+      this.cancelShare()
     },
     async creatEditShare() {
-      this.shareDisabled = true
-      let data = {
-        compId: this.compId,
-        title: this.sharetitle,
-        periodValue: this.shareEditDashboardForm.periodValue,
-        permType: this.shareEditDashboardForm.permType,
-        compType: this.compType,
-        content: JSON.stringify(this.dashContent),
-        groupId: this.groupId,
-      }
-
-      this.$emit('shareAction', this.compId)
-      if (this.shareEditDashboardForm.permType === 0) {
-        data.command = randomStr(4)
-      } else {
-        data.command = ''
-      }
-      // data.url = '/previewpage'
-      data.id = this.shareEditDashboardForm.id
-      data.ap = this.ap
-      this.shareEditDashboardForm.command = data.command
-      _insertEditResult(data)
-        .then((res) => {
-          let tem = res.data.item
-          let baseUrl = window.g.vue_app_url // 获取URL
-          // 使用正则表达式匹配域名部分是否存在端口和 IP
-          const regex = /^(?:https?:\/\/)?([\w.-]+)(?::\d+)?/
-          const matches = baseUrl.match(regex)
-          if (!matches) {
-            // 如果没有匹配到端口和 IP，则获取当前浏览器的 IP 和端口，并拼接在 AI URL 前面
-            const currentUrl = window.location.origin // 获取当前网页的基本 URL（包含协议、主机名和端口号）
-            baseUrl = currentUrl + baseUrl
-          }
-          // 192.168.0.74:8888/datacool-dvc/dvi/index.html?groupId=default#/previewpage?d=fc06831a841c45d78bda9b360f0aae33&t=bes&groupId=default&c=2GY2
-          this.shareEditDashboardForm.url =
-            baseUrl +
-            '/index.html?groupId=' +
-            this.groupId +
-            '#/previewpage?' +
-            'd=' +
-            tem.id +
-            '&t=' +
-            this.$route.query.t +
-            // '&groupId=' +
-            // this.groupId +
-            ''
-          this.shareEditDashboardForm.id = tem.id
-          console.log('window.g.vue_app_url', window.g.vue_app_url)
-          console.log('baseUrl', baseUrl)
-          this.createQrCode(this.buildEditUrl())
-          // this.showEditShareDashboardDialog = false
-          this.$message({
-            type: 'success',
-            duration: 2 * 1000,
-            message: this.$t('dashboardPlate.shareSuccess'),
-          })
-          this.shareDisabled = false
-          this.viewucp = false
-        })
-        .catch((e) => {
-          this.$message({
-            type: 'error',
-            duration: 2 * 1000,
-            message: this.$t('action.execFail'),
-          })
-        })
+      this.cancelEditShare()
     },
     cancelShare(done) {
       this.showShareDashboardDialog = false
