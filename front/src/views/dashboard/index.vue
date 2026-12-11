@@ -111,25 +111,6 @@
             ></bes-grid-layout>
           </max-ruler>
         </div>
-        <div
-          class="preview_warp"
-          v-if="showPreview"
-          :style="{ backgroundColor: previewBackgroundColor }"
-        >
-          <div
-            class="preview_grid_warp"
-            :theme="currentThemeId"
-            :compId="compId"
-            ref="preview_grid_warp"
-          >
-            <drag-grid-layout
-              :chartLayout="chartLayout"
-              ref="gridLayoutPreview"
-              :drag="false"
-            >
-            </drag-grid-layout>
-          </div>
-        </div>
       </el-main>
     </el-container>
     <bes-pick-dsdata />
@@ -152,15 +133,11 @@ import Themes from '@/components/Themes/index.vue'
 import DashboardConfig from '@/components/DashboardConfig/index.vue'
 import Watermarker from '@/components/Watermarker/index.vue'
 import BesGridLayout from '@/components/GridLayout/index.vue'
-import DragGridLayout from '@/components/GridLayout/DragGridLayout.vue'
-import themeFacade from '@/utils/themeFacade'
 import {
   getUrlParam,
   hasPermission,
   formatBg,
-  autoplayAnimate,
 } from '@/utils/index'
-import { Message } from 'element-ui'
 import BesPickDsdata from '@/views/editchart/data/PickDsdata.vue'
 import storage from '@/utils/storage'
 import $ from 'jquery'
@@ -174,7 +151,6 @@ export default {
       presetLines: [],
       loading: false,
       drawer: false,
-      showPreview: false,
       watermarkerSetting: {},
       disabledDrill: true,
       curItem: {
@@ -202,11 +178,6 @@ export default {
       } else {
         return ''
       }
-    },
-    previewBackgroundColor() {
-      let themeId = this.currentThemeId
-
-      return themeFacade[themeId].dashboardbg
     },
     currentThemeId() {
       if (
@@ -289,7 +260,6 @@ export default {
     // 去除在body上增加样式名称
     document.body.removeAttribute('theme')
     $('div.grid_warp').removeClass('dcgray')
-    $('div.preview_grid_warp').removeClass('dcgray')
   },
   created() {
     storage.removeItem(storage.VGFS)
@@ -320,12 +290,6 @@ export default {
     }, 100)
 
     this.getDashboardList()
-    document.addEventListener('keyup', (e) => {
-      if (e.key === 'Escape' && this.showPreview === true) {
-        this.showPreview = false
-        this.$refs.watermarker.notifyChange()
-      }
-    })
     this.$store.commit('SET_DATACHANGED', false)
   },
   watch: {
@@ -515,49 +479,27 @@ export default {
         })
       }
     },
+    // 预览 = 新标签打开这个仪表板的运行界面，地址带上看板 id 和名称
     previewDashboard() {
       if (this.activeDashboardIndex < 0) {
         return
       }
-      let dataChanged = this.$store.state.dashboard.dataChanged
-      if (dataChanged) {
-        this.chartLayout = JSON.parse(
-          JSON.stringify(this.$store.state.dashboard.newLayoutList)
-        )
-        this.chartLayout.forEach((e) => {
-          e.jsfragment =
-            this.dashboardList[this.activeDashboardIndex].jsfragment
+      // 运行界面读的是保存后的本地缓存，没保存先提醒，别让人对着旧画面找改动
+      if (this.$store.state.dashboard.dataChanged) {
+        this.$message({
+          type: 'error',
+          message: this.$t('action.dashboardChangedNoSave'),
         })
-        this.jsfragment =
-          this.dashboardList[this.activeDashboardIndex].jsfragment
-        // 预览
-        this.showPreview = true
-        setTimeout(() => {
-          this.refreshJsfragment()
-          this.$refs.watermarker.tmpChange(this.$refs.preview_grid_warp)
-          let msg = this.$t('action.escExitFullScreen')
-
-          Message({
-            message: msg,
-            type: 'info',
-            duration: 2 * 1000,
-          })
-        }, 300)
-      } else {
-        // 预览
-        this.showPreview = true
-        setTimeout(() => {
-          this.refreshJsfragment()
-          this.$refs.watermarker.tmpChange(this.$refs.preview_grid_warp)
-          let msg = this.$t('action.escExitFullScreen')
-
-          Message({
-            message: msg,
-            type: 'info',
-            duration: 2 * 1000,
-          })
-        }, 300)
+        return
       }
+      let route = this.$router.resolve({
+        path: '/dbpage',
+        query: {
+          d: this.compId,
+          dashboardName: this.activeDashboardName,
+        },
+      })
+      window.open(route.href, '_blank')
     },
     saveDashboard() {
       this.loading = true
@@ -735,7 +677,6 @@ export default {
             $('div[compId]').css('background-image', '')
           }
           let bgColor = ''
-          let videoUrl = ''
           let bgVideoUrl = ''
           let ceilHeight = ''
           let iframeUrl = ''
@@ -743,7 +684,6 @@ export default {
 
           if (jsfragment.config) {
             bgColor = jsfragment.config.bgColor || ''
-            videoUrl = jsfragment.config.videoUrl || ''
             bgVideoUrl = jsfragment.config.bgVideoUrl || ''
             ceilHeight = jsfragment.config.ceilHeight || ''
             iframeUrl = jsfragment.config.iframeUrl || ''
@@ -786,16 +726,10 @@ export default {
             $('.dashboard_iframe_obj').attr('src', '')
             $('.dashboard_iframe_obj').css('display', 'none')
           }
-          if (this.showPreview) {
-            autoplayAnimate(videoUrl)
-          }
-
           if (dyGray) {
             $('div.grid_warp').addClass('dcgray')
-            $('div.preview_grid_warp').addClass('dcgray')
           } else {
             $('div.grid_warp').removeClass('dcgray')
-            $('div.preview_grid_warp').removeClass('dcgray')
           }
         } else {
           $('div.page').css('background-image', '')
@@ -812,7 +746,6 @@ export default {
   },
   components: {
     BesGridLayout: BesGridLayout,
-    DragGridLayout: DragGridLayout,
     ChartList: ChartList,
     sharemore,
     Themes,
@@ -854,26 +787,6 @@ export default {
       overflow-x: hidden;
       height: calc(100% - 45px);
       padding: 15px 0px 0px 15px;
-    }
-    .preview_warp {
-      position: fixed;
-      top: 0;
-      bottom: 0;
-      left: 0;
-      right: 0;
-      z-index: 1000;
-      .preview_grid_warp {
-        height: 100%;
-        overflow: auto;
-      }
-      .close_btn {
-        position: absolute;
-        top: 0px;
-        right: 15px;
-        font-size: 30px;
-        color: #333;
-        z-index: 999;
-      }
     }
   }
 }

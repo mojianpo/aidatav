@@ -2574,6 +2574,7 @@ export default {
     cancelKeep: '已取消保存',
     escExitFullScreen: '按ESC退出全屏!',
     leavePageDataNoSave: '有数据还未进行保存，确认是否要离开?',
+    dashboardChangedNoSave: '仪表板有修改，请先保存',
     deletedsdataMessage: '是否确认删除已有业务数据?',
     nofiletype: '请先选择文件类型!',
     exisnullcheck: '请完善告警配置项!',
