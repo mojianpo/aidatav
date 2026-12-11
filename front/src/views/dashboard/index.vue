@@ -79,15 +79,6 @@
             <template v-if="hasPermission(['sys:project:visualdesign'])">
               <span style="display: inline-block; margin-right: 12px">
                 <el-button
-                  class="btn iconfont bes-fangwen"
-                  @click="saveKuaizhao"
-                  >{{ $t('common.snapshotsave') }}</el-button
-                >
-              </span>
-            </template>
-            <template v-if="hasPermission(['sys:project:visualdesign'])">
-              <span style="display: inline-block; margin-right: 12px">
-                <el-button
                   class="btn iconfont bes-baocun1"
                   @click="saveDashboard"
                   >{{ $t('common.save') }}</el-button
@@ -154,7 +145,6 @@ import {
   _exportDashboardData,
 } from '@/api/dashboard'
 
-import { saveSnapshot } from '@/views/controller/snapshotdata'
 import charts from '@/components/ChartList/charts'
 import sharemore from '../components/sharemore'
 import ChartList from '@/components/ChartList/index.vue'
@@ -452,7 +442,7 @@ export default {
         )
       }
     },
-    getDashboardList(autoSaveSnapshot) {
+    getDashboardList() {
       this.$store.commit('SET_ACTIVE_DASHBOARD_ITEM', null)
       this.$store.commit('SET_DATACHANGED', false)
       // 只载入 URL 上 dashboardId 指定的那一份本地缓存，没有就按这个 id 现建一份；
@@ -568,45 +558,6 @@ export default {
           })
         }, 300)
       }
-    },
-    saveKuaizhao() {
-      this.loading = true
-      if (this.activeDashboardIndex < 0 || this.dashboardList.length === 0) {
-        return
-      }
-      const options = {
-        text: '',
-        fullscreen: true,
-        background: 'rgba(0,0,0,0)',
-      }
-      this.loadingui = this.$loading(options)
-
-      let compId = this.dashboardList[this.activeDashboardIndex].id || ''
-      let compType = 1
-      let dom = this.$refs.gridLayoutWarp
-      saveSnapshot(
-        compId,
-        compType,
-        dom,
-        this.dashboardList[this.activeDashboardIndex].themeId
-      )
-        .then((res) => {
-          this.$message({
-            message: this.$t('action.savesnapshotSuccess'),
-            duration: 2 * 1000,
-            type: 'success',
-          })
-          if (this.loadingui && this.loadingui.close) {
-            this.loadingui.close()
-          }
-          this.loading = false
-        })
-        .catch(() => {
-          if (this.loadingui && this.loadingui.close) {
-            this.loadingui.close()
-          }
-          this.loading = false
-        })
     },
     saveDashboard() {
       this.loading = true
