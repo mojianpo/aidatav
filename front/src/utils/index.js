@@ -1339,17 +1339,7 @@ export function getMarkData(obj, data, type) {
 }
 
 export function hasPermission(ps) {
-  if (!ps || ps.length === 0) {
-    return true
-  }
-  let permissions = storage.getItem('permissions')
-  for (let i of ps) {
-    if (permissions && permissions.includes(i)) {
-      return true
-    }
-  }
-
-  return false
+  return true
 }
 
 export function fieldNameIsOk(fieldName) {

@@ -7,7 +7,6 @@ import i18n from './lang'
 import focus from '@/directive/focus'
 import wave from '@/directive/waves'
 import './icons'
-import permissions from '@/directive/permission'
 import preventReClicks from '@/directive/preventReClick'
 import ExportData from '@/components/ExportData' // simulation data
 import More from '@/components/More' // 标题更多
@@ -24,14 +23,12 @@ const install = function (Vue) {
   let exportData = Vue.component('export-data', ExportData)
   let more = Vue.component('more', More)
   let focuss = Vue.directive('focus', focus)
-  let permission = Vue.directive('permission', permissions)
   let preventReClick = Vue.directive('preventReClick', preventReClicks)
   return {
     waves,
     exportData,
     more,
     focuss,
-    permission,
     preventReClick,
   }
 }

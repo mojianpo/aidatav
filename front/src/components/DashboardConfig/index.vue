@@ -19,14 +19,6 @@
         <div class="dashboard-panel">
           <div class="bg">
             <el-form label-width="125px" label-position="left">
-              <el-form-item :label="$t('dashboardconfig.authAble')">
-                <el-switch
-                  v-model="authAble"
-                  active-color="#4B6EEF"
-                  active-text=""
-                  @change="videoConfigChanged"
-                ></el-switch>
-              </el-form-item>
               <el-form-item :label="$t('dashboardconfig.dyGray')">
                 <el-switch
                   v-model="dyGray"
@@ -474,7 +466,6 @@ export default {
       iframeUrl: '',
       bgColor: '',
       bgVideoUrl: '',
-      authAble: false,
       dyGray: false,
       bg: '',
       curJsfragment: {
@@ -807,7 +798,6 @@ export default {
       this.bg = this.curJsfragment.bg || ''
       this.videoUrl = this.curJsfragment.config.videoUrl || ''
       this.iframeUrl = this.curJsfragment.config.iframeUrl || ''
-      this.authAble = this.curJsfragment.config.authAble || false
       this.dyGray = this.curJsfragment.config.dyGray || false
 
       this.bgColor = this.curJsfragment.config.bgColor || ''
@@ -818,7 +808,6 @@ export default {
       this.curJsfragment.config.videoUrl = this.videoUrl
       this.curJsfragment.config.iframeUrl = this.iframeUrl
       this.curJsfragment.config.bgColor = this.bgColor
-      this.curJsfragment.config.authAble = this.authAble
       this.curJsfragment.config.dyGray = this.dyGray
       this.curJsfragment.config.bgVideoUrl = this.bgVideoUrl
       this.curJsfragment.config.ceilHeight = this.ceilHeight || 30

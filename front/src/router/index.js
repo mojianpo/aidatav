@@ -23,13 +23,6 @@ const constantRouterMap = [
     children: [],
   },
   {
-    path: '/sharepage',
-    component: () =>
-      import(/* webpackChunkName:'page' */ '@/views/sharepage/index.vue'),
-    name: 'sharepage',
-    id: 'sharepage',
-  },
-  {
     path: '/dataanalysis',
     component: () =>
       import(/* webpackChunkName:'page' */ '@/views/dataanalysis/index.vue'),
@@ -58,51 +51,11 @@ const constantRouterMap = [
     id: 'dbwidget',
   },
   {
-    path: '/rbpage',
-    component: () =>
-      import(/* webpackChunkName:'page' */ '@/views/rbpage/index.vue'),
-    name: 'rbpage',
-    id: 'rbpage',
-  },
-  {
-    path: '/apppage',
-    component: () =>
-      import(/* webpackChunkName:'page' */ '@/views/apppage/index.vue'),
-    name: 'apppage',
-    id: 'apppage',
-  },
-  {
-    path: '/yibiaoban',
-    component: () =>
-      import(/* webpackChunkName:'page' */ '@/views/yibiaoban/index.vue'),
-    name: 'yibiaoban',
-    id: 'yibiaoban',
-  },
-  {
-    path: '/baogaoban',
-    component: () =>
-      import(/* webpackChunkName:'page' */ '@/views/baogaoban/index.vue'),
-    name: 'baogaoban',
-    id: 'baogaoban',
-  },
-  {
-    path: '/previewpage',
-    component: () =>
-      import(/* webpackChunkName:'page' */ '@/views/previewPage/index.vue'),
-    name: 'previewpage',
-    id: 'previewpage',
-  },
-  {
     path: '/editchart',
     component: () =>
       import(/* webpackChunkName:'page' */ '@/views/editchart/index.vue'),
     name: 'editchart',
     id: 'editchart',
-  },
-  {
-    path: '/login',
-    component: () =>
-      import(/* webpackChunkName:'page' */ '@/views/login/index.vue'),
   },
   {
     path: '/',

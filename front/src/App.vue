@@ -13,38 +13,18 @@
 
 <script>
 import Storage from '@/utils/storage'
-import { _getRefreshToken } from './api/config'
 import Watermark from 'watermark-bes'
 import {getUrlParam} from '@/utils'
 
 export default {
   name: 'app',
   data: () => {
-    return { timer: null, watermark: null }
+    return { watermark: null }
   },
   created() {
     this.init()
   },
   methods: {
-    refreshToken() {
-      let user = Storage.getItemObj(Storage.CUR_PO)
-      let data = {}
-      
-      _getRefreshToken(data).then((res) => {
-        let dd = res.data.data
-        if (dd && (dd.access_token || dd.userToken)) {
-          user.ssoToken = dd.access_token
-          if (dd.ssoSid) {
-            user.ssoSid = dd.ssoSid
-          }
-          user.userToken = dd.userToken
-          user.id = dd.id
-          user.username = dd.username
-          user.displayname = dd.displayname
-          Storage.setItem(Storage.CUR_PO, user)
-        }
-      })
-    },
     init() {
       function generateUniqueString(length) {
         let result = ''
@@ -67,7 +47,6 @@ export default {
   },
   watch: {},
   mounted() {
-    let self = this
     let wm = getUrlParam('wm') || true
     if(wm){
       wm = JSON.parse(wm)
@@ -83,34 +62,7 @@ export default {
         content: content || '',
       })
     }
-    setTimeout(() => {
-      if (
-        self.$route.path === '/' ||
-        self.$route.path === '/yibiaoban' ||
-        self.$route.path === '/baogaoban'
-      ) {
-        if (self.timer) {
-          clearInterval(self.timer)
-          self.timer = null
-        }
-
-        self.timer = setInterval(() => {
-          self.refreshToken()
-        }, 1000 * 60)
-        self.refreshToken()
-      } else {
-        //
-        console.info('--unrefreshtoken--')
-      }
-    }, 2000)
   },
   components: {},
-
-  destroyed() {
-    if (this.timer) {
-      clearInterval(this.timer)
-      this.timer = null
-    }
-  },
 }
 </script>

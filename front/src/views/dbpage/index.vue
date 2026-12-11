@@ -33,7 +33,6 @@ import {
   domAutoScroll,
   scrollIntoElement,
   imageLoad,
-  json2Formdata,
 } from '@/utils/index'
 import Watermarker from '@/components/Watermarker/index.vue'
 import { _printSnapshot } from '@/api/snapshot.js'
@@ -41,7 +40,6 @@ import domtoimage from 'dom-to-image'
 import $ from 'jquery'
 import bus from '@/utils/bus.js'
 import storage from '@/utils/storage'
-import store from '@/store'
 import { exportXls } from '@/utils/exportXls.js'
 import { Loading } from 'element-ui'
 import JsPDF from 'jspdf'
@@ -50,7 +48,6 @@ import printJS from 'print-js'
 import { exportOfd } from '@/views/components/sharemore/expdata.js'
 import drawMixin from '@/mixin/drawMixin'
 import { cloneDeep } from 'lodash'
-import { _getToken, _getOauthConfig } from '@/api/config'
 import { DcStJs } from '@/utils/DcStJs.js'
 
 export default {
@@ -673,78 +670,7 @@ export default {
         document.body.setAttribute('theme', this.currentThemeId)
         if (res.data.item) {
           this.jsfragment = res.data.item.jsfragment
-          let curJsfragment = this.jsfragmen
-          if (this.jsfragment) {
-            if (typeof this.jsfragment === 'string') {
-              curJsfragment = JSON.parse(this.jsfragment)
-            }
-            if (curJsfragment.config && curJsfragment.config.authAble) {
-              if (
-                storage.getItem(storage.CUR_TOKEN) &&
-                storage.getItemObj(storage.CUR_PO) !== null
-              ) {
-                this.makeComponent()
-              } else {
-                _getOauthConfig().then((response) => {
-                  if (response.data.user && response.data.token) {
-                    store.dispatch('updatePo', response.data.user)
-                    store.dispatch('updateToken', response.data.token)
-                    this.makeComponent()
-                  } else {
-                    let item = response.data.item
-                    let enabled = item.enabled
-                    let autoLoginEnabled = item.autoLoginEnabled
-
-                    if (enabled && autoLoginEnabled) {
-                      _getToken().then(
-                        (res) => {
-                          if (res.data && res.data.user) {
-                            store.dispatch('updatePo', res.data.user)
-                            store.dispatch('updateToken', res.data.token)
-                            this.makeComponent()
-                          } else {
-                            let url = window.g.vue_app_url + '/'
-                            if (
-                              res.response &&
-                              res.response.data &&
-                              res.response.data.msg
-                            ) {
-                              url = res.response.data.msg
-                            }
-                            location.href = url
-                          }
-                        },
-                        (err) => {
-                          if (err.response.data.code === 302) {
-                            location.href = err.response.data.msg
-                          } else if (err.response.data.code === 888) {
-                          } else {
-                            location.href = window.g.vue_app_url + '/'
-                          }
-                        }
-                      )
-                    } else {
-                      let query = json2Formdata(this.$route.query)
-                      let sso = 0
-                      if (enabled === true && autoLoginEnabled === false) {
-                        sso = 1
-                      }
-                      let nowurl =
-                        '/login?sso=' + sso + '&redirect=' + this.$route.path
-                      if (query && query !== '') {
-                        nowurl = nowurl + '&' + query
-                      }
-                      this.$router.push({ path: nowurl }) // 否则全部重定向到登录页
-                    }
-                  }
-                })
-              }
-            } else {
-              this.makeComponent()
-            }
-          } else {
-            this.makeComponent()
-          }
+          this.makeComponent()
         } else {
           this.makeComponent()
         }
