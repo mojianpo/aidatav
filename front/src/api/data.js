@@ -359,15 +359,4 @@ export default {
   _exportList() {
     return Promise.resolve({ data: {} })
   },
-
-  // 上传/导出地址：纯前端用文件对话框，无服务端地址
-  _uploadurl() {
-    return ''
-  },
-  _exportDashboardUrl() {
-    return ''
-  },
-
-  // axios CancelToken 兼容桩（旧代码会挂 source/token）
-  source: null,
 }

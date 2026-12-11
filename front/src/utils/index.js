@@ -1462,13 +1462,7 @@ export function formatTitleBg(bg) {
       return bg
     }
     if (bg.startsWith('/')) {
-      let tenantid = getUrlParam('t') || ''
-      if (!tenantid && Storage.getItemObj(Storage.CUR_PO)) {
-        tenantid = Storage.getItemObj(Storage.CUR_PO).tenantId || ''
-      }
-      if (tenantid === '') {
-        tenantid = 'bes'
-      }
+      let tenantid = getUrlParam('t') || 'bes'
       if (bg.startsWith('/pagemock/')) {
         bg = window.g.vue_app_base_api + bg
       } else if (bg.startsWith(`/${tenantid}/`) || bg.startsWith('/bes/')) {
@@ -1969,12 +1963,6 @@ export function replaceUrlVars(value) {
         }
       }
     } catch (e) { }
-
-    let po = storage.getItemObj(Storage.CUR_PO)
-    if (po && po.ssoToken) {
-      let item = { name: 'dcSsoToken', value: po.ssoToken }
-      items.push(item)
-    }
 
     return items
   }

@@ -58,10 +58,9 @@
                  :show-file-list="false"
                  ref="upload"
                  :auto-upload="true"
-                 :action="uploadurl"
+                 :http-request="handleImportImage"
                  :accept="fileType"
                  :before-upload="beforeFileUpload"
-                 :on-success="handleFileSuccess"
                  :on-remove="handleRemove"
                  :on-progress="hangdprogress">
         <el-image :src="src"
@@ -80,7 +79,6 @@
 <script>
 import bus from '@/utils/bus'
 import { _images } from '@/api/worksheet'
-import { getUrlParam, getHashValue } from '@/utils/index'
 import autoResize from '@/mixin/autoResize'
 
 export default {
@@ -101,7 +99,6 @@ export default {
       varname: '',
       fit: 'fill',
       fileType: '.png,.jpg,.svg,.jpeg',
-      uploadurl: '',
       dataParam: {},
       activename: 'images',
       images: []
@@ -116,21 +113,7 @@ export default {
   watch: {},
   components: {},
   created () {
-    // let projectId = getUrlParam('pjid')
     this.loadImages()
-    let tenantid = getUrlParam('t') || getHashValue('t') || ''
-
-    if (tenantid === '') {
-      tenantid = 'bes'
-    }
-
-    this.uploadurl =
-      window.g.vue_app_base_api +
-      '/api/v1/chartImage/upload' +
-      '?synckey=' +
-      window.g.synckey +
-      '&tenantId=' +
-      tenantid
   },
   mounted () {},
   methods: {
@@ -198,19 +181,25 @@ export default {
         type: 'warning'
       })
     },
-    handleFileSuccess (res, file, fileList) {
-      this.varname = res.varname
-      this.src = res.content
-      let msg = res.content || this.$t('mock.upLoadWrong')
-      if (!res.success) {
+    // 本地读取图片文件为 dataURL，不再上传服务端
+    handleImportImage (options) {
+      let file = options.file
+      let reader = new FileReader()
+      reader.onload = (e) => {
+        this.src = e.target.result
+        this.varname = ''
+        this.emitExtra()
+        options.onSuccess({})
+      }
+      reader.onerror = (e) => {
         this.$message({
-          message: msg,
+          message: this.$t('mock.upLoadWrong'),
           duration: 3 * 1000,
           type: 'warning'
         })
-      } else {
-        this.emitExtra()
+        options.onError(e)
       }
+      reader.readAsDataURL(file)
     },
     addImage (widget) {
       this.varname = widget.varname

@@ -125,7 +125,6 @@ import NoDataView from '@/components/NoDataView/index.vue'
 import { buildDDMenus, buildJumpMenus } from '@/utils/rmDataConverter.js'
 
 import themeFacade from '@/utils/themeFacade'
-import axios from 'axios'
 import storage from '@/utils/storage.js'
 
 import rightmenu from '@/components/rightmenu/index.js'
@@ -161,7 +160,6 @@ export default {
   },
   data() {
     return {
-      source: axios.CancelToken.source(),
       loadingfilter: false,
       nodataAble: false,
       nodataShow: true,
@@ -1188,12 +1186,6 @@ export default {
         }
       } catch (e) {}
 
-      let po = storage.getItemObj(Storage.CUR_PO)
-      if (po && po.ssoToken) {
-        let item = { name: 'dcSsoToken', value: po.ssoToken }
-        items.push(item)
-      }
-
       let params = { varname: '_', items: items }
       return [params]
     },
@@ -1748,15 +1740,7 @@ export default {
           let dataid = this.dataJson.ds.dataid
           let dsdata = this.builddsdata()
           let srcdata = JSON.stringify(this.dataJson.ds.srcdata || [])
-          try {
-            if (!this.loadingfilter) {
-              this.loadingfilter = true
-              this.source = axios.CancelToken.source()
-            } else {
-              this.source.cancel()
-              this.source = axios.CancelToken.source()
-            }
-          } catch (e) {}
+          this.loadingfilter = true
 
           dataService
             ._getFilter2({
@@ -1769,7 +1753,6 @@ export default {
               vgfs: this.buildvgfsbeans(),
               linkage: linkage,
               srcdata: srcdata,
-              cancelToken: this.source.token,
               compId: this.dataJson.id || '',
               algorithms: this.dataJson.algorithmValues || {},
             })
@@ -1800,13 +1783,8 @@ export default {
               }
               this.loadChart()
             })
-            .catch((error) => {
+            .catch(() => {
               this.loadingfilter = false
-              if (axios.isCancel(error)) {
-                // console.log('canceledddd')
-              } else {
-                // console.log(error)
-              }
             })
         }
       } else {

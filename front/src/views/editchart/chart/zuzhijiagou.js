@@ -1,8 +1,6 @@
 import chartSrv from '@/components/ChartList/charts.js'
 import { dataConverter } from '@/utils/commonDataConverter'
 import defaultIcon from './widget/topo.png'
-import Storage from '@/utils/storage'
-import { getUrlParam } from '@/utils/index'
 
 export default {
   converter: function (json, srcdata, param) {
@@ -106,40 +104,7 @@ export default {
     let treedata = toTreeData(srcdata)
 
     function imgbase64 (url) {
-      if (url && url.startsWith('/')) {
-        let tenantid = getUrlParam('t') || ''
-        if (!tenantid && Storage.getItemObj(Storage.CUR_PO)) {
-          tenantid = Storage.getItemObj(Storage.CUR_PO).tenantId || ''
-        }
-        if (tenantid === '') {
-          tenantid = 'bes'
-        }
-        if (url.startsWith('/pm/image/')) {
-          url = window.g.vue_app_media_api + '/' + tenantid + url
-        } else if (url.startsWith('/' + tenantid + '/pm/image/')) {
-          url = window.g.vue_app_media_api + url
-        } else {
-          url = window.g.vue_app_media_api + '/' + tenantid + '/pm/image/' + url
-        }
-      } else if (url && url.startsWith('data:image/')) {
-        return url
-      }
-      let base64 = ''
-      let body = JSON.stringify({ url: url, type: '' })
-      let rurl = window.g.vue_app_base_api + '/api/v1/image/convertToBase64?synckey=' + window.g.synckey
-      let request = new XMLHttpRequest()
-      request.open('post', rurl, false)
-      request.setRequestHeader('Content-Type', 'application/json')
-
-      request.onreadystatechange = function () {
-        let data = JSON.parse(request.responseText)
-        base64 = data.data
-      }
-      request.send(body)
-      if (base64 === '') {
-        return defaultIcon
-      }
-      return base64
+      return url || defaultIcon
     }
 
     let status = obj

@@ -27,7 +27,6 @@
 import { deepMerge, deepClone, isMob, getUrlParam } from '@/utils/index'
 import autoResize from '@/mixin/autoResize'
 import themeFacade from '@/utils/themeFacade'
-import Storage from '@/utils/storage'
 
 export default {
   name: 'logoqiangChart',
@@ -114,14 +113,7 @@ export default {
         let logo = item.logo || ''
 
         if (logo.startsWith('/')) {
-          let tenantid = getUrlParam('t') || ''
-          if (!tenantid && Storage.getItemObj(Storage.CUR_PO)) {
-            tenantid = Storage.getItemObj(Storage.CUR_PO).tenantId || ''
-          }
-
-          if (tenantid === '') {
-            tenantid = 'bes'
-          }
+          let tenantid = getUrlParam('t') || 'bes'
           if (logo.startsWith('/pm/image/')) {
             logo = window.g.vue_app_media_api + '/' + tenantid + logo
           } else if (logo.startsWith('/' + tenantid + '/pm/image/')) {

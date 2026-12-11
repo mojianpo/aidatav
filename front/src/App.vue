@@ -52,14 +52,9 @@ export default {
       wm = JSON.parse(wm)
     }
     if (window.g && window.g.watermark_enable && wm) {
-      const user = JSON.parse(Storage.getItem('CUR_PO'))
-      let content = window.g.watermark_content || ''
-      if (!content) {
-        content = user ? user.username : ''
-      }
       this.watermark =new Watermark({
         prefix: window.g.watermark_prefix || 'BES',
-        content: content || '',
+        content: window.g.watermark_content || '',
       })
     }
   },

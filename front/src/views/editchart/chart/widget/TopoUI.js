@@ -1,7 +1,5 @@
 import * as d3 from 'd3'
 import defaultIcon from '../widget/topo.png'
-import Storage from '@/utils/storage'
-import { getUrlParam } from '@/utils/index'
 
 function TopoUI (obj, instance) {
   this.obj = obj
@@ -109,31 +107,7 @@ TopoUI.prototype.init = function () {
     if (!self.obj.dynamicIcon) {
       return defaultIcon
     }
-    let tenantid = getUrlParam('t') || ''
-    if (!tenantid && Storage.getItemObj(Storage.CUR_PO)) {
-      tenantid = Storage.getItemObj(Storage.CUR_PO).tenantId || ''
-    }
-    if (tenantid === '') {
-      tenantid = 'bes'
-    }
-
-    let url = window.g.vue_app_media_api + '/' + tenantid + '/pm/image/' + d.type + self.obj.iconType
-    let base64 = ''
-    let body = JSON.stringify({ url: url, type: d.iconType })
-    let rurl = window.g.vue_app_base_api + '/api/v1/image/convertToBase64?synckey=' + window.g.synckey
-    let request = new XMLHttpRequest()
-    request.open('post', rurl, false)
-    request.setRequestHeader('Content-Type', 'application/json')
-
-    request.onreadystatechange = function () {
-      let data = JSON.parse(request.responseText)
-      base64 = data.data
-    }
-    request.send(body)
-    if (base64 === '') {
-      return defaultIcon
-    }
-    return base64
+    return (d && d.icon) || defaultIcon
   }
   _gNodes
     .append('image')

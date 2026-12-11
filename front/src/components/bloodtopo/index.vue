@@ -35,7 +35,6 @@
   import storage from '@/utils/storage.js'
   import service from '@/api/data.js'
   // import { getUrlParam } from '@/utils/index'
-  import axios from 'axios'
   export default {
     name: 'TopoEditor',
     mixins: [mixin],
@@ -209,7 +208,6 @@
         this.addVGFSData('direction', 'direction', this.direction)
       },
       dataFilter (data) {
-        service.source = axios.CancelToken.source()
         data.params = [...this.buildUrlParams(), ...data.params]
         return service._getFilter(data)
       },
@@ -264,12 +262,6 @@
             }
           }
         } catch (e) {}
-
-        let po = storage.getItemObj(Storage.CUR_PO)
-        if (po && po.ssoToken) {
-          let item = { name: 'dcSsoToken', value: po.ssoToken }
-          items.push(item)
-        }
 
         let params = { varname: '_', items: items }
         return [params]

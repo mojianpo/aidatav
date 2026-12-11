@@ -1,7 +1,5 @@
 import * as d3 from 'd3'
-import Storage from '@/utils/storage'
 import defaultIcon from '../widget/timelinenode.png'
-import { getUrlParam } from '@/utils/index'
 
 function TimelineUI (obj, instance) {
   this.obj = obj
@@ -32,34 +30,7 @@ TimelineUI.prototype.init = function () {
   let vAble = self.obj.verhor !== 'horizontal'
 
   var imgbase64 = function (d) {
-    if (!d) {
-      return defaultIcon
-    }
-    let tenantid = getUrlParam('t') || ''
-    if (!tenantid && Storage.getItemObj(Storage.CUR_PO)) {
-      tenantid = Storage.getItemObj(Storage.CUR_PO).tenantId || ''
-    }
-    if (tenantid === '') {
-      tenantid = 'bes'
-    }
-
-    // let url = window.g.vue_app_media_api + '/' + tenantid + '/pm/image/' + d.type + self.obj.iconType
-    let base64 = ''
-    let body = JSON.stringify({ url: d, type: '' })
-    let rurl = window.g.vue_app_base_api + '/api/v1/image/convertToBase64?synckey=' + window.g.synckey
-    let request = new XMLHttpRequest()
-    request.open('post', rurl, false)
-    request.setRequestHeader('Content-Type', 'application/json')
-
-    request.onreadystatechange = function () {
-      let data = JSON.parse(request.responseText)
-      base64 = data.data
-    }
-    request.send(body)
-    if (base64 === '') {
-      return defaultIcon
-    }
-    return base64
+    return d || defaultIcon
   }
   let svg = d3
     .select(self.obj.el)

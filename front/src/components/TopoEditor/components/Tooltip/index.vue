@@ -70,7 +70,6 @@
 <script>
 import { getColorByStatus } from '../../util'
 import service from '@/api/data.js'
-import axios from 'axios'
 export default {
   props: {
     graph: {
@@ -132,7 +131,6 @@ export default {
   },
   methods: {
     dataFilter (data) {
-      service.source = axios.CancelToken.source()
       return service._getFilter(data)
     },
     updatePosition (x, y) {

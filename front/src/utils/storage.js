@@ -1,7 +1,5 @@
 export default {
-  CUR_PO: 'CUR_PO',
   ALERT_EDIT: true,
-  CUR_TOKEN: 'CUR_TOKEN',
   LANGUAGE: 'LANGUAGE',
   SIZE: 'size',
   SIDEBARSTATUS: 'SIDEBARSTATUS',
@@ -17,8 +15,6 @@ export default {
   TENANT_ID: 'TENANT_ID',
   // FIXTIME: 'FIXTIME',
   clear() {
-    sessionStorage.removeItem(this.CUR_TOKEN)
-    sessionStorage.removeItem(this.CUR_PO)
     sessionStorage.removeItem(this.GFS)
     sessionStorage.removeItem(this.VGFS)
   },

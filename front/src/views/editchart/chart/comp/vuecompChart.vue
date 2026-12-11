@@ -51,10 +51,9 @@ export default {
   watch: {},
   components: {},
   created() {
+    // 自定义组件宿主页由部署方放在站点根的 webpage/vue/index.html
     this.iframeurl =
-      window.g.vue_app_base_api +
-      '/webpage/vue/index.html?a=' +
-      new Date().getTime()
+      'webpage/vue/index.html?a=' + new Date().getTime()
   },
   mounted() {
     window.addEventListener('resize', this.resizeWin, false)

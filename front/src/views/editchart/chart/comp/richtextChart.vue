@@ -20,23 +20,6 @@
               @customAlert="customAlert"
               @customPaste="customPaste" />
 
-      <el-upload ref="upload"
-                 style="position: absolute;top: 0px;right: 0px;visibility: hidden;"
-                 :accept="fileType"
-                 :show-file-list="false"
-                 :on-success="handleFileSuccess"
-                 :limit="1"
-                 :file-list="fileList"
-                 :auto-upload="true"
-                 :action="uploadurl"
-                 :on-change="handleFileChange"
-                 :before-remove="beforeRemove">
-        <el-button size="small"
-                   type="primary"
-                   @click="handleFileBeforeUp"
-                   slot="trigger">{{ $t('common.upload') }}</el-button>
-      </el-upload>
-
     </div>
     <div class="richtext-chart"
          v-if="mode === 'preview'">
@@ -56,9 +39,6 @@ import '@wangeditor/editor/dist/css/style.css'
 import { Editor, Toolbar } from '@wangeditor/editor-for-vue'
 import autoResize from '@/mixin/autoResize'
 import { replaceVariables } from '@/utils/index.js'
-import dataService from '@/api/data'
-import { UploadFileMenu } from '../ext/UploadFileMenu.js'
-import { Boot } from '@wangeditor/editor'
 
 export default {
   name: 'richtextChart',
@@ -74,9 +54,6 @@ export default {
   data() {
     return {
       content: '',
-      uploadurl: '',
-      fileType: '.doc,.docx',
-      fileList: [],
       editor: null,
       toolbarConfig: {
         excludeKeys: [
@@ -106,21 +83,6 @@ export default {
   created() {
     const self = this
     window.addEventListener('resize', self.resizeWin, false)
-    this.uploadurl = dataService._uploadurl()
-    let key = 'UploadFileMenuKey' + new Date().getTime()
-    const menuFactory = new UploadFileMenu(self)
-    const menuConf = {
-      key: key,
-      factory() {
-        return menuFactory
-      },
-    }
-
-    Boot.registerMenu(menuConf)
-    this.toolbarConfig.insertKeys = {
-      index: 10000000,
-      keys: [key],
-    }
   },
   mounted() {},
   beforeDestroy() {
@@ -131,36 +93,6 @@ export default {
     editor.destroy() // 组件销毁时，及时销毁编辑器
   },
   methods: {
-    uploadfileClick() {
-      if (this.$refs.upload) {
-        // console.log(this.$refs.upload)
-        this.$refs.upload.$el.querySelector('.el-button').click()
-      }
-    },
-    beforeRemove() {
-      // this.fileList = []
-    },
-    handleFileChange() {},
-    handleFileBeforeUp() {},
-    handleFileSuccess(res) {
-      if (res.success) {
-        try {
-          let content = res.content || res.data.content || ''
-          if (content && this.editor) {
-            this.editor.dangerouslyInsertHtml('<p>' + content + '</p>')
-
-            this.emitExtra()
-          }
-        } catch (e) {}
-      } else {
-        this.$message({
-          type: 'error',
-          message: this.$t('action.wrongfiletype'),
-        })
-      }
-      this.$refs.upload.clearFiles()
-      this.fileList = []
-    },
     onCreated(editor) {
       this.editor = Object.seal(editor)
     },

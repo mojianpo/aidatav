@@ -59,7 +59,7 @@ export default {
   computed: {},
   created () {
     this.msg = this.$router.currentRoute.params.msg || this.$t('action.welcomeErrorMsg')
-    this.homeurl = window.g.vue_app_base_api
+    this.homeurl = '/'
   }
 }
 </script>
