@@ -150,12 +150,9 @@ import chanpinxian from './chanpinxian.js'
 import cloudtree from './cloudtree'
 import applicationtree from './applicationtree'
 import cloudform from './cloudform'
-import WgMultiMetricTrend from './WgMultiMetricTrend'
-import WgMetricTrend from './WgMetricTrend'
 import WgCountInfo from './WgCountInfo'
 import WgTable from './WgTable'
 import WgCountPie from './WgCountPie'
-import WgBarPercent from './WgBarPercent'
 import cloudappform from './cloudappform'
 import zhibiaolist from './zhibiaolist.js'
 import zhibiaonumber from './zhibiaonumber.js'
@@ -190,7 +187,6 @@ import panjiSelect from './panjiSelect.js'
 import timelineMeet from './timelineMeet.js'
 import mapfiltercurrent from './mapfiltercurrent.js'
 import gaojingTable from './gaojingTable.js'
-import gisApp from './gisApp.js'
 import bubbleArray from './bubbleArray.js'
 import areaImage from './areaImage.js'
 import kvStatus from './kvStatus.js'
@@ -676,9 +672,6 @@ export default {
           'WgCountInfo',
           'WgTable',
           'WgCountPie',
-          'WgMetricTrend',
-          'WgMultiMetricTrend',
-          'WgBarPercent',
           'cloudappform',
           'zhibiaolist',
           'zhibiaonumber',
@@ -711,7 +704,6 @@ export default {
           'timelineMeet',
           'mapfiltercurrent',
           'gaojingTable',
-          'gisApp',
           'bubbleArray',
           'areaImage',
           'kvStatus',
@@ -890,9 +882,6 @@ export default {
           WgCountInfo,
           WgTable,
           WgCountPie,
-          WgBarPercent,
-          WgMetricTrend,
-          WgMultiMetricTrend,
           cloudappform,
           zhibiaolist,
           zhibiaonumber,
@@ -925,7 +914,6 @@ export default {
           timelineMeet,
           mapfiltercurrent,
           gaojingTable,
-          gisApp,
           bubbleArray,
           areaImage,
           kvStatus,

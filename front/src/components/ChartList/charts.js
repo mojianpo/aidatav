@@ -145,12 +145,9 @@ import chanpinxian from './panel/chanpinxian.js'
 import zhibiaolist from './panel/zhibiaolist.js'
 import cloudtree from './panel/cloudtree'
 import cloudform from './panel/cloudform'
-import WgMetricTrend from './panel/WgMetricTrend.js'
-import WgMultiMetricTrend from './panel/WgMultiMetricTrend.js'
 import WgCountInfo from './panel/WgCountInfo.js'
 import WgTable from './panel/WgTable.js'
 import WgCountPie from './panel/WgCountPie.js'
-import WgBarPercent from './panel/WgBarPercent'
 import cloudappform from './panel/cloudappform'
 import zhibiaonumber from './panel/zhibiaonumber.js'
 import statusindex from './panel/statusindex.js'
@@ -186,7 +183,6 @@ import dateEvents from './panel/dateEvents.js'
 import timelineMeet from './panel/timelineMeet.js'
 import mapfiltercurrent from './panel/mapfiltercurrent.js'
 import gaojingTable from './panel/gaojingTable.js'
-import gisApp from './panel/gisApp.js'
 import bubbleArray from './panel/bubbleArray.js'
 import areaImage from './panel/areaImage.js'
 import shujuditu from './panel/shujuditu.js'
@@ -589,7 +585,6 @@ export default {
     regionalMap,
     mapfiltercurrent,
     freemap,
-    gisApp,
   ],
   internalPanels:[
     panjiTable,
@@ -637,12 +632,9 @@ export default {
     wgjiankangqushitu,
     wgBrowserstatusindex,
     cloudform,
-    WgMetricTrend,
-    WgMultiMetricTrend,
     WgCountInfo,
     WgTable,
     WgCountPie,
-    WgBarPercent,
     cloudappform,
     shaixuanbiaoge,
     aiopsSysBar,

@@ -620,12 +620,6 @@
                   </image-set>
                 </template>
 
-                <template v-if="item.valuetype === 'gisSelect'">
-                  <gis-app-select :item="item"
-                                  @gisIdChanged="gisIdChanged">
-                  </gis-app-select>
-                </template>
-
                 <template v-if="item.valuetype === 'imageSource'">
                   <ImageSource :item="item"
                                @sourceChange="imageSourceChange" />
@@ -693,7 +687,6 @@ import bus from '@/utils/bus.js'
 import jumpForm from '@/views/components/jumpForm'
 import linkageForm from '@/views/components/linkageForm'
 import dataService from '@/api/data'
-import gisAppSelect from '@/components/GisAppSelect/index.vue'
 import ImageSource from '@/components/ImageSource/index.vue'
 
 // import { calcPoly } from '@/utils/index'
@@ -723,7 +716,6 @@ export default {
     Formulabgset,
     TustateSet,
     Dialoginput,
-    gisAppSelect,
     ImageSource,
     FreeReportChartSet,
   },
@@ -1463,16 +1455,6 @@ export default {
       for (let item of this.styleForm.attrs) {
         if (item.key === newitem.key) {
           item.value = newitem.value
-          this.$emit('chartAttrsChangedEvent', this.styleForm)
-          break
-        }
-      }
-    },
-    gisIdChanged(newItem) {
-      this.styleForm.attrs = chartSrv.convertAttr(this.tmpAttrs)
-      for (let item of this.styleForm.attrs) {
-        if (item.key === newItem.key) {
-          item.value = newItem.value
           this.$emit('chartAttrsChangedEvent', this.styleForm)
           break
         }

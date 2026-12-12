@@ -343,16 +343,6 @@ export default {
       d: '0个维度',
       m: '0个度量',
     },
-    WgMetricTrend: {
-      title: 'WG单指标趋势图',
-      d: '0个维度',
-      m: '0个度量',
-    },
-    WgMultiMetricTrend: {
-      title: 'WG多指标趋势图',
-      d: '0个维度',
-      m: '0个度量',
-    },
     WgCountInfo: {
       title: 'WG数据概览图',
       d: '0个维度',
@@ -365,11 +355,6 @@ export default {
     },
     WgCountPie: {
       title: 'WG数量饼图',
-      d: '0个维度',
-      m: '0个度量',
-    },
-    WgBarPercent: {
-      title: 'WG柱状占比图',
       d: '0个维度',
       m: '0个度量',
     },
@@ -2160,11 +2145,6 @@ export default {
     },
     gisMap: {
       title: 'GIS地图',
-      d: '0个维度',
-      m: '0个度量',
-    },
-    gisApp: {
-      title: 'GIS地图应用',
       d: '0个维度',
       m: '0个度量',
     },
