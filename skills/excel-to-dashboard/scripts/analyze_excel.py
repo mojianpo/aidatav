@@ -26,7 +26,7 @@
 }
 
 同时把每个 sheet 的数据行写到 <excel>.<表名>.rows.json（[{列名: 值}, ...]），
-供 build_dashboard.py 直接取用，避免二次解析。
+供 build_dashboard.py 按工作表名做统计，避免二次解析。
 """
 import argparse
 import json
@@ -63,7 +63,7 @@ def json_val(v):
     """pandas 值转可 JSON 序列化的值。日期转 ISO 字符串、布尔转「是/否」——
     日期含 '-' 时前端 formatDate 原样显示；配套的 '_列名' 原值备份
     在 rows 落盘时补上（chartFacade 格式化前先读备份，否则字符串日期会被清空）。"""
-    if v is None or (isinstance(v, float) and pd.isna(v)):
+    if pd.isna(v):
         return None
     if isinstance(v, bool):
         return '是' if v else '否'
@@ -86,7 +86,10 @@ def main():
     ap.add_argument('excel')
     ap.add_argument('--sheet', default=None, help='只分析指定工作表')
     ap.add_argument('--rows', type=int, default=5, help='每列样例条数')
+    ap.add_argument('--header', type=int, default=1, help='表头所在行，从 1 开始')
     args = ap.parse_args()
+    if args.header < 1:
+        ap.error('表头行号从 1 开始')
 
     if not os.path.isfile(args.excel):
         sys.stderr.write('文件不存在：%s\n' % args.excel)
@@ -100,16 +103,18 @@ def main():
         if name not in xl.sheet_names:
             sys.stderr.write('工作表不存在：%s（现有：%s）\n' % (name, '、'.join(xl.sheet_names)))
             sys.exit(2)
-        df = xl.parse(name)
-        # 去掉整行空行；列名转字符串并去重
-        df = df.dropna(how='all')
+        # 保留文本编号的前导零和 NA 等业务代码。
+        df = xl.parse(name, header=args.header - 1, dtype=object,
+                      keep_default_na=False, na_values=['']).dropna(how='all').infer_objects()
         df.columns = [str(c).strip() for c in df.columns]
+        if df.columns.has_duplicates:
+            ap.error('工作表「%s」有去除空格后同名的列，请先区分列名' % name)
         cols = []
         for c in df.columns:
             s = df[c]
             kind = sniff_kind(s)
             if kind == 'date':
-                # 样例给人看，用可读日期；落盘 rows 用时间戳（json_val）
+                # 样例只展示日期，落盘保留时间
                 samples = [
                     v.strftime('%Y-%m-%d') if hasattr(v, 'strftime') else str(v)
                     for v in s.dropna().head(args.rows).tolist()
@@ -139,6 +144,8 @@ def main():
         # 数据行落盘，给 build_dashboard.py 用（带列类型，生成 d/m 字段项直接取）
         # 文件名带表名，多工作表时不互相覆盖；日期列补 '_列名' 原值备份
         date_cols = [c for c in df.columns if sniff_kind(df[c]) == 'date']
+        if any('_' + c in df.columns for c in date_cols):
+            ap.error('工作表「%s」有列与日期备份字段重名' % name)
         rows = []
         for rec in df.to_dict(orient='records'):
             row = {str(k): json_val(v) for k, v in rec.items()}
@@ -146,6 +153,8 @@ def main():
                 row['_' + str(c)] = row[str(c)]
             rows.append(row)
         safe = re.sub(r'[^\w一-鿿-]', '_', name)
+        if safe != name:
+            safe += '.%d' % xl.sheet_names.index(name)
         rows_path = args.excel + '.' + safe + '.rows.json'
         with open(rows_path, 'w', encoding='utf-8') as f:
             json.dump(
@@ -156,6 +165,7 @@ def main():
                 },
                 f,
                 ensure_ascii=False,
+                allow_nan=False,
             )
         out['sheets'][-1]['rows_file'] = rows_path
 
