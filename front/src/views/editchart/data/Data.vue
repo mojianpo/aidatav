@@ -79,6 +79,26 @@ export default {
       return this.editdsdataname || this.dsdataname || '自定义数据'
     },
   },
+  watch: {
+    // 打开已有组件时配置是异步整体替换进来的，文本框和字段列表要跟着回显存储的数据
+    'dataJson.ds.srcdata': {
+      handler (val) {
+        let rows = val || []
+        let cur
+        try {
+          cur = this.srcdataText.trim() ? JSON.parse(this.srcdataText) : []
+        } catch (e) {
+          return // 文本框里是没写完的 JSON，不覆盖正在编辑的内容
+        }
+        if (JSON.stringify(cur) === JSON.stringify(rows)) {
+          return
+        }
+        this.srcdataText = JSON.stringify(rows, null, 2)
+        let dm = generateDM(rows)
+        bus.$emit('paddingDM', [dm.dimensions, dm.measures, '', rows])
+      }
+    }
+  },
   data() {
     return {
       dsdataname: '',

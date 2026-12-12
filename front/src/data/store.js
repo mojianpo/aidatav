@@ -149,8 +149,9 @@ export function updateWorksheet(param) {
     jsfragment: param.jsfragment !== undefined ? param.jsfragment : old.jsfragment,
   })
   write(KEY_SHEET, sheets)
-  // 同步看板内嵌副本
-  let dashId = param.dashboardId || old.dashboardId
+  // 同步看板内嵌副本：以组件记录自己的 dashboardId 为准，
+  // 保存请求带来的可能是手填的地址参数，信它会同步落空、看板副本变旧
+  let dashId = old.dashboardId || param.dashboardId
   let cells = sheetCells(dashId)
   let cell = cells.find((c) => c.workSheetId === param.id)
   if (cell) {

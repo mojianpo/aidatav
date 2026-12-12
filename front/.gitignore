@@ -21,3 +21,13 @@ yarn-error.log*
 *.sw*
 
 public
+/_checkfacade.py
+/_e2e_data.py
+/_e2e_fix.py
+/_e2e_fix_ct.py
+/_e2e_reopen.png
+/_fix_reopen.png
+/_repro1.png
+/_repro2.py
+/_repro3.py
+/_repro_data.py
