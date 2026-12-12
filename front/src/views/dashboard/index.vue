@@ -6,7 +6,7 @@
           <div style="color: #333435">{{ activeDashboardName }}</div>
           <div class="dashboard_tools" v-show="activeDashboardIndex >= 0">
             <template v-if="hasPermission(['sys:project:visualdesign'])">
-              <span style="display: inline-block; margin-right: 12px">
+              <span class="tool-item">
                 <chart-list
                   type=""
                   :d="[]"
@@ -20,7 +20,7 @@
               </span>
             </template>
             <template v-if="hasPermission(['sys:project:visualdesign'])">
-              <span style="display: inline-block; margin-right: 12px">
+              <span class="tool-item">
                 <themes
                   :themeId="currentThemeId"
                   @themeSelectedEvent="themeSelectedEvent"
@@ -29,7 +29,7 @@
               </span>
             </template>
             <template v-if="hasPermission(['sys:project:visualdesign'])">
-              <span style="display: inline-block; margin-right: 12px">
+              <span class="tool-item">
                 <dashboard-config
                   :themeId="currentThemeId"
                   :jsfragment="currentJsfragment"
@@ -40,7 +40,7 @@
               </span>
             </template>
             <template>
-              <span style="display: inline-block; margin-right: 12px">
+              <span class="tool-item">
                 <el-button
                   class="btn iconfont bes-yulan"
                   @click="previewDashboard"
@@ -50,7 +50,7 @@
             </template>
 
             <span
-              style="display: inline-block; margin-right: 12px"
+              class="tool-item"
               v-show="hasPermission(['sys:project:visualdesign'])"
             >
               <sharemore
@@ -69,7 +69,7 @@
               placement="bottom"
               v-if="hasPermission(['sys:project:visualdesign'])"
             >
-              <span style="display: inline-block; margin-right: 12px">
+              <span class="tool-item">
                 <watermarker
                   ref="watermarker"
                   :setting="watermarkerSetting"
@@ -77,7 +77,7 @@
               </span>
             </template>
             <template v-if="hasPermission(['sys:project:visualdesign'])">
-              <span style="display: inline-block; margin-right: 12px">
+              <span class="tool-item">
                 <el-button
                   class="btn iconfont bes-shangchuan"
                   @click="importJsonClick"
@@ -93,7 +93,7 @@
               </span>
             </template>
             <template v-if="hasPermission(['sys:project:visualdesign'])">
-              <span style="display: inline-block; margin-right: 12px">
+              <span class="tool-item">
                 <el-button
                   class="btn iconfont bes-baocun1"
                   @click="saveDashboard"
@@ -880,6 +880,37 @@ export default {
       box-sizing: border-box;
       .dashboard_tools {
         position: relative;
+        display: flex;
+        align-items: center;
+        // Windows 菜单栏（File/Edit）风格：扁平文字项，悬停高亮，无边框
+        .tool-item {
+          display: inline-flex;
+          align-items: center;
+          margin-left: 2px;
+        }
+        ::v-deep .el-button.iconfont {
+          height: 28px;
+          line-height: 28px;
+          padding: 0 12px;
+          border: none;
+          border-radius: 4px;
+          background-color: transparent;
+          color: #333435;
+          font-size: 13px;
+          &::before {
+            display: none;
+          }
+          &:hover,
+          &:focus {
+            background-color: #e8e8e8;
+            border-color: transparent;
+            color: #262626;
+          }
+          &:active {
+            background-color: #d6d6d6;
+            color: #262626;
+          }
+        }
       }
     }
     .grid_warp {
@@ -890,9 +921,5 @@ export default {
       padding: 15px 0px 0px 15px;
     }
   }
-}
-.btn {
-  height: 32px;
-  font-size: 14px;
 }
 </style>
