@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="31px" height="24px" viewBox="0 0 31 24" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>交叉透视表</title>
+    <defs>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="crosstableGradient-1">
+            <stop stop-color="#6FC9FF" offset="0%"></stop>
+            <stop stop-color="#47A5FF" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="页面-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="交叉透视表">
+            <rect id="Rectangle-59" x="0" y="0" width="30" height="24"></rect>
+            <path d="M27,1.28553375 L27,22.7144662 L3,22.7144662 L3,1.28553375 L27,1.28553375 Z M25.9269707,2.53768 L4.16200556,2.53768 L4.16200556,21.3401654 L25.9269707,21.3401654 L25.9269707,2.53768 Z" id="形状结合" fill="url(#crosstableGradient-1)"></path>
+            <rect id="Rectangle-15-Copy-20" fill="#409FFF" x="4.17635359" y="2.57142857" width="21.7651251" height="5.53628204"></rect>
+            <rect id="Rectangle-15-Copy-22" fill="#4B6EEF" x="4.10763971" y="2.49166405" width="6.41433707" height="18.8571429"></rect>
+            <rect id="交叉点" fill="#6FC9FF" x="10.5219767" y="8.10771061" width="7.71309342" height="6.89360247"></rect>
+            <rect id="矩形备份-61" fill="#C9D0DA" x="4.17635359" y="8.10771061" width="21.7651251" height="1.36111901"></rect>
+            <rect id="矩形备份-64" fill="#C9D0DA" x="4.17635359" y="15.0013118" width="21.7651251" height="1.36111901"></rect>
+            <polygon id="矩形备份-64" fill="#C9D0DA" transform="translate(11.202536, 11.938871) rotate(90.000000) translate(-11.202536, -11.938871) " points="1.79260075 11.2583119 20.6124718 11.2583119 20.6124718 12.6194309 1.79260075 12.6194309"></polygon>
+            <polygon id="矩形备份-65" fill="#D8D8D8" transform="translate(18.939995, 11.938871) rotate(90.000000) translate(-18.939995, -11.938871) " points="9.5300599 11.2583119 28.349931 11.2583119 28.349931 12.6194309 9.5300599 12.6194309"></polygon>
+        </g>
+    </g>
+</svg>

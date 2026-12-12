@@ -4,9 +4,12 @@
   "private": true,
   "scripts": {
     "dev": "vue-cli-service serve",
+    "predev": "npm run sync-vtable",
     "build": "vue-cli-service build",
+    "prebuild": "npm run sync-vtable",
     "lint": "vue-cli-service lint",
-    "dll": "vue-cli-service dll"
+    "dll": "vue-cli-service dll",
+    "sync-vtable": "node -e \"require('fs').copyFileSync('node_modules/@visactor/vtable/dist/vtable.min.js','public/vtable.min.js')\""
   },
   "dependencies": {
     "@antv/g6": "^4.8.20",
@@ -14,6 +17,7 @@
     "@jiaminghi/c-render": "^0.4.3",
     "@riophae/vue-treeselect": "^0.4.0",
     "@tweenjs/tween.js": "^18.6.0",
+    "@visactor/vtable": "^1.26.9",
     "@wangeditor/editor": "^5.1.23",
     "@wangeditor/editor-for-vue": "^1.0.2",
     "animejs": "^3.2.0",

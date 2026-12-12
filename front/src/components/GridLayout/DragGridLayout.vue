@@ -1444,6 +1444,7 @@ export default {
         'table',
         'lunbobiaoge',
         'pivottable',
+        'crosstable',
         'splitTable',
         'numberext',
       ]

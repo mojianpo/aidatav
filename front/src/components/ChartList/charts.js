@@ -18,6 +18,7 @@ import number from './panel/number.js'
 import tline from './panel/tline.js'
 import paiming from './panel/paiming.js'
 import pivottable from './panel/pivottable.js'
+import crosstable from './panel/crosstable.js'
 import gauge from './panel/gauge.js'
 import reel from './panel/reel.js'
 import textcloud from './panel/textcloud.js'
@@ -486,6 +487,7 @@ export default {
     freeReport,
     table,
     pivottable,
+    crosstable,
     splitTable,
 
     zhibiaolist,

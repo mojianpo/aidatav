@@ -66,6 +66,7 @@ import cardState from './cardState.js'
 import kaoheState from './kaoheState.js'
 import logoqiang from './logoqiang.js'
 import pivottable from './pivottable.js'
+import crosstable from './crosstable.js'
 import barLineCombine from './barLineCombine.js'
 import AIMetricForecast from './AIMetricForecast.js'
 import AIMetricInspect from './AIMetricInspect.js'
@@ -597,6 +598,7 @@ export default {
           'measures',
           'colors',
           'pivottable',
+          'crosstable',
           'barLineCombine',
           'AIMetricForecast',
           'AIMetricInspect',
@@ -810,6 +812,7 @@ export default {
           measures,
           colors,
           pivottable,
+          crosstable,
           barLineCombine,
           AIMetricForecast,
           AIMetricInspect,
