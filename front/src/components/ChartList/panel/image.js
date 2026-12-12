@@ -20,6 +20,13 @@ export default {
       groupname: 'basic',
       items: [
         {
+          label: 'url',
+          key: 'url',
+          valuetype: 'text',
+          value: '',
+          bundleAble: true
+        },
+        {
           label: 'fit',
           key: 'fit',
           valuetype: 'select',
@@ -72,7 +79,7 @@ export default {
     return result
   },
   defaultConfig: () => {
-    let result = { fit: 'fill' }
+    let result = { url: '', fit: 'fill' }
 
     return result
   }
