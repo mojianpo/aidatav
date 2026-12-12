@@ -194,7 +194,6 @@ import dgprenkouxinxi from './panel/dgprenkouxinxi.js'
 import systemListStatus from './panel/systemListStatus.js'
 import systemListIdChart from './panel/systemListIdChart.js'
 import bcStatus from './panel/bcStatus.js'
-import flowApp from './panel/flowApp.js'
 
 import {
   isMob
@@ -576,7 +575,6 @@ export default {
     relation,
     force,
     topo,
-    flowApp,
 
   ],
   mapPanels: [

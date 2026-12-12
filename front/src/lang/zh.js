@@ -2148,11 +2148,6 @@ export default {
       d: '0个维度',
       m: '0个度量',
     },
-    flowApp: {
-      title: '流程图设计器',
-      d: '0个维度',
-      m: '0个度量',
-    },
     regionalMap: {
       title: '区域地图',
       d: '1个或2个维度',

@@ -194,7 +194,6 @@ import kvIcon from './kvIcon.js'
 import systemListStatus from './systemListStatus.js'
 import systemListIdChart from './systemListIdChart.js'
 import bcStatus from './bcStatus.js'
-import flowApp from './flowApp.js'
 
 import {
   formatDate
@@ -711,7 +710,6 @@ export default {
           'systemListStatus',
           'systemListIdChart',
           'bcStatus',
-          'flowApp',
           js
         )
       )
@@ -921,7 +919,6 @@ export default {
           systemListStatus,
           systemListIdChart,
           bcStatus,
-          flowApp
         )
       } catch (ex) {
         // console.log(ex)
