@@ -112,7 +112,7 @@ export default {
       m: '0个度量',
     },
     panjiTable: {
-      title: '磐基表格图',
+      title: 'PJ表格图',
       c: '多个列',
     },
     freeReport: {
@@ -414,7 +414,7 @@ export default {
       m: '2个度量',
     },
     pnajiSelect: {
-      title: '磐基过滤选择器',
+      title: 'PJ过滤选择器',
       d: '0个维度',
       m: '0个度量',
     },
@@ -2758,6 +2758,10 @@ export default {
     nameInvalid: '名称不合法!',
     nameDumplicated: '名称不能重复!',
     nameRequired: '名称不能为空!',
+    inputDashboardParam: '请输入仪表板参数',
+    dashboardName: 'dashboardName',
+    dashboardId: 'dashboardId',
+    idAutoTip: '留空自动生成',
     fieldNameRenameSupport: '重命名不支持此名称(以字母/汉字/下划线开头)!',
     selectall: '全选',
     drill: '下钻',

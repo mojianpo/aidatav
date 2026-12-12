@@ -130,7 +130,32 @@
       </el-main>
     </el-container>
     <bes-pick-dsdata />
-
+    <el-dialog
+      :title="$t('common.inputDashboardParam')"
+      :visible.sync="paramDialogVisible"
+      width="420px"
+      :close-on-click-modal="false"
+    >
+      <el-form label-position="left" label-width="130px">
+        <el-form-item :label="$t('common.dashboardName')">
+          <el-input v-model="paramDialogName"></el-input>
+        </el-form-item>
+        <el-form-item :label="$t('common.dashboardId')">
+          <el-input
+            v-model="paramDialogId"
+            :placeholder="$t('common.idAutoTip')"
+          ></el-input>
+        </el-form-item>
+      </el-form>
+      <div slot="footer" class="dialog-footer">
+        <el-button type="primary" @click="confirmParamDialog">{{
+          $t('common.confirm')
+        }}</el-button>
+        <el-button @click="cancelParamDialog">{{
+          $t('common.cancel')
+        }}</el-button>
+      </div>
+    </el-dialog>
   </div>
 </template>
 
@@ -142,6 +167,7 @@ import {
   _exportDashboardData,
   _importDashboardData,
 } from '@/api/dashboard'
+import { uid } from '@/data/store'
 
 import charts from '@/components/ChartList/charts'
 import sharemore from '../components/sharemore'
@@ -167,6 +193,9 @@ export default {
       loadingui: null,
       presetLines: [],
       loading: false,
+      paramDialogVisible: false,
+      paramDialogName: '',
+      paramDialogId: '',
       drawer: false,
       watermarkerSetting: {},
       disabledDrill: true,
@@ -424,6 +453,11 @@ export default {
       }
     },
     getDashboardList() {
+      // URL 上没有 dashboardName 和 dashboardId 时，弹窗让用户输入后再载入
+      if (!this.$route.query.dashboardId && !this.$route.query.dashboardName) {
+        this.paramDialogVisible = true
+        return
+      }
       this.$store.commit('SET_ACTIVE_DASHBOARD_ITEM', null)
       this.$store.commit('SET_DATACHANGED', false)
       // 只载入 URL 上 dashboardId 指定的那一份本地缓存，没有就按这个 id 现建一份；
@@ -447,6 +481,29 @@ export default {
         )
         this.loading = false
       })
+    },
+    confirmParamDialog() {
+      if (!this.paramDialogName) {
+        this.$message({
+          message: this.$t('common.nameRequired'),
+          type: 'warning',
+        })
+        return
+      }
+      let query = {
+        dashboardName: this.paramDialogName,
+        // 留空就生成一个新 ID，等价于新建看板
+        dashboardId: this.paramDialogId || uid('dash'),
+      }
+      this.paramDialogVisible = false
+      // 把输入写回地址栏，刷新后不再弹窗
+      this.$router.replace({ query: query }, () => {
+        this.getDashboardList()
+      })
+    },
+    cancelParamDialog() {
+      // 不载入任何看板，留在空板上
+      this.paramDialogVisible = false
     },
     chartClick(item) {
       let dashboardId = this.dashboardList[this.activeDashboardIndex].id
