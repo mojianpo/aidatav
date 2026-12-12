@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="renderer" content="webkit" />
+  <meta name="keywords"
+    content="数据可视化,探索式分析,BI,bi,大屏,大屏可视化,数据分析,可视化数据分析,数据分析可视化,自助式分析,数据分析系统,数据分析工具" />
+  <meta name="description"
+    content="数据可视化平台是一款面向个体用户的的可视化分析工具。" />
+  <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+  <meta http-equiv="Access-Control-Allow-Origin" content="*" />
+  <meta http-equiv="Access-Control-Allow-Credentials" content="true" />
+  <link rel="icon" href="./favicon.ico" />
+  <link href="./animate.min.css" rel="stylesheet" />
+  <title>datav</title>
+  <script type="text/javascript" src="./config.js"></script>
+  <script type="text/javascript">
+    var _$besparse = JSON.parse
+    JSON.parse = function (str) {
+      if (str && typeof str === 'object') {
+        return str
+      }
+      if (str && str.replace) {
+        str = str.replace(/\n/g, '').replace(/\r/g, '')
+      }
+      if (!str) {
+        return
+      }
+      return _$besparse(str)
+    }
+
+    function closeTransdialog() {
+      let transdialog = document.querySelector('#iframeTransdialog')
+
+      transdialog.querySelector('.iframe').style.opacity = 0
+      transdialog.querySelector('.iframe').setAttribute('src', '')
+
+      let vd = transdialog.querySelector('.bg_video_obj')
+      if (vd) {
+        vd.setAttribute('src', '')
+        if (!vd.style) {
+          vd.style = {}
+        }
+        vd.style.display = 'none'
+      }
+      transdialog.querySelector('.l-pic-index').style.left =
+        'calc(50% - 50px)'
+      transdialog.querySelector('.r-pic-index').style.right =
+        'calc(50% - 50px)'
+      transdialog.querySelector('.l-pic-index').style.borderImage = 'none'
+      transdialog.querySelector('.r-pic-index').style.borderImage = 'none'
+      transdialog.querySelector('.l-bg-index').style.borderImage = 'none'
+      transdialog.querySelector('.r-bg-index').style.borderImage = 'none'
+      transdialog.querySelector('.l-bg-index').style.left = '50%'
+      transdialog.querySelector('.l-bg-index').style.width = '0px'
+      transdialog.querySelector('.r-bg-index').style.right = '50%'
+      transdialog.querySelector('.r-bg-index').style.width = '0px'
+      transdialog.style.display = 'none'
+      transdialog.style.transform = ''
+    }
+  </script>
+  <style>
+    html,
+    body,
+    #app {
+      height: 100%;
+      margin: 0px;
+      padding: 0px;
+    }
+
+    .dcgray {
+      -webkit-filter: grayscale(100%);
+      -moz-filter: grayscale(100%);
+      -ms-filter: grayscale(100%);
+      -o-filter: grayscale(100%);
+      filter: grayscale(100%);
+      filter: progid:DXImageTransform.Microsoft.BasicImage(grayscale=1);
+    }
+
+    .d2-home {
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .d2-home__main {
+      user-select: none;
+      width: 100%;
+      flex-grow: 1;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+    }
+
+    .d2-home__footer {
+      width: 100%;
+      flex-grow: 0;
+      text-align: center;
+      padding: 1em 0;
+    }
+
+    .d2-home__footer>a {
+      font-size: 12px;
+      color: #ababab;
+      text-decoration: none;
+    }
+
+    .d2-home__loading {
+      margin-bottom: 20px;
+    }
+
+    .d2-home__title {
+      color: #24515d;
+      font-size: 14px;
+      margin-bottom: 10px;
+    }
+
+    .d2-home__sub-title {
+      color: #7c979e;
+      font-size: 14px;
+    }
+
+    .transdialog {
+      position: fixed;
+      top: 0px;
+      left: 0;
+      bottom: 0;
+      right: 0;
+      width: 100%;
+      height: 100%;
+      margin: 0;
+      padding: 0;
+      z-index: 10000;
+      display: none;
+    }
+
+    .transdialog .content {
+      position: relative;
+      width: 80%;
+      height: 80%;
+      margin: 0px auto;
+      padding: 0;
+      z-index: 2;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: transparent;
+      border: 0px solid transparent;
+    }
+
+    .transdialog .l-pic-index {
+      position: absolute;
+      left: calc(50% - 50px);
+      bottom: 0px;
+      z-index: 2;
+      width: 50px;
+      height: 100%;
+      border: 0px solid transparent;
+    }
+
+    .transdialog .r-pic-index {
+      position: absolute;
+      right: calc(50% - 50px);
+      bottom: 0;
+      z-index: 2;
+      width: 50px;
+      height: 100%;
+      border: 0px solid transparent;
+    }
+
+    .transdialog .l-bg-index {
+      position: absolute;
+      top: 0;
+      left: 50%;
+      bottom: 0px;
+      z-index: 1;
+      width: 0;
+      height: 100%;
+      border: 0px solid transparent;
+    }
+
+    .transdialog .r-bg-index {
+      position: absolute;
+      top: 0;
+      right: 50%;
+      bottom: 0px;
+      z-index: 1;
+      width: 0;
+      height: 100%;
+      border: 0px solid transparent;
+    }
+
+    .transdialog .main-index {
+      display: flex;
+      opacity: 1;
+      overflow: hidden;
+      zoom: 1;
+      position: absolute;
+      z-index: 5;
+      width: 100%;
+      height: 100%;
+      background: transparent;
+      justify-content: center;
+      align-items: center;
+      border: 0px solid transparent;
+    }
+
+    .transdialog .intro-text {
+      position: relative;
+      top: 0;
+      left: 0;
+      bottom: 0;
+      right: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      margin: 0;
+    }
+
+    .transdialog .fullbg {
+      background-color: rgba(0, 0, 0, 0.8);
+      left: 0;
+      position: fixed;
+      top: 0px;
+      right: 0;
+      bottom: 0;
+      z-index: 1;
+      width: 100%;
+      height: 100%;
+    }
+
+    .transdialog .close {
+      position: absolute;
+      z-index: 1000;
+      right: 0;
+      top: 0;
+      width: 50px;
+      height: 50px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="transdialog" id="iframeTransdialog" style="display: none;">
+    <div class="content" style="">
+      <div class="l-pic-index" style=""></div>
+      <div class="r-pic-index" style=""></div>
+      <div class="l-bg-index" style=""></div>
+      <div class="r-bg-index" style=""></div>
+      <div class="main-index" style="">
+        <div class="intro-text">
+          <iframe class="iframe" src="" frameborder="0" allowTransparency="true"
+            style="opacity:0;width: 100%;height: 100%;background: transparent;border: 0;"></iframe>
+        </div>
+        <div class="close" onclick="closeTransdialog()"></div>
+      </div>
+    </div>
+    <div class="fullbg" onclick="closeTransdialog()">
+      <video class="bg_video_obj" autoplay loop muted width="100%" height="100%"
+        style="object-fit: cover;pointer-events:none;display: none;" src=""></video>
+    </div>
+  </div>
+  <div class="vcon animate__animated animate__backInDown" id="dcVideoDiv"
+    style="display: none;position:fixed;top: 0;left: 0; width:100%;height:100%;z-index: 10000000000000;background-color: #000;">
+    <video id="dcVideoVideo" muted width="100%" height="100%" autoplay
+      style="object-fit: cover;transition-duration: 2s;transition-delay: 1s;transition-property: all;transition-timing-function: ease-out;"></video>
+  </div>
+  <div id="app">
+    <div class="d2-home">
+      <div class="d2-home__main">
+        <script>
+          function imgloaded() {
+            var loadint_init = document.getElementById("loading-init");
+            if (loadint_init && loadint_init.style) {
+              loadint_init.style.display = 'block'
+            }
+
+          }
+        </script>
+        <img id="loading-init" class="d2-home__loading" style="display: none;" alt="loading" onload="imgloaded()" />
+        <script>
+          var loadint_init = document.getElementById("loading-init")
+          if (loadint_init && window.g.loading) {
+            loadint_init.src = '' + window.g.vue_app_media_api + window.g.loading.url
+            loadint_init.style.width = window.g.loading.width + 'px'
+            loadint_init.style.height = window.g.loading.height + 'px'
+          }
+        </script>
+        <div class="d2-home__title">
+          应用正在加载资源
+        </div>
+        <div class="d2-home__sub-title">
+          初次加载资源可能需要较多时间，请耐心等待
+        </div>
+      </div>
+      <div class="d2-home__footer"></div>
+    </div>
+  </div>
+
+  <noscript>
+    <strong>We're sorry but project doesn't work properly without JavaScript
+      enabled. Please enable it to continue.</strong>
+  </noscript>
+  <!-- built files will be auto injected -->
+
+  <script type="text/javascript" src="./map.js"></script>
+
+</body>
+
+</html>

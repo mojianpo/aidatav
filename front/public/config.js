@@ -1,0 +1,40 @@
+window.g = {
+  // 资源地址前缀：留空即直接用配置的相对路径，不拼前缀
+  vue_app_media_api: '',
+  vue_app_base_api: '',
+  vue_app_base_ws_api: '',
+  vue_app_url: '',
+  vue_app_title: 'datav',
+  logo: '/logo.svg',
+  dlogo: '/dlogo.svg',
+  sxlogo: '/sxlogo.svg',
+  extra: {},
+  online_preview_url: '',
+  nodata: {
+    blue: {
+      imgHeight: 120,
+      imgShow: true,
+      imgUrl: '/nodata.svg',
+      imgWidth: 120,
+      title: '暂无数据',
+      titleColor: '#fff',
+      titleFontSize: 14,
+      titleShow: true,
+    },
+    white: {
+      imgHeight: 120,
+      imgShow: true,
+      imgUrl: '/nodata.svg',
+      imgWidth: 120,
+      title: '暂无数据',
+      titleColor: '#666',
+      titleFontSize: 14,
+      titleShow: true,
+    },
+  },
+  loading: {
+    url: '/loading-spin.png',
+    width: 100,
+    height: 100,
+  },
+}
