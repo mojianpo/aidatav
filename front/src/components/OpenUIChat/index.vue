@@ -31,9 +31,15 @@
       <p v-if="error" role="alert">{{ error }}</p>
     </div>
     <div class="composer">
-      <el-input v-model="draft" type="textarea" :autosize="{ minRows: 2, maxRows: 6 }"
-        placeholder="粘贴数据或输入问题" @keydown.native.ctrl.enter.prevent="send(draft)" />
-      <el-button type="primary" :disabled="busy || !draft.trim()" @click="send(draft)">发送</el-button>
+      <el-input v-model="draft" type="textarea" resize="none" :autosize="{ minRows: 1, maxRows: 6 }"
+        aria-label="输入问题或粘贴数据" placeholder="输入问题或粘贴数据" @keydown.native.ctrl.enter.prevent="send(draft)" />
+      <button class="send" type="button" :disabled="busy || !draft.trim()" @click="send(draft)"
+              :aria-label="busy ? '正在生成回答' : '发送'" title="发送 (Ctrl + Enter)">
+        <i v-if="busy" class="el-icon-loading" aria-hidden="true"></i>
+        <svg v-else width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M12 20V4m-7 7 7-7 7 7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+      </button>
     </div>
   </section>
 </template>
@@ -126,6 +132,57 @@ export default {
 .log { flex: 1; overflow: auto; padding: 12px; }
 p { white-space: pre-wrap; overflow-wrap: anywhere; }
 .question { margin-left: auto; width: fit-content; max-width: 85%; background: #ecf5ff; color: #245484; padding: 8px 14px; border-radius: 12px; }
-.composer { display: flex; gap: 8px; align-items: flex-end; padding: 10px; }
+.composer {
+  display: flex;
+  align-items: flex-end;
+  gap: 8px;
+  margin: 4px 10px 12px;
+  padding: 8px 8px 8px 16px;
+  border: 1px solid #dce3ed;
+  border-radius: 18px;
+  background: #fff;
+  color: #233248;
+  box-shadow: 0 3px 12px rgba(28, 54, 90, .07);
+  transition: border-color .18s, box-shadow .18s;
+}
+[theme="blue"] .composer {
+  background: #162b46;
+  border-color: #395574;
+  color: #edf5ff;
+}
+.openui-chat .composer:focus-within {
+  border-color: #5298ff;
+  box-shadow: 0 0 0 3px rgba(64, 142, 255, .13);
+}
+.composer .el-textarea { flex: 1; min-width: 0; color: inherit; }
+.composer >>> .el-textarea__inner {
+  padding: 7px 0;
+  line-height: 22px;
+  font-size: 14px;
+  color: inherit;
+  background: transparent;
+  border: 0;
+}
+.composer >>> .el-textarea__inner::placeholder { color: #8493a8; }
+.send {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 36px;
+  height: 36px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: #2878ed;
+  color: white;
+  font-size: 18px;
+  cursor: pointer;
+  transition: background .18s, transform .15s;
+}
+.send:disabled { background: #e9f1fe; color: #7196c9; cursor: default; }
+[theme="blue"] .send:disabled { background: #294568; color: #90b5e8; }
+.send:enabled:hover { background: #1864d5; }
+.send:enabled:active { transform: scale(.94); }
+.send:focus-visible { outline: 2px solid #5298ff; outline-offset: 2px; }
 [role=alert] { color: #d44848; }
 </style>
