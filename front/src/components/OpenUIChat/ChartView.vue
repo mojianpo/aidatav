@@ -6,7 +6,7 @@
         <el-table-column v-for="(label, i) in item.columns" :key="i" :label="label" :prop="String(i)" />
       </el-table>
     </template>
-    <div v-else-if="kind === 'plot'" ref="plot" style="height: 300px"></div>
+    <div v-else-if="kind === 'plot'" ref="plot" class="plot"></div>
     <div v-else-if="kind === 'native'" class="native-chart">
       <component v-if="view" :is="view" ref="widget" :dataJson="params.json" mode="preview"
                  @hook:mounted="loadWidget" />
@@ -110,7 +110,8 @@ export default {
 </script>
 
 <style scoped>
-.native-chart { height: 300px; overflow: auto; position: relative; }
+.native-chart, .plot { height: var(--chart-height, 280px); position: relative; }
+.native-chart { overflow: auto; }
 .native-chart > * { width: 100%; height: 100%; }
 .layout { display: grid; gap: 8px; }
 .layout > div { border: 1px solid #dce3ed; padding: 10px; border-radius: 8px; }

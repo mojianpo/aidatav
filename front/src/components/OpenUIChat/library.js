@@ -77,6 +77,7 @@ c = Form("筛选",[["城市","select",["上海","北京"]],["起始日期","date
 数字图示例 Number("总额",["销售额"],[[27]])。过滤器示例 DataFilter("城市",["城市"],[["上海"],["北京"]])。
 Stack 只放一层。Text、Form 如上。以下组件均用 Bar 的三个参数，列名和行数据必填。D 是维度列数，M 是数值指标列数，先维度后指标，-1 不限。Table 可用任意列。交叉表按行维度、列维度、指标排序。控件首列列出可选值，选中后作为下一轮消息，OpenUIChat 用于推荐追问。仅预览的组件不执行脚本或访问外部资源。表单支持 text、textarea、number、date、switch，select、radio、checkbox 需附字符串选项数组。优先用常规图表，按用户需求选择以下组件：
 ${descriptions.join('\n')}
+同一看板的组件放在一个 Stack 中。连续排列指标卡，再连续排列图表，最后放明细表和总结。用组件标题说明图表，不在图表之间穿插 Text。界面会按可用宽度自动分栏。
 每个列表中的组件都写成 组件名("标题", ["列名1","列名2"], [["甲",10],["乙",20]])，列名是一维字符串数组。始终用 root = Stack([...]) 包裹。例如：
 root = Stack([a])
 a = Pivottable("分月销售额",["城市","月份","销售额"],[["甲市","三月",10],["乙市","三月",20]])`
@@ -233,6 +234,23 @@ export function chartData({ columns, rows, typeName, title }) {
 export function chartOption(item) {
   const { panel } = registry.get(item.typeName)
   const { option } = chartData(item).config
+  // 设计器中的图表常使用深色底和固定边距，对话卡片为白底且宽度会随列数改变。
+  const legendColor = '#44546a'
+  for (const legend of [].concat(option.legend || [])) {
+    legend.textStyle = { ...legend.textStyle, color: legendColor }
+    if (['pie', 'rose'].includes(panel.type)) {
+      Object.assign(legend, { type: 'scroll', orient: 'horizontal', left: 'center', top: 'auto', bottom: 0 })
+    }
+  }
+  for (const axis of [].concat(option.xAxis || [], option.yAxis || [])) {
+    axis.axisLabel = { ...axis.axisLabel, color: legendColor, hideOverlap: true }
+  }
+  if (['bar', 'line', 'heapbar', 'heapline', 'manyBar', 'manyLine', 'tiao', 'barLineCombine'].includes(panel.type)) {
+    const grids = [].concat(option.grid || [])
+    if (grids.length === 1) {
+      Object.assign(grids[0], { containLabel: true, left: 8, right: 16, top: 46, bottom: option.dataZoom ? 42 : 12 })
+    }
+  }
   if (panel.type === 'force' || panel.type === 'relation') {
     // 同一节点可以同时是起点和终点，图引擎要求节点名称唯一。
     const graph = option.series
