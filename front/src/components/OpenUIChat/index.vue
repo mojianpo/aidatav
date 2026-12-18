@@ -24,7 +24,7 @@
             </el-form-item>
             <el-button native-type="submit" type="primary">提交</el-button>
           </el-form>
-          <chart-view v-else-if="item.columns" :item="item" />
+          <chart-view v-else-if="item.columns" :item="item" :busy="busy" @answer="send($event)" />
         </div>
       </article>
       <p v-if="busy">正在生成回答…</p>
