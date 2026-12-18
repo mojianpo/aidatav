@@ -255,6 +255,11 @@ export default {
       d: '1个维度',
       m: '0个度量',
     },
+    openUIChat: {
+      title: 'AI 智能对话',
+      d: '无需维度',
+      m: '无需度量',
+    },
     qrCode: {
       title: '二维码图',
       d: '0个或多个维度',
@@ -448,6 +453,10 @@ export default {
       duobian: '多边形',
     },
     attrs: {
+      baseurl: '服务地址',
+      modelid: '模型名称',
+      apikey: 'API 密钥',
+      chatKeyHint: '密钥仅在当前标签页有效',
       lang:'单位语言配置',
       renderer: '渲染方式',
       flowJson: '流程图JSON',

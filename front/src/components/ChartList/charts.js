@@ -100,6 +100,7 @@ import diy from './panel/diy.js'
 import freemap from './panel/freeMap.js'
 import statusLineChart from './panel/statusLineChart.js'
 import qrCode from './panel/qrCode.js'
+import openUIChat from './panel/openUIChat.js'
 import versionlist from './panel/versionlist.js'
 import refreshbtn from './panel/refreshbtn.js'
 import autorefreshbtn from './panel/autorefreshbtn.js'
@@ -648,6 +649,7 @@ export default {
     mapfilter
   ],
   otherPanels: [
+    openUIChat,
     layout2,
     layout3,
     layoutrow,

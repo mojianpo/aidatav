@@ -626,6 +626,11 @@
                 </template>
               </template>
             </el-form-item>
+            <el-form-item v-if="dataJson.type === 'openUIChat' && t.groupname === 'basic'"
+                          :label="$t('charts.attrs.apikey')">
+              <el-input v-model="chatApiKey" type="password" autocomplete="new-password"
+                        size="mini" :disabled="!chatBaseUrl" :placeholder="$t('charts.attrs.chatKeyHint')" />
+            </el-form-item>
           </el-tab-pane>
         </template>
         <el-tab-pane :label="$t('common.algorithm')"
@@ -682,6 +687,7 @@ import FromtoSet from '@/components/FromtoSet/index.vue'
 import FreeReportChartSet from '@/components/FreeReportChartSet/index.vue'
 import ImageSet from '@/components/ImageSet/index.vue'
 import chartSrv from '@/components/ChartList/charts.js'
+import { chatKey } from '@/components/OpenUIChat/session'
 import Numf from '@/components/Numf/index.vue'
 import bus from '@/utils/bus.js'
 import jumpForm from '@/views/components/jumpForm'
@@ -872,6 +878,17 @@ export default {
     },
   },
   computed: {
+    chatBaseUrl() {
+      return chartSrv.mergeAttrs(this.dataJson.type, this.dataJson.attrs).baseurl
+    },
+    chatApiKey: {
+      get() {
+        return chatKey(this.chatBaseUrl)
+      },
+      set(value) {
+        chatKey(this.chatBaseUrl, value)
+      }
+    },
     showautoPolyModel() {
       if (!this.dataJson || !this.dataJson.type) {
         return false
