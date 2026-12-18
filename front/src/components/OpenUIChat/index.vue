@@ -2,7 +2,7 @@
   <section class="openui-chat">
     <div ref="log" class="log" aria-live="polite">
       <article v-for="(turn, i) in turns" :key="i">
-        <p class="question">{{ turn.question }}</p>
+        <question-bubble :text="turn.question" />
         <div v-for="(item, j) in turn.items" :key="j">
           <strong v-if="item.title">{{ item.title }}</strong>
           <p v-if="item.text">{{ item.text }}</p>
@@ -47,10 +47,11 @@
 <script>
 import { prompt, parse } from './library'
 import ChartView from './ChartView'
+import QuestionBubble from './QuestionBubble'
 
 export default {
   name: 'OpenUIChat',
-  components: { ChartView },
+  components: { ChartView, QuestionBubble },
   props: {
     apikey: String,
     baseurl: String,
@@ -131,7 +132,6 @@ export default {
 .openui-chat { display: flex; flex-direction: column; height: 100%; min-height: 280px; font-size: 14px; line-height: 1.6; }
 .log { flex: 1; overflow: auto; padding: 12px; }
 p { white-space: pre-wrap; overflow-wrap: anywhere; }
-.question { margin-left: auto; width: fit-content; max-width: 85%; background: #ecf5ff; color: #245484; padding: 8px 14px; border-radius: 12px; }
 .composer {
   display: flex;
   align-items: flex-end;
