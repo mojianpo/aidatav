@@ -38,6 +38,9 @@ module.exports = {
   crossorigin: undefined,
   lintOnSave: true,
   chainWebpack: (config) => {
+    config.module.rule('openui').test(/[\\/]node_modules[\\/](@openuidev|zod)[\\/].*\.[mc]?js$/)
+      .type('javascript/auto').use('esbuild-loader').loader('esbuild-loader')
+      .options({ target: 'es2018' })
     config.resolve.alias
       .set('@', resolve('src'))
       .set('@assets', resolve('src/assets'))

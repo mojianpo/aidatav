@@ -16,6 +16,7 @@ import '@/styles/iconfont.js'
 import '@/theme/theme/index.css'
 import ElSelectV2 from 'el-select-v2'
 
+Vue.component('OpenUIChat', () => import('@/components/OpenUIChat'))
 Vue.use(ElSelectV2)
 
 const install = function (Vue) {
